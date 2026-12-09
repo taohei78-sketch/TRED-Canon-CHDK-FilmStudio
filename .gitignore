@@ -1,0 +1,67 @@
+# ==============================================================================
+# TRED Desktop — Clean Public Repository .gitignore
+# Strictly excludes local build artifacts, virtualenvs, SD/camera caches,
+# exported user photos, machine paths, secrets, and AI workspace/session files.
+# ==============================================================================
+
+# Python / PyInstaller / Virtual environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+*.spec
+*.egg-info/
+.pytest_cache/
+
+# Built desktop executables (keep only the tiny open-source WPD helper binary)
+*.exe
+!backend/bin/tred_wpd_ptp.exe
+
+# Local caches, downloaded CHDK ZIPs, camera sound backups & exported user photos (NEVER publish!)
+cache/
+exports/
+TRED_SD_Backup/
+*.bin
+!backend/spectral_data/spektrafilm_constants.bin
+
+# Legacy local launcher batch files
+启动_FilmOS_Studio.bat
+
+# Local IDE / OS configs & secrets
+.idea/
+.vscode/
+*.iml
+.env
+.env.*
+*secret*
+*token*
+*.key
+*.pem
+*.p12
+
+# AI assistant workspace prompts, memory & conversation scratch files (NEVER publish!)
+AGENTS.md
+PROJECT_MEMORY.md
+GEMINI.md
+CLAUDE.md
+.gemini/
+.agents/
+.cursor/
+scratch/
+handoff*
+*handoff*
+*prompt*.md
+*chat*.txt
+*chat*.md
+
+# Logs, temporary & OS junk
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+desktop.ini

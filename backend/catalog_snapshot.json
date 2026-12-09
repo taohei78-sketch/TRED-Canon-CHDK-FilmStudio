@@ -1,0 +1,5895 @@
+{
+  "source": "https://mighty-hoernsche.de/ (+trunk)",
+  "platforms": {
+    "a1000": {
+      "platform": "a1000",
+      "display_name": "PowerShot A1000",
+      "aliases": [
+        "PowerShot A1000"
+      ],
+      "builds": {
+        "100a": {
+          "fw_short": "100a",
+          "fw_display": "1.00A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a1000-100a-1.6.1-6355-full.zip",
+          "filename": "a1000-100a-1.6.1-6355-full.zip",
+          "size_kb": 837
+        },
+        "100b": {
+          "fw_short": "100b",
+          "fw_display": "1.00B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a1000-100b-1.6.1-6355-full.zip",
+          "filename": "a1000-100b-1.6.1-6355-full.zip",
+          "size_kb": 837
+        }
+      }
+    },
+    "a1100": {
+      "platform": "a1100",
+      "display_name": "PowerShot A1100",
+      "aliases": [
+        "PowerShot A1100"
+      ],
+      "builds": {
+        "100b": {
+          "fw_short": "100b",
+          "fw_display": "1.00B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a1100-100b-1.6.1-6355-full.zip",
+          "filename": "a1100-100b-1.6.1-6355-full.zip",
+          "size_kb": 836
+        },
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a1100-100c-1.6.1-6355-full.zip",
+          "filename": "a1100-100c-1.6.1-6355-full.zip",
+          "size_kb": 836
+        }
+      }
+    },
+    "a1200": {
+      "platform": "a1200",
+      "display_name": "PowerShot A1200",
+      "aliases": [
+        "PowerShot A1200"
+      ],
+      "builds": {
+        "100a": {
+          "fw_short": "100a",
+          "fw_display": "1.00A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a1200-100a-1.6.1-6355-full.zip",
+          "filename": "a1200-100a-1.6.1-6355-full.zip",
+          "size_kb": 838
+        },
+        "100b": {
+          "fw_short": "100b",
+          "fw_display": "1.00B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a1200-100b-1.6.1-6355-full.zip",
+          "filename": "a1200-100b-1.6.1-6355-full.zip",
+          "size_kb": 838
+        },
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a1200-100c-1.6.1-6355-full.zip",
+          "filename": "a1200-100c-1.6.1-6355-full.zip",
+          "size_kb": 838
+        }
+      }
+    },
+    "a1300": {
+      "platform": "a1300",
+      "display_name": "PowerShot A1300",
+      "aliases": [
+        "PowerShot A1300"
+      ],
+      "builds": {
+        "100b": {
+          "fw_short": "100b",
+          "fw_display": "1.00B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a1300-100b-1.6.1-6355-full.zip",
+          "filename": "a1300-100b-1.6.1-6355-full.zip",
+          "size_kb": 834
+        },
+        "100d": {
+          "fw_short": "100d",
+          "fw_display": "1.00D",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a1300-100d-1.6.1-6355-full.zip",
+          "filename": "a1300-100d-1.6.1-6355-full.zip",
+          "size_kb": 834
+        },
+        "100e": {
+          "fw_short": "100e",
+          "fw_display": "1.00E",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a1300-100e-1.6.1-6355-full.zip",
+          "filename": "a1300-100e-1.6.1-6355-full.zip",
+          "size_kb": 834
+        }
+      }
+    },
+    "a1400": {
+      "platform": "a1400",
+      "display_name": "PowerShot A1400",
+      "aliases": [
+        "PowerShot A1400"
+      ],
+      "builds": {
+        "100b": {
+          "fw_short": "100b",
+          "fw_display": "1.00B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a1400-100b-1.6.1-6355-full.zip",
+          "filename": "a1400-100b-1.6.1-6355-full.zip",
+          "size_kb": 833
+        }
+      }
+    },
+    "a2000": {
+      "platform": "a2000",
+      "display_name": "PowerShot A2000",
+      "aliases": [
+        "PowerShot A2000"
+      ],
+      "builds": {
+        "100a": {
+          "fw_short": "100a",
+          "fw_display": "1.00A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a2000-100a-1.6.1-6355-full.zip",
+          "filename": "a2000-100a-1.6.1-6355-full.zip",
+          "size_kb": 835
+        },
+        "100b": {
+          "fw_short": "100b",
+          "fw_display": "1.00B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a2000-100b-1.6.1-6355-full.zip",
+          "filename": "a2000-100b-1.6.1-6355-full.zip",
+          "size_kb": 835
+        },
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a2000-100c-1.6.1-6355-full.zip",
+          "filename": "a2000-100c-1.6.1-6355-full.zip",
+          "size_kb": 835
+        }
+      }
+    },
+    "a2100": {
+      "platform": "a2100",
+      "display_name": "PowerShot A2100",
+      "aliases": [
+        "PowerShot A2100"
+      ],
+      "builds": {
+        "100a": {
+          "fw_short": "100a",
+          "fw_display": "1.00A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a2100-100a-1.6.1-6355-full.zip",
+          "filename": "a2100-100a-1.6.1-6355-full.zip",
+          "size_kb": 835
+        }
+      }
+    },
+    "a2200": {
+      "platform": "a2200",
+      "display_name": "PowerShot A2200",
+      "aliases": [
+        "PowerShot A2200"
+      ],
+      "builds": {
+        "100b": {
+          "fw_short": "100b",
+          "fw_display": "1.00B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a2200-100b-1.6.1-6355-full.zip",
+          "filename": "a2200-100b-1.6.1-6355-full.zip",
+          "size_kb": 832
+        },
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a2200-100c-1.6.1-6355-full.zip",
+          "filename": "a2200-100c-1.6.1-6355-full.zip",
+          "size_kb": 832
+        },
+        "100d": {
+          "fw_short": "100d",
+          "fw_display": "1.00D",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a2200-100d-1.6.1-6355-full.zip",
+          "filename": "a2200-100d-1.6.1-6355-full.zip",
+          "size_kb": 832
+        }
+      }
+    },
+    "a2300": {
+      "platform": "a2300",
+      "display_name": "PowerShot A2300",
+      "aliases": [
+        "PowerShot A2300"
+      ],
+      "builds": {
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a2300-100c-1.6.1-6355-full.zip",
+          "filename": "a2300-100c-1.6.1-6355-full.zip",
+          "size_kb": 833
+        },
+        "100e": {
+          "fw_short": "100e",
+          "fw_display": "1.00E",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a2300-100e-1.6.1-6355-full.zip",
+          "filename": "a2300-100e-1.6.1-6355-full.zip",
+          "size_kb": 833
+        },
+        "100f": {
+          "fw_short": "100f",
+          "fw_display": "1.00F",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a2300-100f-1.6.1-6355-full.zip",
+          "filename": "a2300-100f-1.6.1-6355-full.zip",
+          "size_kb": 833
+        }
+      }
+    },
+    "a2400": {
+      "platform": "a2400",
+      "display_name": "PowerShot A2400",
+      "aliases": [
+        "PowerShot A2400"
+      ],
+      "builds": {
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a2400-100c-1.6.1-6355-full.zip",
+          "filename": "a2400-100c-1.6.1-6355-full.zip",
+          "size_kb": 834
+        },
+        "100d": {
+          "fw_short": "100d",
+          "fw_display": "1.00D",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a2400-100d-1.6.1-6355-full.zip",
+          "filename": "a2400-100d-1.6.1-6355-full.zip",
+          "size_kb": 834
+        },
+        "100e": {
+          "fw_short": "100e",
+          "fw_display": "1.00E",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a2400-100e-1.6.1-6355-full.zip",
+          "filename": "a2400-100e-1.6.1-6355-full.zip",
+          "size_kb": 834
+        }
+      }
+    },
+    "a2500": {
+      "platform": "a2500",
+      "display_name": "PowerShot A2500",
+      "aliases": [
+        "PowerShot A2500"
+      ],
+      "builds": {
+        "100a": {
+          "fw_short": "100a",
+          "fw_display": "1.00A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a2500-100a-1.6.1-6355-full.zip",
+          "filename": "a2500-100a-1.6.1-6355-full.zip",
+          "size_kb": 833
+        }
+      }
+    },
+    "a2600": {
+      "platform": "a2600",
+      "display_name": "PowerShot A2600",
+      "aliases": [
+        "PowerShot A2600"
+      ],
+      "builds": {
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a2600-100c-1.6.1-6355-full.zip",
+          "filename": "a2600-100c-1.6.1-6355-full.zip",
+          "size_kb": 832
+        },
+        "100d": {
+          "fw_short": "100d",
+          "fw_display": "1.00D",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a2600-100d-1.6.1-6355-full.zip",
+          "filename": "a2600-100d-1.6.1-6355-full.zip",
+          "size_kb": 832
+        }
+      }
+    },
+    "a3000": {
+      "platform": "a3000",
+      "display_name": "PowerShot A3000",
+      "aliases": [
+        "PowerShot A3000"
+      ],
+      "builds": {
+        "100b": {
+          "fw_short": "100b",
+          "fw_display": "1.00B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a3000-100b-1.6.1-6355-full.zip",
+          "filename": "a3000-100b-1.6.1-6355-full.zip",
+          "size_kb": 832
+        },
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a3000-100c-1.6.1-6355-full.zip",
+          "filename": "a3000-100c-1.6.1-6355-full.zip",
+          "size_kb": 832
+        },
+        "100d": {
+          "fw_short": "100d",
+          "fw_display": "1.00D",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a3000-100d-1.6.1-6355-full.zip",
+          "filename": "a3000-100d-1.6.1-6355-full.zip",
+          "size_kb": 832
+        }
+      }
+    },
+    "a3100": {
+      "platform": "a3100",
+      "display_name": "PowerShot A3100",
+      "aliases": [
+        "PowerShot A3100"
+      ],
+      "builds": {
+        "100a": {
+          "fw_short": "100a",
+          "fw_display": "1.00A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a3100-100a-1.6.1-6355-full.zip",
+          "filename": "a3100-100a-1.6.1-6355-full.zip",
+          "size_kb": 835
+        },
+        "100b": {
+          "fw_short": "100b",
+          "fw_display": "1.00B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a3100-100b-1.6.1-6355-full.zip",
+          "filename": "a3100-100b-1.6.1-6355-full.zip",
+          "size_kb": 835
+        },
+        "100d": {
+          "fw_short": "100d",
+          "fw_display": "1.00D",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a3100-100d-1.6.1-6355-full.zip",
+          "filename": "a3100-100d-1.6.1-6355-full.zip",
+          "size_kb": 835
+        }
+      }
+    },
+    "a3200": {
+      "platform": "a3200",
+      "display_name": "PowerShot A3200",
+      "aliases": [
+        "PowerShot A3200"
+      ],
+      "builds": {
+        "100a": {
+          "fw_short": "100a",
+          "fw_display": "1.00A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a3200-100a-1.6.1-6355-full.zip",
+          "filename": "a3200-100a-1.6.1-6355-full.zip",
+          "size_kb": 837
+        },
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a3200-100c-1.6.1-6355-full.zip",
+          "filename": "a3200-100c-1.6.1-6355-full.zip",
+          "size_kb": 837
+        },
+        "100d": {
+          "fw_short": "100d",
+          "fw_display": "1.00D",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a3200-100d-1.6.1-6355-full.zip",
+          "filename": "a3200-100d-1.6.1-6355-full.zip",
+          "size_kb": 837
+        }
+      }
+    },
+    "a3300": {
+      "platform": "a3300",
+      "display_name": "PowerShot A3300",
+      "aliases": [
+        "PowerShot A3300"
+      ],
+      "builds": {
+        "100a": {
+          "fw_short": "100a",
+          "fw_display": "1.00A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a3300-100a-1.6.1-6355-full.zip",
+          "filename": "a3300-100a-1.6.1-6355-full.zip",
+          "size_kb": 834
+        },
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a3300-100c-1.6.1-6355-full.zip",
+          "filename": "a3300-100c-1.6.1-6355-full.zip",
+          "size_kb": 834
+        },
+        "100d": {
+          "fw_short": "100d",
+          "fw_display": "1.00D",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a3300-100d-1.6.1-6355-full.zip",
+          "filename": "a3300-100d-1.6.1-6355-full.zip",
+          "size_kb": 834
+        }
+      }
+    },
+    "a3400": {
+      "platform": "a3400",
+      "display_name": "PowerShot A3400",
+      "aliases": [
+        "PowerShot A3400"
+      ],
+      "builds": {
+        "100f": {
+          "fw_short": "100f",
+          "fw_display": "1.00F",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a3400-100f-1.6.1-6355-full.zip",
+          "filename": "a3400-100f-1.6.1-6355-full.zip",
+          "size_kb": 835
+        },
+        "101a": {
+          "fw_short": "101a",
+          "fw_display": "1.01A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a3400-101a-1.6.1-6355-full.zip",
+          "filename": "a3400-101a-1.6.1-6355-full.zip",
+          "size_kb": 835
+        },
+        "101b": {
+          "fw_short": "101b",
+          "fw_display": "1.01B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a3400-101b-1.6.1-6355-full.zip",
+          "filename": "a3400-101b-1.6.1-6355-full.zip",
+          "size_kb": 835
+        }
+      }
+    },
+    "a4000": {
+      "platform": "a4000",
+      "display_name": "PowerShot A4000",
+      "aliases": [
+        "PowerShot A4000"
+      ],
+      "builds": {
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a4000-100c-1.6.1-6355-full.zip",
+          "filename": "a4000-100c-1.6.1-6355-full.zip",
+          "size_kb": 833
+        },
+        "101a": {
+          "fw_short": "101a",
+          "fw_display": "1.01A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a4000-101a-1.6.1-6355-full.zip",
+          "filename": "a4000-101a-1.6.1-6355-full.zip",
+          "size_kb": 832
+        },
+        "101b": {
+          "fw_short": "101b",
+          "fw_display": "1.01B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a4000-101b-1.6.1-6355-full.zip",
+          "filename": "a4000-101b-1.6.1-6355-full.zip",
+          "size_kb": 832
+        },
+        "102a": {
+          "fw_short": "102a",
+          "fw_display": "1.02A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a4000-102a-1.6.1-6355-full.zip",
+          "filename": "a4000-102a-1.6.1-6355-full.zip",
+          "size_kb": 832
+        }
+      }
+    },
+    "a410": {
+      "platform": "a410",
+      "display_name": "PowerShot A410",
+      "aliases": [
+        "PowerShot A410"
+      ],
+      "builds": {
+        "100e": {
+          "fw_short": "100e",
+          "fw_display": "1.00E",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a410-100e-1.6.1-6355-full.zip",
+          "filename": "a410-100e-1.6.1-6355-full.zip",
+          "size_kb": 865
+        },
+        "100f": {
+          "fw_short": "100f",
+          "fw_display": "1.00F",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a410-100f-1.6.1-6355-full.zip",
+          "filename": "a410-100f-1.6.1-6355-full.zip",
+          "size_kb": 865
+        }
+      }
+    },
+    "a420": {
+      "platform": "a420",
+      "display_name": "PowerShot A420",
+      "aliases": [
+        "PowerShot A420"
+      ],
+      "builds": {
+        "100b": {
+          "fw_short": "100b",
+          "fw_display": "1.00B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a420-100b-1.6.1-6355-full.zip",
+          "filename": "a420-100b-1.6.1-6355-full.zip",
+          "size_kb": 864
+        }
+      }
+    },
+    "a430": {
+      "platform": "a430",
+      "display_name": "PowerShot A430",
+      "aliases": [
+        "PowerShot A430"
+      ],
+      "builds": {
+        "100b": {
+          "fw_short": "100b",
+          "fw_display": "1.00B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a430-100b-1.6.1-6355-full.zip",
+          "filename": "a430-100b-1.6.1-6355-full.zip",
+          "size_kb": 859
+        }
+      }
+    },
+    "a450": {
+      "platform": "a450",
+      "display_name": "PowerShot A450",
+      "aliases": [
+        "PowerShot A450"
+      ],
+      "builds": {
+        "100d": {
+          "fw_short": "100d",
+          "fw_display": "1.00D",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a450-100d-1.6.1-6355-full.zip",
+          "filename": "a450-100d-1.6.1-6355-full.zip",
+          "size_kb": 860
+        }
+      }
+    },
+    "a460": {
+      "platform": "a460",
+      "display_name": "PowerShot A460",
+      "aliases": [
+        "PowerShot A460"
+      ],
+      "builds": {
+        "100d": {
+          "fw_short": "100d",
+          "fw_display": "1.00D",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a460-100d-1.6.1-6355-full.zip",
+          "filename": "a460-100d-1.6.1-6355-full.zip",
+          "size_kb": 860
+        }
+      }
+    },
+    "a470": {
+      "platform": "a470",
+      "display_name": "PowerShot A470",
+      "aliases": [
+        "PowerShot A470"
+      ],
+      "builds": {
+        "100e": {
+          "fw_short": "100e",
+          "fw_display": "1.00E",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a470-100e-1.6.1-6355-full.zip",
+          "filename": "a470-100e-1.6.1-6355-full.zip",
+          "size_kb": 836
+        },
+        "101a": {
+          "fw_short": "101a",
+          "fw_display": "1.01A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a470-101a-1.6.1-6355-full.zip",
+          "filename": "a470-101a-1.6.1-6355-full.zip",
+          "size_kb": 836
+        },
+        "101b": {
+          "fw_short": "101b",
+          "fw_display": "1.01B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a470-101b-1.6.1-6355-full.zip",
+          "filename": "a470-101b-1.6.1-6355-full.zip",
+          "size_kb": 836
+        },
+        "102c": {
+          "fw_short": "102c",
+          "fw_display": "1.02C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a470-102c-1.6.1-6355-full.zip",
+          "filename": "a470-102c-1.6.1-6355-full.zip",
+          "size_kb": 836
+        }
+      }
+    },
+    "a480": {
+      "platform": "a480",
+      "display_name": "PowerShot A480",
+      "aliases": [
+        "PowerShot A480"
+      ],
+      "builds": {
+        "100b": {
+          "fw_short": "100b",
+          "fw_display": "1.00B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a480-100b-1.6.1-6355-full.zip",
+          "filename": "a480-100b-1.6.1-6355-full.zip",
+          "size_kb": 837
+        }
+      }
+    },
+    "a490": {
+      "platform": "a490",
+      "display_name": "PowerShot A490",
+      "aliases": [
+        "PowerShot A490"
+      ],
+      "builds": {
+        "100d": {
+          "fw_short": "100d",
+          "fw_display": "1.00D",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a490-100d-1.6.1-6355-full.zip",
+          "filename": "a490-100d-1.6.1-6355-full.zip",
+          "size_kb": 835
+        },
+        "100e": {
+          "fw_short": "100e",
+          "fw_display": "1.00E",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a490-100e-1.6.1-6355-full.zip",
+          "filename": "a490-100e-1.6.1-6355-full.zip",
+          "size_kb": 835
+        },
+        "100f": {
+          "fw_short": "100f",
+          "fw_display": "1.00F",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a490-100f-1.6.1-6355-full.zip",
+          "filename": "a490-100f-1.6.1-6355-full.zip",
+          "size_kb": 835
+        }
+      }
+    },
+    "a495": {
+      "platform": "a495",
+      "display_name": "PowerShot A495",
+      "aliases": [
+        "PowerShot A495"
+      ],
+      "builds": {
+        "100d": {
+          "fw_short": "100d",
+          "fw_display": "1.00D",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a495-100d-1.6.1-6355-full.zip",
+          "filename": "a495-100d-1.6.1-6355-full.zip",
+          "size_kb": 836
+        },
+        "100e": {
+          "fw_short": "100e",
+          "fw_display": "1.00E",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a495-100e-1.6.1-6355-full.zip",
+          "filename": "a495-100e-1.6.1-6355-full.zip",
+          "size_kb": 836
+        },
+        "100f": {
+          "fw_short": "100f",
+          "fw_display": "1.00F",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a495-100f-1.6.1-6355-full.zip",
+          "filename": "a495-100f-1.6.1-6355-full.zip",
+          "size_kb": 836
+        }
+      }
+    },
+    "a530": {
+      "platform": "a530",
+      "display_name": "PowerShot A530",
+      "aliases": [
+        "PowerShot A530"
+      ],
+      "builds": {
+        "100a": {
+          "fw_short": "100a",
+          "fw_display": "1.00A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a530-100a-1.6.1-6355-full.zip",
+          "filename": "a530-100a-1.6.1-6355-full.zip",
+          "size_kb": 861
+        }
+      }
+    },
+    "a540": {
+      "platform": "a540",
+      "display_name": "PowerShot A540",
+      "aliases": [
+        "PowerShot A540"
+      ],
+      "builds": {
+        "100b": {
+          "fw_short": "100b",
+          "fw_display": "1.00B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a540-100b-1.6.1-6355-full.zip",
+          "filename": "a540-100b-1.6.1-6355-full.zip",
+          "size_kb": 861
+        }
+      }
+    },
+    "a550": {
+      "platform": "a550",
+      "display_name": "PowerShot A550",
+      "aliases": [
+        "PowerShot A550"
+      ],
+      "builds": {
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a550-100c-1.6.1-6355-full.zip",
+          "filename": "a550-100c-1.6.1-6355-full.zip",
+          "size_kb": 860
+        }
+      }
+    },
+    "a560": {
+      "platform": "a560",
+      "display_name": "PowerShot A560",
+      "aliases": [
+        "PowerShot A560"
+      ],
+      "builds": {
+        "100a": {
+          "fw_short": "100a",
+          "fw_display": "1.00A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a560-100a-1.6.1-6355-full.zip",
+          "filename": "a560-100a-1.6.1-6355-full.zip",
+          "size_kb": 859
+        }
+      }
+    },
+    "a570": {
+      "platform": "a570",
+      "display_name": "PowerShot A570",
+      "aliases": [
+        "PowerShot A570"
+      ],
+      "builds": {
+        "100e": {
+          "fw_short": "100e",
+          "fw_display": "1.00E",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a570-100e-1.6.1-6355-full.zip",
+          "filename": "a570-100e-1.6.1-6355-full.zip",
+          "size_kb": 863
+        },
+        "101a": {
+          "fw_short": "101a",
+          "fw_display": "1.01A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a570-101a-1.6.1-6355-full.zip",
+          "filename": "a570-101a-1.6.1-6355-full.zip",
+          "size_kb": 863
+        }
+      }
+    },
+    "a580": {
+      "platform": "a580",
+      "display_name": "PowerShot A580",
+      "aliases": [
+        "PowerShot A580"
+      ],
+      "builds": {
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a580-100c-1.6.1-6355-full.zip",
+          "filename": "a580-100c-1.6.1-6355-full.zip",
+          "size_kb": 836
+        },
+        "101b": {
+          "fw_short": "101b",
+          "fw_display": "1.01B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a580-101b-1.6.1-6355-full.zip",
+          "filename": "a580-101b-1.6.1-6355-full.zip",
+          "size_kb": 837
+        }
+      }
+    },
+    "a590": {
+      "platform": "a590",
+      "display_name": "PowerShot A590",
+      "aliases": [
+        "PowerShot A590"
+      ],
+      "builds": {
+        "100e": {
+          "fw_short": "100e",
+          "fw_display": "1.00E",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a590-100e-1.6.1-6355-full.zip",
+          "filename": "a590-100e-1.6.1-6355-full.zip",
+          "size_kb": 836
+        },
+        "101b": {
+          "fw_short": "101b",
+          "fw_display": "1.01B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a590-101b-1.6.1-6355-full.zip",
+          "filename": "a590-101b-1.6.1-6355-full.zip",
+          "size_kb": 836
+        }
+      }
+    },
+    "a610": {
+      "platform": "a610",
+      "display_name": "PowerShot A610",
+      "aliases": [
+        "PowerShot A610"
+      ],
+      "builds": {
+        "100d": {
+          "fw_short": "100d",
+          "fw_display": "1.00D",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a610-100d-1.6.1-6355-full.zip",
+          "filename": "a610-100d-1.6.1-6355-full.zip",
+          "size_kb": 864
+        },
+        "100e": {
+          "fw_short": "100e",
+          "fw_display": "1.00E",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a610-100e-1.6.1-6355-full.zip",
+          "filename": "a610-100e-1.6.1-6355-full.zip",
+          "size_kb": 864
+        },
+        "100f": {
+          "fw_short": "100f",
+          "fw_display": "1.00F",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a610-100f-1.6.1-6355-full.zip",
+          "filename": "a610-100f-1.6.1-6355-full.zip",
+          "size_kb": 864
+        }
+      }
+    },
+    "a620": {
+      "platform": "a620",
+      "display_name": "PowerShot A620",
+      "aliases": [
+        "PowerShot A620"
+      ],
+      "builds": {
+        "100f": {
+          "fw_short": "100f",
+          "fw_display": "1.00F",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a620-100f-1.6.1-6355-full.zip",
+          "filename": "a620-100f-1.6.1-6355-full.zip",
+          "size_kb": 860
+        }
+      }
+    },
+    "a630": {
+      "platform": "a630",
+      "display_name": "PowerShot A630",
+      "aliases": [
+        "PowerShot A630"
+      ],
+      "builds": {
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a630-100c-1.6.1-6355-full.zip",
+          "filename": "a630-100c-1.6.1-6355-full.zip",
+          "size_kb": 865
+        }
+      }
+    },
+    "a640": {
+      "platform": "a640",
+      "display_name": "PowerShot A640",
+      "aliases": [
+        "PowerShot A640"
+      ],
+      "builds": {
+        "100b": {
+          "fw_short": "100b",
+          "fw_display": "1.00B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a640-100b-1.6.1-6355-full.zip",
+          "filename": "a640-100b-1.6.1-6355-full.zip",
+          "size_kb": 866
+        }
+      }
+    },
+    "a650": {
+      "platform": "a650",
+      "display_name": "PowerShot A650",
+      "aliases": [
+        "PowerShot A650"
+      ],
+      "builds": {
+        "100d": {
+          "fw_short": "100d",
+          "fw_display": "1.00D",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a650-100d-1.6.1-6355-full.zip",
+          "filename": "a650-100d-1.6.1-6355-full.zip",
+          "size_kb": 814
+        }
+      }
+    },
+    "a700": {
+      "platform": "a700",
+      "display_name": "PowerShot A700",
+      "aliases": [
+        "PowerShot A700"
+      ],
+      "builds": {
+        "100b": {
+          "fw_short": "100b",
+          "fw_display": "1.00B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a700-100b-1.6.1-6355-full.zip",
+          "filename": "a700-100b-1.6.1-6355-full.zip",
+          "size_kb": 860
+        }
+      }
+    },
+    "a710": {
+      "platform": "a710",
+      "display_name": "PowerShot A710",
+      "aliases": [
+        "PowerShot A710"
+      ],
+      "builds": {
+        "100a": {
+          "fw_short": "100a",
+          "fw_display": "1.00A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a710-100a-1.6.1-6355-full.zip",
+          "filename": "a710-100a-1.6.1-6355-full.zip",
+          "size_kb": 865
+        }
+      }
+    },
+    "a720": {
+      "platform": "a720",
+      "display_name": "PowerShot A720",
+      "aliases": [
+        "PowerShot A720"
+      ],
+      "builds": {
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a720-100c-1.6.1-6355-full.zip",
+          "filename": "a720-100c-1.6.1-6355-full.zip",
+          "size_kb": 813
+        }
+      }
+    },
+    "a800": {
+      "platform": "a800",
+      "display_name": "PowerShot A800",
+      "aliases": [
+        "PowerShot A800"
+      ],
+      "builds": {
+        "100b": {
+          "fw_short": "100b",
+          "fw_display": "1.00B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a800-100b-1.6.1-6355-full.zip",
+          "filename": "a800-100b-1.6.1-6355-full.zip",
+          "size_kb": 834
+        },
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a800-100c-1.6.1-6355-full.zip",
+          "filename": "a800-100c-1.6.1-6355-full.zip",
+          "size_kb": 834
+        }
+      }
+    },
+    "a810": {
+      "platform": "a810",
+      "display_name": "PowerShot A810",
+      "aliases": [
+        "PowerShot A810"
+      ],
+      "builds": {
+        "100b": {
+          "fw_short": "100b",
+          "fw_display": "1.00B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a810-100b-1.6.1-6355-full.zip",
+          "filename": "a810-100b-1.6.1-6355-full.zip",
+          "size_kb": 835
+        },
+        "100d": {
+          "fw_short": "100d",
+          "fw_display": "1.00D",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a810-100d-1.6.1-6355-full.zip",
+          "filename": "a810-100d-1.6.1-6355-full.zip",
+          "size_kb": 835
+        },
+        "100e": {
+          "fw_short": "100e",
+          "fw_display": "1.00E",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/a810-100e-1.6.1-6355-full.zip",
+          "filename": "a810-100e-1.6.1-6355-full.zip",
+          "size_kb": 835
+        }
+      }
+    },
+    "d10": {
+      "platform": "d10",
+      "display_name": "PowerShot D10",
+      "aliases": [
+        "PowerShot D10"
+      ],
+      "builds": {
+        "100a": {
+          "fw_short": "100a",
+          "fw_display": "1.00A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/d10-100a-1.6.1-6355-full.zip",
+          "filename": "d10-100a-1.6.1-6355-full.zip",
+          "size_kb": 835
+        },
+        "100b": {
+          "fw_short": "100b",
+          "fw_display": "1.00B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/d10-100b-1.6.1-6355-full.zip",
+          "filename": "d10-100b-1.6.1-6355-full.zip",
+          "size_kb": 835
+        }
+      }
+    },
+    "d20": {
+      "platform": "d20",
+      "display_name": "PowerShot D20",
+      "aliases": [
+        "PowerShot D20"
+      ],
+      "builds": {
+        "100b": {
+          "fw_short": "100b",
+          "fw_display": "1.00B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/d20-100b-1.6.1-6355-full.zip",
+          "filename": "d20-100b-1.6.1-6355-full.zip",
+          "size_kb": 858
+        }
+      }
+    },
+    "d30": {
+      "platform": "d30",
+      "display_name": "PowerShot D30",
+      "aliases": [
+        "PowerShot D30"
+      ],
+      "builds": {
+        "100a": {
+          "fw_short": "100a",
+          "fw_display": "1.00A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/d30-100a-1.6.1-6355-full.zip",
+          "filename": "d30-100a-1.6.1-6355-full.zip",
+          "size_kb": 858
+        }
+      }
+    },
+    "ixus115_elph100hs": {
+      "platform": "ixus115_elph100hs",
+      "display_name": "PowerShot ELPH100HS",
+      "aliases": [
+        "PowerShot ELPH100HS",
+        "Digital IXUS115"
+      ],
+      "builds": {
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus115_elph100hs-100c-1.6.1-6355-full.zip",
+          "filename": "ixus115_elph100hs-100c-1.6.1-6355-full.zip",
+          "size_kb": 835
+        },
+        "101a": {
+          "fw_short": "101a",
+          "fw_display": "1.01A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus115_elph100hs-101a-1.6.1-6355-full.zip",
+          "filename": "ixus115_elph100hs-101a-1.6.1-6355-full.zip",
+          "size_kb": 834
+        },
+        "101b": {
+          "fw_short": "101b",
+          "fw_display": "1.01B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus115_elph100hs-101b-1.6.1-6355-full.zip",
+          "filename": "ixus115_elph100hs-101b-1.6.1-6355-full.zip",
+          "size_kb": 835
+        },
+        "101c": {
+          "fw_short": "101c",
+          "fw_display": "1.01C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus115_elph100hs-101c-1.6.1-6355-full.zip",
+          "filename": "ixus115_elph100hs-101c-1.6.1-6355-full.zip",
+          "size_kb": 835
+        }
+      }
+    },
+    "ixus125_elph110hs": {
+      "platform": "ixus125_elph110hs",
+      "display_name": "PowerShot ELPH110HS",
+      "aliases": [
+        "PowerShot ELPH110HS",
+        "Digital IXUS125"
+      ],
+      "builds": {
+        "100d": {
+          "fw_short": "100d",
+          "fw_display": "1.00D",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus125_elph110hs-100d-1.6.1-6355-full.zip",
+          "filename": "ixus125_elph110hs-100d-1.6.1-6355-full.zip",
+          "size_kb": 837
+        },
+        "100e": {
+          "fw_short": "100e",
+          "fw_display": "1.00E",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus125_elph110hs-100e-1.6.1-6355-full.zip",
+          "filename": "ixus125_elph110hs-100e-1.6.1-6355-full.zip",
+          "size_kb": 837
+        },
+        "101a": {
+          "fw_short": "101a",
+          "fw_display": "1.01A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus125_elph110hs-101a-1.6.1-6355-full.zip",
+          "filename": "ixus125_elph110hs-101a-1.6.1-6355-full.zip",
+          "size_kb": 837
+        }
+      }
+    },
+    "ixus132_elph115": {
+      "platform": "ixus132_elph115",
+      "display_name": "PowerShot ELPH115",
+      "aliases": [
+        "PowerShot ELPH115",
+        "Digital IXUS132"
+      ],
+      "builds": {
+        "100b": {
+          "fw_short": "100b",
+          "fw_display": "1.00B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus132_elph115-100b-1.6.1-6355-full.zip",
+          "filename": "ixus132_elph115-100b-1.6.1-6355-full.zip",
+          "size_kb": 832
+        }
+      }
+    },
+    "ixus135_elph120": {
+      "platform": "ixus135_elph120",
+      "display_name": "PowerShot ELPH120",
+      "aliases": [
+        "PowerShot ELPH120",
+        "Digital IXUS135"
+      ],
+      "builds": {
+        "100b": {
+          "fw_short": "100b",
+          "fw_display": "1.00B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus135_elph120-100b-1.6.1-6355-full.zip",
+          "filename": "ixus135_elph120-100b-1.6.1-6355-full.zip",
+          "size_kb": 832
+        }
+      }
+    },
+    "ixus140_elph130": {
+      "platform": "ixus140_elph130",
+      "display_name": "PowerShot ELPH130",
+      "aliases": [
+        "PowerShot ELPH130",
+        "Digital IXUS140"
+      ],
+      "builds": {
+        "100a": {
+          "fw_short": "100a",
+          "fw_display": "1.00A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus140_elph130-100a-1.6.1-6355-full.zip",
+          "filename": "ixus140_elph130-100a-1.6.1-6355-full.zip",
+          "size_kb": 834
+        },
+        "100b": {
+          "fw_short": "100b",
+          "fw_display": "1.00B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus140_elph130-100b-1.6.1-6355-full.zip",
+          "filename": "ixus140_elph130-100b-1.6.1-6355-full.zip",
+          "size_kb": 834
+        }
+      }
+    },
+    "ixus145_elph135": {
+      "platform": "ixus145_elph135",
+      "display_name": "PowerShot ELPH135",
+      "aliases": [
+        "PowerShot ELPH135",
+        "Digital IXUS145"
+      ],
+      "builds": {
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus145_elph135-100c-1.6.1-6355-full.zip",
+          "filename": "ixus145_elph135-100c-1.6.1-6355-full.zip",
+          "size_kb": 833
+        }
+      }
+    },
+    "ixus150_elph140": {
+      "platform": "ixus150_elph140",
+      "display_name": "PowerShot ELPH140",
+      "aliases": [
+        "PowerShot ELPH140",
+        "Digital IXUS150"
+      ],
+      "builds": {
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus150_elph140-100c-1.6.1-6355-full.zip",
+          "filename": "ixus150_elph140-100c-1.6.1-6355-full.zip",
+          "size_kb": 836
+        }
+      }
+    },
+    "ixus155_elph150": {
+      "platform": "ixus155_elph150",
+      "display_name": "PowerShot ELPH150",
+      "aliases": [
+        "PowerShot ELPH150",
+        "Digital IXUS155"
+      ],
+      "builds": {
+        "100b": {
+          "fw_short": "100b",
+          "fw_display": "1.00B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "ALPHA",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus155_elph150-100b-1.6.1-6355-full_ALPHA.zip",
+          "filename": "ixus155_elph150-100b-1.6.1-6355-full_ALPHA.zip",
+          "size_kb": 832
+        }
+      }
+    },
+    "ixus160_elph160": {
+      "platform": "ixus160_elph160",
+      "display_name": "PowerShot ELPH160",
+      "aliases": [
+        "PowerShot ELPH160",
+        "Digital IXUS160"
+      ],
+      "builds": {
+        "100a": {
+          "fw_short": "100a",
+          "fw_display": "1.00A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus160_elph160-100a-1.6.1-6355-full.zip",
+          "filename": "ixus160_elph160-100a-1.6.1-6355-full.zip",
+          "size_kb": 834
+        },
+        "100b": {
+          "fw_short": "100b",
+          "fw_display": "1.00B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus160_elph160-100b-1.6.1-6355-full.zip",
+          "filename": "ixus160_elph160-100b-1.6.1-6355-full.zip",
+          "size_kb": 834
+        }
+      }
+    },
+    "ixus175_elph180": {
+      "platform": "ixus175_elph180",
+      "display_name": "PowerShot ELPH180",
+      "aliases": [
+        "PowerShot ELPH180",
+        "Digital IXUS175"
+      ],
+      "builds": {
+        "100a": {
+          "fw_short": "100a",
+          "fw_display": "1.00A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus175_elph180-100a-1.6.1-6355-full.zip",
+          "filename": "ixus175_elph180-100a-1.6.1-6355-full.zip",
+          "size_kb": 833
+        },
+        "100b": {
+          "fw_short": "100b",
+          "fw_display": "1.00B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus175_elph180-100b-1.6.1-6355-full.zip",
+          "filename": "ixus175_elph180-100b-1.6.1-6355-full.zip",
+          "size_kb": 833
+        },
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus175_elph180-100c-1.6.1-6355-full.zip",
+          "filename": "ixus175_elph180-100c-1.6.1-6355-full.zip",
+          "size_kb": 833
+        }
+      }
+    },
+    "ixus185_elph185": {
+      "platform": "ixus185_elph185",
+      "display_name": "PowerShot ELPH185",
+      "aliases": [
+        "PowerShot ELPH185",
+        "Digital IXUS185"
+      ],
+      "builds": {
+        "100a": {
+          "fw_short": "100a",
+          "fw_display": "1.00A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus185_elph185-100a-1.6.1-6355-full.zip",
+          "filename": "ixus185_elph185-100a-1.6.1-6355-full.zip",
+          "size_kb": 830
+        }
+      }
+    },
+    "ixus220_elph300hs": {
+      "platform": "ixus220_elph300hs",
+      "display_name": "PowerShot ELPH300HS",
+      "aliases": [
+        "PowerShot ELPH300HS",
+        "Digital IXUS220"
+      ],
+      "builds": {
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus220_elph300hs-100c-1.6.1-6355-full.zip",
+          "filename": "ixus220_elph300hs-100c-1.6.1-6355-full.zip",
+          "size_kb": 832
+        },
+        "101a": {
+          "fw_short": "101a",
+          "fw_display": "1.01A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus220_elph300hs-101a-1.6.1-6355-full.zip",
+          "filename": "ixus220_elph300hs-101a-1.6.1-6355-full.zip",
+          "size_kb": 832
+        },
+        "101c": {
+          "fw_short": "101c",
+          "fw_display": "1.01C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus220_elph300hs-101c-1.6.1-6355-full.zip",
+          "filename": "ixus220_elph300hs-101c-1.6.1-6355-full.zip",
+          "size_kb": 832
+        },
+        "101d": {
+          "fw_short": "101d",
+          "fw_display": "1.01D",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus220_elph300hs-101d-1.6.1-6355-full.zip",
+          "filename": "ixus220_elph300hs-101d-1.6.1-6355-full.zip",
+          "size_kb": 832
+        },
+        "101e": {
+          "fw_short": "101e",
+          "fw_display": "1.01E",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus220_elph300hs-101e-1.6.1-6355-full.zip",
+          "filename": "ixus220_elph300hs-101e-1.6.1-6355-full.zip",
+          "size_kb": 832
+        },
+        "101g": {
+          "fw_short": "101g",
+          "fw_display": "1.01G",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus220_elph300hs-101g-1.6.1-6355-full.zip",
+          "filename": "ixus220_elph300hs-101g-1.6.1-6355-full.zip",
+          "size_kb": 832
+        }
+      }
+    },
+    "ixus230_elph310hs": {
+      "platform": "ixus230_elph310hs",
+      "display_name": "PowerShot ELPH310HS",
+      "aliases": [
+        "PowerShot ELPH310HS",
+        "Digital IXUS230"
+      ],
+      "builds": {
+        "100a": {
+          "fw_short": "100a",
+          "fw_display": "1.00A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus230_elph310hs-100a-1.6.1-6355-full.zip",
+          "filename": "ixus230_elph310hs-100a-1.6.1-6355-full.zip",
+          "size_kb": 833
+        },
+        "100b": {
+          "fw_short": "100b",
+          "fw_display": "1.00B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus230_elph310hs-100b-1.6.1-6355-full.zip",
+          "filename": "ixus230_elph310hs-100b-1.6.1-6355-full.zip",
+          "size_kb": 833
+        },
+        "100e": {
+          "fw_short": "100e",
+          "fw_display": "1.00E",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus230_elph310hs-100e-1.6.1-6355-full.zip",
+          "filename": "ixus230_elph310hs-100e-1.6.1-6355-full.zip",
+          "size_kb": 833
+        }
+      }
+    },
+    "ixus240_elph320hs": {
+      "platform": "ixus240_elph320hs",
+      "display_name": "PowerShot ELPH320HS",
+      "aliases": [
+        "PowerShot ELPH320HS",
+        "Digital IXUS240"
+      ],
+      "builds": {
+        "100d": {
+          "fw_short": "100d",
+          "fw_display": "1.00D",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "ALPHA",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus240_elph320hs-100d-1.6.1-6355-full_ALPHA.zip",
+          "filename": "ixus240_elph320hs-100d-1.6.1-6355-full_ALPHA.zip",
+          "size_kb": 759
+        },
+        "101a": {
+          "fw_short": "101a",
+          "fw_display": "1.01A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "ALPHA",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus240_elph320hs-101a-1.6.1-6355-full_ALPHA.zip",
+          "filename": "ixus240_elph320hs-101a-1.6.1-6355-full_ALPHA.zip",
+          "size_kb": 759
+        },
+        "102a": {
+          "fw_short": "102a",
+          "fw_display": "1.02A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "ALPHA",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus240_elph320hs-102a-1.6.1-6355-full_ALPHA.zip",
+          "filename": "ixus240_elph320hs-102a-1.6.1-6355-full_ALPHA.zip",
+          "size_kb": 758
+        }
+      }
+    },
+    "ixus255_elph330hs": {
+      "platform": "ixus255_elph330hs",
+      "display_name": "PowerShot ELPH330HS",
+      "aliases": [
+        "PowerShot ELPH330HS",
+        "Digital IXUS255"
+      ],
+      "builds": {
+        "100f": {
+          "fw_short": "100f",
+          "fw_display": "1.00F",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "BETA",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus255_elph330hs-100f-1.6.1-6355-full_BETA.zip",
+          "filename": "ixus255_elph330hs-100f-1.6.1-6355-full_BETA.zip",
+          "size_kb": 833
+        },
+        "100h": {
+          "fw_short": "100h",
+          "fw_display": "1.00H",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "BETA",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus255_elph330hs-100h-1.6.1-6355-full_BETA.zip",
+          "filename": "ixus255_elph330hs-100h-1.6.1-6355-full_BETA.zip",
+          "size_kb": 833
+        }
+      }
+    },
+    "ixus275_elph350hs": {
+      "platform": "ixus275_elph350hs",
+      "display_name": "PowerShot ELPH350HS",
+      "aliases": [
+        "PowerShot ELPH350HS",
+        "Digital IXUS275"
+      ],
+      "builds": {
+        "100a": {
+          "fw_short": "100a",
+          "fw_display": "1.00A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus275_elph350hs-100a-1.6.1-6355-full.zip",
+          "filename": "ixus275_elph350hs-100a-1.6.1-6355-full.zip",
+          "size_kb": 827
+        }
+      }
+    },
+    "ixus310_elph500hs": {
+      "platform": "ixus310_elph500hs",
+      "display_name": "PowerShot ELPH500HS",
+      "aliases": [
+        "PowerShot ELPH500HS",
+        "Digital IXUS310"
+      ],
+      "builds": {
+        "100a": {
+          "fw_short": "100a",
+          "fw_display": "1.00A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus310_elph500hs-100a-1.6.1-6355-full.zip",
+          "filename": "ixus310_elph500hs-100a-1.6.1-6355-full.zip",
+          "size_kb": 839
+        },
+        "101a": {
+          "fw_short": "101a",
+          "fw_display": "1.01A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus310_elph500hs-101a-1.6.1-6355-full.zip",
+          "filename": "ixus310_elph500hs-101a-1.6.1-6355-full.zip",
+          "size_kb": 839
+        },
+        "101b": {
+          "fw_short": "101b",
+          "fw_display": "1.01B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus310_elph500hs-101b-1.6.1-6355-full.zip",
+          "filename": "ixus310_elph500hs-101b-1.6.1-6355-full.zip",
+          "size_kb": 840
+        },
+        "101c": {
+          "fw_short": "101c",
+          "fw_display": "1.01C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus310_elph500hs-101c-1.6.1-6355-full.zip",
+          "filename": "ixus310_elph500hs-101c-1.6.1-6355-full.zip",
+          "size_kb": 840
+        }
+      }
+    },
+    "g10": {
+      "platform": "g10",
+      "display_name": "PowerShot G10",
+      "aliases": [
+        "PowerShot G10"
+      ],
+      "builds": {
+        "102a": {
+          "fw_short": "102a",
+          "fw_display": "1.02A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/g10-102a-1.6.1-6355-full.zip",
+          "filename": "g10-102a-1.6.1-6355-full.zip",
+          "size_kb": 840
+        },
+        "103b": {
+          "fw_short": "103b",
+          "fw_display": "1.03B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/g10-103b-1.6.1-6355-full.zip",
+          "filename": "g10-103b-1.6.1-6355-full.zip",
+          "size_kb": 840
+        },
+        "104a": {
+          "fw_short": "104a",
+          "fw_display": "1.04A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/g10-104a-1.6.1-6355-full.zip",
+          "filename": "g10-104a-1.6.1-6355-full.zip",
+          "size_kb": 840
+        }
+      }
+    },
+    "g11": {
+      "platform": "g11",
+      "display_name": "PowerShot G11",
+      "aliases": [
+        "PowerShot G11"
+      ],
+      "builds": {
+        "100f": {
+          "fw_short": "100f",
+          "fw_display": "1.00F",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/g11-100f-1.6.1-6355-full.zip",
+          "filename": "g11-100f-1.6.1-6355-full.zip",
+          "size_kb": 758
+        },
+        "100h": {
+          "fw_short": "100h",
+          "fw_display": "1.00H",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/g11-100h-1.6.1-6355-full.zip",
+          "filename": "g11-100h-1.6.1-6355-full.zip",
+          "size_kb": 758
+        },
+        "100j": {
+          "fw_short": "100j",
+          "fw_display": "1.00J",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/g11-100j-1.6.1-6355-full.zip",
+          "filename": "g11-100j-1.6.1-6355-full.zip",
+          "size_kb": 758
+        },
+        "100k": {
+          "fw_short": "100k",
+          "fw_display": "1.00K",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/g11-100k-1.6.1-6355-full.zip",
+          "filename": "g11-100k-1.6.1-6355-full.zip",
+          "size_kb": 758
+        },
+        "100l": {
+          "fw_short": "100l",
+          "fw_display": "1.00L",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/g11-100l-1.6.1-6355-full.zip",
+          "filename": "g11-100l-1.6.1-6355-full.zip",
+          "size_kb": 758
+        }
+      }
+    },
+    "g12": {
+      "platform": "g12",
+      "display_name": "PowerShot G12",
+      "aliases": [
+        "PowerShot G12"
+      ],
+      "builds": {
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/g12-100c-1.6.1-6355-full.zip",
+          "filename": "g12-100c-1.6.1-6355-full.zip",
+          "size_kb": 838
+        },
+        "100e": {
+          "fw_short": "100e",
+          "fw_display": "1.00E",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/g12-100e-1.6.1-6355-full.zip",
+          "filename": "g12-100e-1.6.1-6355-full.zip",
+          "size_kb": 838
+        },
+        "100f": {
+          "fw_short": "100f",
+          "fw_display": "1.00F",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/g12-100f-1.6.1-6355-full.zip",
+          "filename": "g12-100f-1.6.1-6355-full.zip",
+          "size_kb": 838
+        },
+        "100g": {
+          "fw_short": "100g",
+          "fw_display": "1.00G",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/g12-100g-1.6.1-6355-full.zip",
+          "filename": "g12-100g-1.6.1-6355-full.zip",
+          "size_kb": 838
+        }
+      }
+    },
+    "g15": {
+      "platform": "g15",
+      "display_name": "PowerShot G15",
+      "aliases": [
+        "PowerShot G15"
+      ],
+      "builds": {
+        "100b": {
+          "fw_short": "100b",
+          "fw_display": "1.00B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/g15-100b-1.6.1-6355-full.zip",
+          "filename": "g15-100b-1.6.1-6355-full.zip",
+          "size_kb": 839
+        },
+        "100e": {
+          "fw_short": "100e",
+          "fw_display": "1.00E",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/g15-100e-1.6.1-6355-full.zip",
+          "filename": "g15-100e-1.6.1-6355-full.zip",
+          "size_kb": 839
+        }
+      }
+    },
+    "g16": {
+      "platform": "g16",
+      "display_name": "PowerShot G16",
+      "aliases": [
+        "PowerShot G16"
+      ],
+      "builds": {
+        "100h": {
+          "fw_short": "100h",
+          "fw_display": "1.00H",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/g16-100h-1.6.1-6355-full.zip",
+          "filename": "g16-100h-1.6.1-6355-full.zip",
+          "size_kb": 754
+        },
+        "101a": {
+          "fw_short": "101a",
+          "fw_display": "1.01A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/g16-101a-1.6.1-6355-full.zip",
+          "filename": "g16-101a-1.6.1-6355-full.zip",
+          "size_kb": 754
+        },
+        "101b": {
+          "fw_short": "101b",
+          "fw_display": "1.01B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/g16-101b-1.6.1-6355-full.zip",
+          "filename": "g16-101b-1.6.1-6355-full.zip",
+          "size_kb": 754
+        },
+        "101c": {
+          "fw_short": "101c",
+          "fw_display": "1.01C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/g16-101c-1.6.1-6355-full.zip",
+          "filename": "g16-101c-1.6.1-6355-full.zip",
+          "size_kb": 754
+        }
+      }
+    },
+    "g1x": {
+      "platform": "g1x",
+      "display_name": "PowerShot G1X",
+      "aliases": [
+        "PowerShot G1X"
+      ],
+      "builds": {
+        "100e": {
+          "fw_short": "100e",
+          "fw_display": "1.00E",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/g1x-100e-1.6.1-6355-full.zip",
+          "filename": "g1x-100e-1.6.1-6355-full.zip",
+          "size_kb": 838
+        },
+        "100f": {
+          "fw_short": "100f",
+          "fw_display": "1.00F",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/g1x-100f-1.6.1-6355-full.zip",
+          "filename": "g1x-100f-1.6.1-6355-full.zip",
+          "size_kb": 838
+        },
+        "100g": {
+          "fw_short": "100g",
+          "fw_display": "1.00G",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/g1x-100g-1.6.1-6355-full.zip",
+          "filename": "g1x-100g-1.6.1-6355-full.zip",
+          "size_kb": 839
+        },
+        "101a": {
+          "fw_short": "101a",
+          "fw_display": "1.01A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/g1x-101a-1.6.1-6355-full.zip",
+          "filename": "g1x-101a-1.6.1-6355-full.zip",
+          "size_kb": 839
+        }
+      }
+    },
+    "g5x": {
+      "platform": "g5x",
+      "display_name": "PowerShot G5X",
+      "aliases": [
+        "PowerShot G5X"
+      ],
+      "builds": {
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/g5x-100c-1.6.1-6355-full.zip",
+          "filename": "g5x-100c-1.6.1-6355-full.zip",
+          "size_kb": 837
+        },
+        "101a": {
+          "fw_short": "101a",
+          "fw_display": "1.01A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/g5x-101a-1.6.1-6355-full.zip",
+          "filename": "g5x-101a-1.6.1-6355-full.zip",
+          "size_kb": 837
+        },
+        "101b": {
+          "fw_short": "101b",
+          "fw_display": "1.01B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/g5x-101b-1.6.1-6355-full.zip",
+          "filename": "g5x-101b-1.6.1-6355-full.zip",
+          "size_kb": 837
+        },
+        "101c": {
+          "fw_short": "101c",
+          "fw_display": "1.01C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/g5x-101c-1.6.1-6355-full.zip",
+          "filename": "g5x-101c-1.6.1-6355-full.zip",
+          "size_kb": 837
+        },
+        "101d": {
+          "fw_short": "101d",
+          "fw_display": "1.01D",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/g5x-101d-1.6.1-6355-full.zip",
+          "filename": "g5x-101d-1.6.1-6355-full.zip",
+          "size_kb": 838
+        },
+        "101e": {
+          "fw_short": "101e",
+          "fw_display": "1.01E",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/g5x-101e-1.6.1-6355-full.zip",
+          "filename": "g5x-101e-1.6.1-6355-full.zip",
+          "size_kb": 838
+        },
+        "110a": {
+          "fw_short": "110a",
+          "fw_display": "1.10A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/g5x-110a-1.6.1-6355-full.zip",
+          "filename": "g5x-110a-1.6.1-6355-full.zip",
+          "size_kb": 838
+        }
+      }
+    },
+    "g7": {
+      "platform": "g7",
+      "display_name": "PowerShot G7",
+      "aliases": [
+        "PowerShot G7"
+      ],
+      "builds": {
+        "100e": {
+          "fw_short": "100e",
+          "fw_display": "1.00E",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/g7-100e-1.6.1-6355-full.zip",
+          "filename": "g7-100e-1.6.1-6355-full.zip",
+          "size_kb": 863
+        },
+        "100g": {
+          "fw_short": "100g",
+          "fw_display": "1.00G",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/g7-100g-1.6.1-6355-full.zip",
+          "filename": "g7-100g-1.6.1-6355-full.zip",
+          "size_kb": 864
+        },
+        "100i": {
+          "fw_short": "100i",
+          "fw_display": "1.00I",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/g7-100i-1.6.1-6355-full.zip",
+          "filename": "g7-100i-1.6.1-6355-full.zip",
+          "size_kb": 863
+        },
+        "100j": {
+          "fw_short": "100j",
+          "fw_display": "1.00J",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/g7-100j-1.6.1-6355-full.zip",
+          "filename": "g7-100j-1.6.1-6355-full.zip",
+          "size_kb": 864
+        }
+      }
+    },
+    "g7x": {
+      "platform": "g7x",
+      "display_name": "PowerShot G7X",
+      "aliases": [
+        "PowerShot G7X"
+      ],
+      "builds": {
+        "100b": {
+          "fw_short": "100b",
+          "fw_display": "1.00B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/g7x-100b-1.6.1-6355-full.zip",
+          "filename": "g7x-100b-1.6.1-6355-full.zip",
+          "size_kb": 758
+        },
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/g7x-100c-1.6.1-6355-full.zip",
+          "filename": "g7x-100c-1.6.1-6355-full.zip",
+          "size_kb": 758
+        },
+        "100d": {
+          "fw_short": "100d",
+          "fw_display": "1.00D",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/g7x-100d-1.6.1-6355-full.zip",
+          "filename": "g7x-100d-1.6.1-6355-full.zip",
+          "size_kb": 758
+        }
+      }
+    },
+    "g7x2": {
+      "platform": "g7x2",
+      "display_name": "PowerShot G7X2",
+      "aliases": [
+        "PowerShot G7X2"
+      ],
+      "builds": {
+        "101a": {
+          "fw_short": "101a",
+          "fw_display": "1.01A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "BETA",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/g7x2-101a-1.6.1-6355-full_BETA.zip",
+          "filename": "g7x2-101a-1.6.1-6355-full_BETA.zip",
+          "size_kb": 840
+        },
+        "110b": {
+          "fw_short": "110b",
+          "fw_display": "1.10B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "BETA",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/g7x2-110b-1.6.1-6355-full_BETA.zip",
+          "filename": "g7x2-110b-1.6.1-6355-full_BETA.zip",
+          "size_kb": 840
+        },
+        "120a": {
+          "fw_short": "120a",
+          "fw_display": "1.20A",
+          "chdk_ver": "1.7.0",
+          "rev": "6358",
+          "stability": "ALPHA",
+          "base_url": "https://mighty-hoernsche.de/trunk/",
+          "rel_url": "bins/g7x2-120a-1.7.0-6358-full_ALPHA.zip",
+          "filename": "g7x2-120a-1.7.0-6358-full_ALPHA.zip",
+          "size_kb": 847
+        }
+      }
+    },
+    "g9": {
+      "platform": "g9",
+      "display_name": "PowerShot G9",
+      "aliases": [
+        "PowerShot G9"
+      ],
+      "builds": {
+        "100d": {
+          "fw_short": "100d",
+          "fw_display": "1.00D",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/g9-100d-1.6.1-6355-full.zip",
+          "filename": "g9-100d-1.6.1-6355-full.zip",
+          "size_kb": 814
+        },
+        "100f": {
+          "fw_short": "100f",
+          "fw_display": "1.00F",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/g9-100f-1.6.1-6355-full.zip",
+          "filename": "g9-100f-1.6.1-6355-full.zip",
+          "size_kb": 814
+        },
+        "100g": {
+          "fw_short": "100g",
+          "fw_display": "1.00G",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/g9-100g-1.6.1-6355-full.zip",
+          "filename": "g9-100g-1.6.1-6355-full.zip",
+          "size_kb": 814
+        },
+        "100h": {
+          "fw_short": "100h",
+          "fw_display": "1.00H",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/g9-100h-1.6.1-6355-full.zip",
+          "filename": "g9-100h-1.6.1-6355-full.zip",
+          "size_kb": 814
+        },
+        "100i": {
+          "fw_short": "100i",
+          "fw_display": "1.00I",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/g9-100i-1.6.1-6355-full.zip",
+          "filename": "g9-100i-1.6.1-6355-full.zip",
+          "size_kb": 814
+        }
+      }
+    },
+    "ixus100_sd780": {
+      "platform": "ixus100_sd780",
+      "display_name": "Digital IXUS100",
+      "aliases": [
+        "Digital IXUS100",
+        "PowerShot SD780"
+      ],
+      "builds": {
+        "100b": {
+          "fw_short": "100b",
+          "fw_display": "1.00B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus100_sd780-100b-1.6.1-6355-full.zip",
+          "filename": "ixus100_sd780-100b-1.6.1-6355-full.zip",
+          "size_kb": 834
+        },
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus100_sd780-100c-1.6.1-6355-full.zip",
+          "filename": "ixus100_sd780-100c-1.6.1-6355-full.zip",
+          "size_kb": 834
+        }
+      }
+    },
+    "ixus1000_sd4500": {
+      "platform": "ixus1000_sd4500",
+      "display_name": "Digital IXUS1000",
+      "aliases": [
+        "Digital IXUS1000",
+        "PowerShot SD4500"
+      ],
+      "builds": {
+        "100b": {
+          "fw_short": "100b",
+          "fw_display": "1.00B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus1000_sd4500-100b-1.6.1-6355-full.zip",
+          "filename": "ixus1000_sd4500-100b-1.6.1-6355-full.zip",
+          "size_kb": 839
+        },
+        "100d": {
+          "fw_short": "100d",
+          "fw_display": "1.00D",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus1000_sd4500-100d-1.6.1-6355-full.zip",
+          "filename": "ixus1000_sd4500-100d-1.6.1-6355-full.zip",
+          "size_kb": 839
+        },
+        "100f": {
+          "fw_short": "100f",
+          "fw_display": "1.00F",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus1000_sd4500-100f-1.6.1-6355-full.zip",
+          "filename": "ixus1000_sd4500-100f-1.6.1-6355-full.zip",
+          "size_kb": 839
+        },
+        "101a": {
+          "fw_short": "101a",
+          "fw_display": "1.01A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus1000_sd4500-101a-1.6.1-6355-full.zip",
+          "filename": "ixus1000_sd4500-101a-1.6.1-6355-full.zip",
+          "size_kb": 835
+        },
+        "102b": {
+          "fw_short": "102b",
+          "fw_display": "1.02B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus1000_sd4500-102b-1.6.1-6355-full.zip",
+          "filename": "ixus1000_sd4500-102b-1.6.1-6355-full.zip",
+          "size_kb": 839
+        },
+        "102c": {
+          "fw_short": "102c",
+          "fw_display": "1.02C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus1000_sd4500-102c-1.6.1-6355-full.zip",
+          "filename": "ixus1000_sd4500-102c-1.6.1-6355-full.zip",
+          "size_kb": 835
+        },
+        "102d": {
+          "fw_short": "102d",
+          "fw_display": "1.02D",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus1000_sd4500-102d-1.6.1-6355-full.zip",
+          "filename": "ixus1000_sd4500-102d-1.6.1-6355-full.zip",
+          "size_kb": 836
+        },
+        "102e": {
+          "fw_short": "102e",
+          "fw_display": "1.02E",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus1000_sd4500-102e-1.6.1-6355-full.zip",
+          "filename": "ixus1000_sd4500-102e-1.6.1-6355-full.zip",
+          "size_kb": 835
+        }
+      }
+    },
+    "ixus105_sd1300": {
+      "platform": "ixus105_sd1300",
+      "display_name": "Digital IXUS105",
+      "aliases": [
+        "Digital IXUS105",
+        "PowerShot SD1300"
+      ],
+      "builds": {
+        "100b": {
+          "fw_short": "100b",
+          "fw_display": "1.00B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus105_sd1300-100b-1.6.1-6355-full.zip",
+          "filename": "ixus105_sd1300-100b-1.6.1-6355-full.zip",
+          "size_kb": 835
+        },
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus105_sd1300-100c-1.6.1-6355-full.zip",
+          "filename": "ixus105_sd1300-100c-1.6.1-6355-full.zip",
+          "size_kb": 835
+        },
+        "100d": {
+          "fw_short": "100d",
+          "fw_display": "1.00D",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus105_sd1300-100d-1.6.1-6355-full.zip",
+          "filename": "ixus105_sd1300-100d-1.6.1-6355-full.zip",
+          "size_kb": 836
+        }
+      }
+    },
+    "ixus110_sd960": {
+      "platform": "ixus110_sd960",
+      "display_name": "Digital IXUS110",
+      "aliases": [
+        "Digital IXUS110",
+        "PowerShot SD960"
+      ],
+      "builds": {
+        "100b": {
+          "fw_short": "100b",
+          "fw_display": "1.00B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus110_sd960-100b-1.6.1-6355-full.zip",
+          "filename": "ixus110_sd960-100b-1.6.1-6355-full.zip",
+          "size_kb": 838
+        },
+        "101d": {
+          "fw_short": "101d",
+          "fw_display": "1.01D",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus110_sd960-101d-1.6.1-6355-full.zip",
+          "filename": "ixus110_sd960-101d-1.6.1-6355-full.zip",
+          "size_kb": 838
+        },
+        "101f": {
+          "fw_short": "101f",
+          "fw_display": "1.01F",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus110_sd960-101f-1.6.1-6355-full.zip",
+          "filename": "ixus110_sd960-101f-1.6.1-6355-full.zip",
+          "size_kb": 839
+        },
+        "101g": {
+          "fw_short": "101g",
+          "fw_display": "1.01G",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus110_sd960-101g-1.6.1-6355-full.zip",
+          "filename": "ixus110_sd960-101g-1.6.1-6355-full.zip",
+          "size_kb": 839
+        }
+      }
+    },
+    "ixus120_sd940": {
+      "platform": "ixus120_sd940",
+      "display_name": "Digital IXUS120",
+      "aliases": [
+        "Digital IXUS120",
+        "PowerShot SD940"
+      ],
+      "builds": {
+        "100e": {
+          "fw_short": "100e",
+          "fw_display": "1.00E",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus120_sd940-100e-1.6.1-6355-full.zip",
+          "filename": "ixus120_sd940-100e-1.6.1-6355-full.zip",
+          "size_kb": 835
+        },
+        "101a": {
+          "fw_short": "101a",
+          "fw_display": "1.01A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus120_sd940-101a-1.6.1-6355-full.zip",
+          "filename": "ixus120_sd940-101a-1.6.1-6355-full.zip",
+          "size_kb": 835
+        },
+        "102c": {
+          "fw_short": "102c",
+          "fw_display": "1.02C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus120_sd940-102c-1.6.1-6355-full.zip",
+          "filename": "ixus120_sd940-102c-1.6.1-6355-full.zip",
+          "size_kb": 835
+        },
+        "103b": {
+          "fw_short": "103b",
+          "fw_display": "1.03B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus120_sd940-103b-1.6.1-6355-full.zip",
+          "filename": "ixus120_sd940-103b-1.6.1-6355-full.zip",
+          "size_kb": 835
+        },
+        "103c": {
+          "fw_short": "103c",
+          "fw_display": "1.03C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus120_sd940-103c-1.6.1-6355-full.zip",
+          "filename": "ixus120_sd940-103c-1.6.1-6355-full.zip",
+          "size_kb": 835
+        }
+      }
+    },
+    "ixus130_sd1400": {
+      "platform": "ixus130_sd1400",
+      "display_name": "Digital IXUS130",
+      "aliases": [
+        "Digital IXUS130",
+        "PowerShot SD1400"
+      ],
+      "builds": {
+        "100a": {
+          "fw_short": "100a",
+          "fw_display": "1.00A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus130_sd1400-100a-1.6.1-6355-full.zip",
+          "filename": "ixus130_sd1400-100a-1.6.1-6355-full.zip",
+          "size_kb": 833
+        },
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus130_sd1400-100c-1.6.1-6355-full.zip",
+          "filename": "ixus130_sd1400-100c-1.6.1-6355-full.zip",
+          "size_kb": 833
+        }
+      }
+    },
+    "ixus200_sd980": {
+      "platform": "ixus200_sd980",
+      "display_name": "Digital IXUS200",
+      "aliases": [
+        "Digital IXUS200",
+        "PowerShot SD980"
+      ],
+      "builds": {
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus200_sd980-100c-1.6.1-6355-full.zip",
+          "filename": "ixus200_sd980-100c-1.6.1-6355-full.zip",
+          "size_kb": 836
+        },
+        "101c": {
+          "fw_short": "101c",
+          "fw_display": "1.01C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus200_sd980-101c-1.6.1-6355-full.zip",
+          "filename": "ixus200_sd980-101c-1.6.1-6355-full.zip",
+          "size_kb": 835
+        },
+        "101d": {
+          "fw_short": "101d",
+          "fw_display": "1.01D",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus200_sd980-101d-1.6.1-6355-full.zip",
+          "filename": "ixus200_sd980-101d-1.6.1-6355-full.zip",
+          "size_kb": 836
+        }
+      }
+    },
+    "ixus30_sd200": {
+      "platform": "ixus30_sd200",
+      "display_name": "Digital IXUS30",
+      "aliases": [
+        "Digital IXUS30",
+        "PowerShot SD200"
+      ],
+      "builds": {
+        "100k": {
+          "fw_short": "100k",
+          "fw_display": "1.00K",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus30_sd200-100k-1.6.1-6355-full.zip",
+          "filename": "ixus30_sd200-100k-1.6.1-6355-full.zip",
+          "size_kb": 860
+        }
+      }
+    },
+    "ixus300_sd4000": {
+      "platform": "ixus300_sd4000",
+      "display_name": "Digital IXUS300",
+      "aliases": [
+        "Digital IXUS300",
+        "PowerShot SD4000"
+      ],
+      "builds": {
+        "100d": {
+          "fw_short": "100d",
+          "fw_display": "1.00D",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus300_sd4000-100d-1.6.1-6355-full.zip",
+          "filename": "ixus300_sd4000-100d-1.6.1-6355-full.zip",
+          "size_kb": 841
+        }
+      }
+    },
+    "ixus40_sd300": {
+      "platform": "ixus40_sd300",
+      "display_name": "Digital IXUS40",
+      "aliases": [
+        "Digital IXUS40",
+        "PowerShot SD300"
+      ],
+      "builds": {
+        "100j": {
+          "fw_short": "100j",
+          "fw_display": "1.00J",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus40_sd300-100j-1.6.1-6355-full.zip",
+          "filename": "ixus40_sd300-100j-1.6.1-6355-full.zip",
+          "size_kb": 855
+        },
+        "100k": {
+          "fw_short": "100k",
+          "fw_display": "1.00K",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus40_sd300-100k-1.6.1-6355-full.zip",
+          "filename": "ixus40_sd300-100k-1.6.1-6355-full.zip",
+          "size_kb": 855
+        }
+      }
+    },
+    "ixus50_sd400": {
+      "platform": "ixus50_sd400",
+      "display_name": "Digital IXUS50",
+      "aliases": [
+        "Digital IXUS50",
+        "PowerShot SD400"
+      ],
+      "builds": {
+        "101a": {
+          "fw_short": "101a",
+          "fw_display": "1.01A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus50_sd400-101a-1.6.1-6355-full.zip",
+          "filename": "ixus50_sd400-101a-1.6.1-6355-full.zip",
+          "size_kb": 856
+        },
+        "101b": {
+          "fw_short": "101b",
+          "fw_display": "1.01B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus50_sd400-101b-1.6.1-6355-full.zip",
+          "filename": "ixus50_sd400-101b-1.6.1-6355-full.zip",
+          "size_kb": 856
+        }
+      }
+    },
+    "ixus55_sd450": {
+      "platform": "ixus55_sd450",
+      "display_name": "Digital IXUS55",
+      "aliases": [
+        "Digital IXUS55",
+        "PowerShot SD450"
+      ],
+      "builds": {
+        "100b": {
+          "fw_short": "100b",
+          "fw_display": "1.00B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus55_sd450-100b-1.6.1-6355-full.zip",
+          "filename": "ixus55_sd450-100b-1.6.1-6355-full.zip",
+          "size_kb": 856
+        },
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus55_sd450-100c-1.6.1-6355-full.zip",
+          "filename": "ixus55_sd450-100c-1.6.1-6355-full.zip",
+          "size_kb": 856
+        },
+        "100d": {
+          "fw_short": "100d",
+          "fw_display": "1.00D",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus55_sd450-100d-1.6.1-6355-full.zip",
+          "filename": "ixus55_sd450-100d-1.6.1-6355-full.zip",
+          "size_kb": 856
+        }
+      }
+    },
+    "ixus60_sd600": {
+      "platform": "ixus60_sd600",
+      "display_name": "Digital IXUS60",
+      "aliases": [
+        "Digital IXUS60",
+        "PowerShot SD600"
+      ],
+      "builds": {
+        "100a": {
+          "fw_short": "100a",
+          "fw_display": "1.00A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus60_sd600-100a-1.6.1-6355-full.zip",
+          "filename": "ixus60_sd600-100a-1.6.1-6355-full.zip",
+          "size_kb": 853
+        },
+        "100d": {
+          "fw_short": "100d",
+          "fw_display": "1.00D",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus60_sd600-100d-1.6.1-6355-full.zip",
+          "filename": "ixus60_sd600-100d-1.6.1-6355-full.zip",
+          "size_kb": 853
+        }
+      }
+    },
+    "ixus65_sd630": {
+      "platform": "ixus65_sd630",
+      "display_name": "Digital IXUS65",
+      "aliases": [
+        "Digital IXUS65",
+        "PowerShot SD630"
+      ],
+      "builds": {
+        "100a": {
+          "fw_short": "100a",
+          "fw_display": "1.00A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus65_sd630-100a-1.6.1-6355-full.zip",
+          "filename": "ixus65_sd630-100a-1.6.1-6355-full.zip",
+          "size_kb": 853
+        }
+      }
+    },
+    "ixus70_sd1000": {
+      "platform": "ixus70_sd1000",
+      "display_name": "Digital IXUS70",
+      "aliases": [
+        "Digital IXUS70",
+        "PowerShot SD1000"
+      ],
+      "builds": {
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus70_sd1000-100c-1.6.1-6355-full.zip",
+          "filename": "ixus70_sd1000-100c-1.6.1-6355-full.zip",
+          "size_kb": 861
+        },
+        "101a": {
+          "fw_short": "101a",
+          "fw_display": "1.01A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus70_sd1000-101a-1.6.1-6355-full.zip",
+          "filename": "ixus70_sd1000-101a-1.6.1-6355-full.zip",
+          "size_kb": 861
+        },
+        "101b": {
+          "fw_short": "101b",
+          "fw_display": "1.01B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus70_sd1000-101b-1.6.1-6355-full.zip",
+          "filename": "ixus70_sd1000-101b-1.6.1-6355-full.zip",
+          "size_kb": 861
+        },
+        "102a": {
+          "fw_short": "102a",
+          "fw_display": "1.02A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus70_sd1000-102a-1.6.1-6355-full.zip",
+          "filename": "ixus70_sd1000-102a-1.6.1-6355-full.zip",
+          "size_kb": 861
+        }
+      }
+    },
+    "ixus700_sd500": {
+      "platform": "ixus700_sd500",
+      "display_name": "Digital IXUS700",
+      "aliases": [
+        "Digital IXUS700",
+        "PowerShot SD500"
+      ],
+      "builds": {
+        "101a": {
+          "fw_short": "101a",
+          "fw_display": "1.01A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus700_sd500-101a-1.6.1-6355-full.zip",
+          "filename": "ixus700_sd500-101a-1.6.1-6355-full.zip",
+          "size_kb": 860
+        },
+        "101b": {
+          "fw_short": "101b",
+          "fw_display": "1.01B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus700_sd500-101b-1.6.1-6355-full.zip",
+          "filename": "ixus700_sd500-101b-1.6.1-6355-full.zip",
+          "size_kb": 860
+        }
+      }
+    },
+    "ixus75_sd750": {
+      "platform": "ixus75_sd750",
+      "display_name": "Digital IXUS75",
+      "aliases": [
+        "Digital IXUS75",
+        "PowerShot SD750"
+      ],
+      "builds": {
+        "100b": {
+          "fw_short": "100b",
+          "fw_display": "1.00B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus75_sd750-100b-1.6.1-6355-full.zip",
+          "filename": "ixus75_sd750-100b-1.6.1-6355-full.zip",
+          "size_kb": 859
+        },
+        "101a": {
+          "fw_short": "101a",
+          "fw_display": "1.01A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus75_sd750-101a-1.6.1-6355-full.zip",
+          "filename": "ixus75_sd750-101a-1.6.1-6355-full.zip",
+          "size_kb": 859
+        },
+        "101b": {
+          "fw_short": "101b",
+          "fw_display": "1.01B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus75_sd750-101b-1.6.1-6355-full.zip",
+          "filename": "ixus75_sd750-101b-1.6.1-6355-full.zip",
+          "size_kb": 859
+        },
+        "102a": {
+          "fw_short": "102a",
+          "fw_display": "1.02A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus75_sd750-102a-1.6.1-6355-full.zip",
+          "filename": "ixus75_sd750-102a-1.6.1-6355-full.zip",
+          "size_kb": 859
+        }
+      }
+    },
+    "ixus750_sd550": {
+      "platform": "ixus750_sd550",
+      "display_name": "Digital IXUS750",
+      "aliases": [
+        "Digital IXUS750",
+        "PowerShot SD550"
+      ],
+      "builds": {
+        "100f": {
+          "fw_short": "100f",
+          "fw_display": "1.00F",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus750_sd550-100f-1.6.1-6355-full.zip",
+          "filename": "ixus750_sd550-100f-1.6.1-6355-full.zip",
+          "size_kb": 859
+        },
+        "100g": {
+          "fw_short": "100g",
+          "fw_display": "1.00G",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus750_sd550-100g-1.6.1-6355-full.zip",
+          "filename": "ixus750_sd550-100g-1.6.1-6355-full.zip",
+          "size_kb": 859
+        },
+        "100h": {
+          "fw_short": "100h",
+          "fw_display": "1.00H",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus750_sd550-100h-1.6.1-6355-full.zip",
+          "filename": "ixus750_sd550-100h-1.6.1-6355-full.zip",
+          "size_kb": 859
+        }
+      }
+    },
+    "ixus80_sd1100": {
+      "platform": "ixus80_sd1100",
+      "display_name": "Digital IXUS80",
+      "aliases": [
+        "Digital IXUS80",
+        "PowerShot SD1100"
+      ],
+      "builds": {
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus80_sd1100-100c-1.6.1-6355-full.zip",
+          "filename": "ixus80_sd1100-100c-1.6.1-6355-full.zip",
+          "size_kb": 836
+        },
+        "101a": {
+          "fw_short": "101a",
+          "fw_display": "1.01A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus80_sd1100-101a-1.6.1-6355-full.zip",
+          "filename": "ixus80_sd1100-101a-1.6.1-6355-full.zip",
+          "size_kb": 836
+        },
+        "101b": {
+          "fw_short": "101b",
+          "fw_display": "1.01B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus80_sd1100-101b-1.6.1-6355-full.zip",
+          "filename": "ixus80_sd1100-101b-1.6.1-6355-full.zip",
+          "size_kb": 836
+        }
+      }
+    },
+    "ixus800_sd700": {
+      "platform": "ixus800_sd700",
+      "display_name": "Digital IXUS800",
+      "aliases": [
+        "Digital IXUS800",
+        "PowerShot SD700"
+      ],
+      "builds": {
+        "100b": {
+          "fw_short": "100b",
+          "fw_display": "1.00B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus800_sd700-100b-1.6.1-6355-full.zip",
+          "filename": "ixus800_sd700-100b-1.6.1-6355-full.zip",
+          "size_kb": 859
+        },
+        "101a": {
+          "fw_short": "101a",
+          "fw_display": "1.01A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus800_sd700-101a-1.6.1-6355-full.zip",
+          "filename": "ixus800_sd700-101a-1.6.1-6355-full.zip",
+          "size_kb": 859
+        },
+        "101b": {
+          "fw_short": "101b",
+          "fw_display": "1.01B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus800_sd700-101b-1.6.1-6355-full.zip",
+          "filename": "ixus800_sd700-101b-1.6.1-6355-full.zip",
+          "size_kb": 859
+        }
+      }
+    },
+    "ixus85_sd770": {
+      "platform": "ixus85_sd770",
+      "display_name": "Digital IXUS85",
+      "aliases": [
+        "Digital IXUS85",
+        "PowerShot SD770"
+      ],
+      "builds": {
+        "100a": {
+          "fw_short": "100a",
+          "fw_display": "1.00A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus85_sd770-100a-1.6.1-6355-full.zip",
+          "filename": "ixus85_sd770-100a-1.6.1-6355-full.zip",
+          "size_kb": 835
+        },
+        "100b": {
+          "fw_short": "100b",
+          "fw_display": "1.00B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus85_sd770-100b-1.6.1-6355-full.zip",
+          "filename": "ixus85_sd770-100b-1.6.1-6355-full.zip",
+          "size_kb": 835
+        }
+      }
+    },
+    "ixus850_sd800": {
+      "platform": "ixus850_sd800",
+      "display_name": "Digital IXUS850",
+      "aliases": [
+        "Digital IXUS850",
+        "PowerShot SD800"
+      ],
+      "builds": {
+        "100d": {
+          "fw_short": "100d",
+          "fw_display": "1.00D",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus850_sd800-100d-1.6.1-6355-full.zip",
+          "filename": "ixus850_sd800-100d-1.6.1-6355-full.zip",
+          "size_kb": 861
+        },
+        "100e": {
+          "fw_short": "100e",
+          "fw_display": "1.00E",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus850_sd800-100e-1.6.1-6355-full.zip",
+          "filename": "ixus850_sd800-100e-1.6.1-6355-full.zip",
+          "size_kb": 861
+        }
+      }
+    },
+    "ixus860_sd870": {
+      "platform": "ixus860_sd870",
+      "display_name": "Digital IXUS860",
+      "aliases": [
+        "Digital IXUS860",
+        "PowerShot SD870"
+      ],
+      "builds": {
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus860_sd870-100c-1.6.1-6355-full.zip",
+          "filename": "ixus860_sd870-100c-1.6.1-6355-full.zip",
+          "size_kb": 812
+        }
+      }
+    },
+    "ixus870_sd880": {
+      "platform": "ixus870_sd880",
+      "display_name": "Digital IXUS870",
+      "aliases": [
+        "Digital IXUS870",
+        "PowerShot SD880"
+      ],
+      "builds": {
+        "100e": {
+          "fw_short": "100e",
+          "fw_display": "1.00E",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus870_sd880-100e-1.6.1-6355-full.zip",
+          "filename": "ixus870_sd880-100e-1.6.1-6355-full.zip",
+          "size_kb": 836
+        },
+        "101a": {
+          "fw_short": "101a",
+          "fw_display": "1.01A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus870_sd880-101a-1.6.1-6355-full.zip",
+          "filename": "ixus870_sd880-101a-1.6.1-6355-full.zip",
+          "size_kb": 836
+        },
+        "102b": {
+          "fw_short": "102b",
+          "fw_display": "1.02B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus870_sd880-102b-1.6.1-6355-full.zip",
+          "filename": "ixus870_sd880-102b-1.6.1-6355-full.zip",
+          "size_kb": 836
+        }
+      }
+    },
+    "ixus90_sd790": {
+      "platform": "ixus90_sd790",
+      "display_name": "Digital IXUS90",
+      "aliases": [
+        "Digital IXUS90",
+        "PowerShot SD790"
+      ],
+      "builds": {
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus90_sd790-100c-1.6.1-6355-full.zip",
+          "filename": "ixus90_sd790-100c-1.6.1-6355-full.zip",
+          "size_kb": 837
+        },
+        "100d": {
+          "fw_short": "100d",
+          "fw_display": "1.00D",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus90_sd790-100d-1.6.1-6355-full.zip",
+          "filename": "ixus90_sd790-100d-1.6.1-6355-full.zip",
+          "size_kb": 837
+        },
+        "100e": {
+          "fw_short": "100e",
+          "fw_display": "1.00E",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus90_sd790-100e-1.6.1-6355-full.zip",
+          "filename": "ixus90_sd790-100e-1.6.1-6355-full.zip",
+          "size_kb": 837
+        }
+      }
+    },
+    "ixus900_sd900": {
+      "platform": "ixus900_sd900",
+      "display_name": "Digital IXUS900",
+      "aliases": [
+        "Digital IXUS900",
+        "PowerShot SD900"
+      ],
+      "builds": {
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus900_sd900-100c-1.6.1-6355-full.zip",
+          "filename": "ixus900_sd900-100c-1.6.1-6355-full.zip",
+          "size_kb": 865
+        }
+      }
+    },
+    "ixus95_sd1200": {
+      "platform": "ixus95_sd1200",
+      "display_name": "Digital IXUS95",
+      "aliases": [
+        "Digital IXUS95",
+        "PowerShot SD1200"
+      ],
+      "builds": {
+        "100b": {
+          "fw_short": "100b",
+          "fw_display": "1.00B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus95_sd1200-100b-1.6.1-6355-full.zip",
+          "filename": "ixus95_sd1200-100b-1.6.1-6355-full.zip",
+          "size_kb": 836
+        },
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus95_sd1200-100c-1.6.1-6355-full.zip",
+          "filename": "ixus95_sd1200-100c-1.6.1-6355-full.zip",
+          "size_kb": 836
+        }
+      }
+    },
+    "ixus950_sd850": {
+      "platform": "ixus950_sd850",
+      "display_name": "Digital IXUS950",
+      "aliases": [
+        "Digital IXUS950",
+        "PowerShot SD850"
+      ],
+      "builds": {
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus950_sd850-100c-1.6.1-6355-full.zip",
+          "filename": "ixus950_sd850-100c-1.6.1-6355-full.zip",
+          "size_kb": 862
+        }
+      }
+    },
+    "ixus960_sd950": {
+      "platform": "ixus960_sd950",
+      "display_name": "Digital IXUS960",
+      "aliases": [
+        "Digital IXUS960",
+        "PowerShot SD950"
+      ],
+      "builds": {
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus960_sd950-100c-1.6.1-6355-full.zip",
+          "filename": "ixus960_sd950-100c-1.6.1-6355-full.zip",
+          "size_kb": 812
+        },
+        "100d": {
+          "fw_short": "100d",
+          "fw_display": "1.00D",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus960_sd950-100d-1.6.1-6355-full.zip",
+          "filename": "ixus960_sd950-100d-1.6.1-6355-full.zip",
+          "size_kb": 812
+        }
+      }
+    },
+    "ixus970_sd890": {
+      "platform": "ixus970_sd890",
+      "display_name": "Digital IXUS970",
+      "aliases": [
+        "Digital IXUS970",
+        "PowerShot SD890"
+      ],
+      "builds": {
+        "100b": {
+          "fw_short": "100b",
+          "fw_display": "1.00B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus970_sd890-100b-1.6.1-6355-full.zip",
+          "filename": "ixus970_sd890-100b-1.6.1-6355-full.zip",
+          "size_kb": 836
+        },
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus970_sd890-100c-1.6.1-6355-full.zip",
+          "filename": "ixus970_sd890-100c-1.6.1-6355-full.zip",
+          "size_kb": 836
+        },
+        "100d": {
+          "fw_short": "100d",
+          "fw_display": "1.00D",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus970_sd890-100d-1.6.1-6355-full.zip",
+          "filename": "ixus970_sd890-100d-1.6.1-6355-full.zip",
+          "size_kb": 836
+        },
+        "100f": {
+          "fw_short": "100f",
+          "fw_display": "1.00F",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus970_sd890-100f-1.6.1-6355-full.zip",
+          "filename": "ixus970_sd890-100f-1.6.1-6355-full.zip",
+          "size_kb": 836
+        }
+      }
+    },
+    "ixus980_sd990": {
+      "platform": "ixus980_sd990",
+      "display_name": "Digital IXUS980",
+      "aliases": [
+        "Digital IXUS980",
+        "PowerShot SD990"
+      ],
+      "builds": {
+        "100e": {
+          "fw_short": "100e",
+          "fw_display": "1.00E",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus980_sd990-100e-1.6.1-6355-full.zip",
+          "filename": "ixus980_sd990-100e-1.6.1-6355-full.zip",
+          "size_kb": 836
+        },
+        "101b": {
+          "fw_short": "101b",
+          "fw_display": "1.01B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus980_sd990-101b-1.6.1-6355-full.zip",
+          "filename": "ixus980_sd990-101b-1.6.1-6355-full.zip",
+          "size_kb": 836
+        }
+      }
+    },
+    "ixus990_sd970": {
+      "platform": "ixus990_sd970",
+      "display_name": "Digital IXUS990",
+      "aliases": [
+        "Digital IXUS990",
+        "PowerShot SD970"
+      ],
+      "builds": {
+        "100a": {
+          "fw_short": "100a",
+          "fw_display": "1.00A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "BETA",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixus990_sd970-100a-1.6.1-6355-full_BETA.zip",
+          "filename": "ixus990_sd970-100a-1.6.1-6355-full_BETA.zip",
+          "size_kb": 836
+        }
+      }
+    },
+    "ixusizoom_sd30": {
+      "platform": "ixusizoom_sd30",
+      "display_name": "Digital IXUSIZOOM",
+      "aliases": [
+        "Digital IXUSIZOOM",
+        "PowerShot SD30"
+      ],
+      "builds": {
+        "100e": {
+          "fw_short": "100e",
+          "fw_display": "1.00E",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixusizoom_sd30-100e-1.6.1-6355-full.zip",
+          "filename": "ixusizoom_sd30-100e-1.6.1-6355-full.zip",
+          "size_kb": 857
+        },
+        "100f": {
+          "fw_short": "100f",
+          "fw_display": "1.00F",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixusizoom_sd30-100f-1.6.1-6355-full.zip",
+          "filename": "ixusizoom_sd30-100f-1.6.1-6355-full.zip",
+          "size_kb": 857
+        },
+        "100g": {
+          "fw_short": "100g",
+          "fw_display": "1.00G",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixusizoom_sd30-100g-1.6.1-6355-full.zip",
+          "filename": "ixusizoom_sd30-100g-1.6.1-6355-full.zip",
+          "size_kb": 857
+        },
+        "100h": {
+          "fw_short": "100h",
+          "fw_display": "1.00H",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixusizoom_sd30-100h-1.6.1-6355-full.zip",
+          "filename": "ixusizoom_sd30-100h-1.6.1-6355-full.zip",
+          "size_kb": 857
+        }
+      }
+    },
+    "ixusw_sd430": {
+      "platform": "ixusw_sd430",
+      "display_name": "Digital IXUSW",
+      "aliases": [
+        "Digital IXUSW",
+        "PowerShot SD430"
+      ],
+      "builds": {
+        "110a": {
+          "fw_short": "110a",
+          "fw_display": "1.10A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "BETA",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/ixusw_sd430-110a-1.6.1-6355-full_BETA.zip",
+          "filename": "ixusw_sd430-110a-1.6.1-6355-full_BETA.zip",
+          "size_kb": 859
+        }
+      }
+    },
+    "m10": {
+      "platform": "m10",
+      "display_name": "PowerShot M10",
+      "aliases": [
+        "PowerShot M10"
+      ],
+      "builds": {
+        "110d": {
+          "fw_short": "110d",
+          "fw_display": "1.10D",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "BETA",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/m10-110d-1.6.1-6355-full_BETA.zip",
+          "filename": "m10-110d-1.6.1-6355-full_BETA.zip",
+          "size_kb": 841
+        },
+        "110f": {
+          "fw_short": "110f",
+          "fw_display": "1.10F",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "BETA",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/m10-110f-1.6.1-6355-full_BETA.zip",
+          "filename": "m10-110f-1.6.1-6355-full_BETA.zip",
+          "size_kb": 842
+        },
+        "110g": {
+          "fw_short": "110g",
+          "fw_display": "1.10G",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "BETA",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/m10-110g-1.6.1-6355-full_BETA.zip",
+          "filename": "m10-110g-1.6.1-6355-full_BETA.zip",
+          "size_kb": 842
+        },
+        "111a": {
+          "fw_short": "111a",
+          "fw_display": "1.11A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "ALPHA",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/m10-111a-1.6.1-6355-full_ALPHA.zip",
+          "filename": "m10-111a-1.6.1-6355-full_ALPHA.zip",
+          "size_kb": 841
+        }
+      }
+    },
+    "m3": {
+      "platform": "m3",
+      "display_name": "PowerShot M3",
+      "aliases": [
+        "PowerShot M3"
+      ],
+      "builds": {
+        "101a": {
+          "fw_short": "101a",
+          "fw_display": "1.01A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "BETA",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/m3-101a-1.6.1-6355-full_BETA.zip",
+          "filename": "m3-101a-1.6.1-6355-full_BETA.zip",
+          "size_kb": 763
+        },
+        "120f": {
+          "fw_short": "120f",
+          "fw_display": "1.20F",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "BETA",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/m3-120f-1.6.1-6355-full_BETA.zip",
+          "filename": "m3-120f-1.6.1-6355-full_BETA.zip",
+          "size_kb": 764
+        },
+        "121a": {
+          "fw_short": "121a",
+          "fw_display": "1.21A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "ALPHA",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/m3-121a-1.6.1-6355-full_ALPHA.zip",
+          "filename": "m3-121a-1.6.1-6355-full_ALPHA.zip",
+          "size_kb": 764
+        }
+      }
+    },
+    "n": {
+      "platform": "n",
+      "display_name": "PowerShot N",
+      "aliases": [
+        "PowerShot N"
+      ],
+      "builds": {
+        "100a": {
+          "fw_short": "100a",
+          "fw_display": "1.00A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/n-100a-1.6.1-6355-full.zip",
+          "filename": "n-100a-1.6.1-6355-full.zip",
+          "size_kb": 838
+        }
+      }
+    },
+    "n_facebook": {
+      "platform": "n_facebook",
+      "display_name": "PowerShot N_FACEBOOK",
+      "aliases": [
+        "PowerShot N_FACEBOOK"
+      ],
+      "builds": {
+        "100a": {
+          "fw_short": "100a",
+          "fw_display": "1.00A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/n_facebook-100a-1.6.1-6355-full.zip",
+          "filename": "n_facebook-100a-1.6.1-6355-full.zip",
+          "size_kb": 838
+        }
+      }
+    },
+    "s100": {
+      "platform": "s100",
+      "display_name": "PowerShot S100",
+      "aliases": [
+        "PowerShot S100"
+      ],
+      "builds": {
+        "100d": {
+          "fw_short": "100d",
+          "fw_display": "1.00D",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/s100-100d-1.6.1-6355-full.zip",
+          "filename": "s100-100d-1.6.1-6355-full.zip",
+          "size_kb": 860
+        },
+        "100e": {
+          "fw_short": "100e",
+          "fw_display": "1.00E",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/s100-100e-1.6.1-6355-full.zip",
+          "filename": "s100-100e-1.6.1-6355-full.zip",
+          "size_kb": 860
+        },
+        "101a": {
+          "fw_short": "101a",
+          "fw_display": "1.01A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/s100-101a-1.6.1-6355-full.zip",
+          "filename": "s100-101a-1.6.1-6355-full.zip",
+          "size_kb": 860
+        },
+        "101b": {
+          "fw_short": "101b",
+          "fw_display": "1.01B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/s100-101b-1.6.1-6355-full.zip",
+          "filename": "s100-101b-1.6.1-6355-full.zip",
+          "size_kb": 860
+        },
+        "102a": {
+          "fw_short": "102a",
+          "fw_display": "1.02A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/s100-102a-1.6.1-6355-full.zip",
+          "filename": "s100-102a-1.6.1-6355-full.zip",
+          "size_kb": 860
+        }
+      }
+    },
+    "s110": {
+      "platform": "s110",
+      "display_name": "PowerShot S110",
+      "aliases": [
+        "PowerShot S110"
+      ],
+      "builds": {
+        "101b": {
+          "fw_short": "101b",
+          "fw_display": "1.01B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/s110-101b-1.6.1-6355-full.zip",
+          "filename": "s110-101b-1.6.1-6355-full.zip",
+          "size_kb": 841
+        },
+        "102b": {
+          "fw_short": "102b",
+          "fw_display": "1.02B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/s110-102b-1.6.1-6355-full.zip",
+          "filename": "s110-102b-1.6.1-6355-full.zip",
+          "size_kb": 841
+        },
+        "103a": {
+          "fw_short": "103a",
+          "fw_display": "1.03A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/s110-103a-1.6.1-6355-full.zip",
+          "filename": "s110-103a-1.6.1-6355-full.zip",
+          "size_kb": 841
+        }
+      }
+    },
+    "s2is": {
+      "platform": "s2is",
+      "display_name": "PowerShot S2IS",
+      "aliases": [
+        "PowerShot S2IS"
+      ],
+      "builds": {
+        "100e": {
+          "fw_short": "100e",
+          "fw_display": "1.00E",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/s2is-100e-1.6.1-6355-full.zip",
+          "filename": "s2is-100e-1.6.1-6355-full.zip",
+          "size_kb": 858
+        },
+        "100f": {
+          "fw_short": "100f",
+          "fw_display": "1.00F",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/s2is-100f-1.6.1-6355-full.zip",
+          "filename": "s2is-100f-1.6.1-6355-full.zip",
+          "size_kb": 858
+        },
+        "100g": {
+          "fw_short": "100g",
+          "fw_display": "1.00G",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/s2is-100g-1.6.1-6355-full.zip",
+          "filename": "s2is-100g-1.6.1-6355-full.zip",
+          "size_kb": 858
+        },
+        "100i": {
+          "fw_short": "100i",
+          "fw_display": "1.00I",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/s2is-100i-1.6.1-6355-full.zip",
+          "filename": "s2is-100i-1.6.1-6355-full.zip",
+          "size_kb": 858
+        }
+      }
+    },
+    "s3is": {
+      "platform": "s3is",
+      "display_name": "PowerShot S3IS",
+      "aliases": [
+        "PowerShot S3IS"
+      ],
+      "builds": {
+        "100a": {
+          "fw_short": "100a",
+          "fw_display": "1.00A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/s3is-100a-1.6.1-6355-full.zip",
+          "filename": "s3is-100a-1.6.1-6355-full.zip",
+          "size_kb": 864
+        }
+      }
+    },
+    "s5is": {
+      "platform": "s5is",
+      "display_name": "PowerShot S5IS",
+      "aliases": [
+        "PowerShot S5IS"
+      ],
+      "builds": {
+        "101a": {
+          "fw_short": "101a",
+          "fw_display": "1.01A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/s5is-101a-1.6.1-6355-full.zip",
+          "filename": "s5is-101a-1.6.1-6355-full.zip",
+          "size_kb": 813
+        },
+        "101b": {
+          "fw_short": "101b",
+          "fw_display": "1.01B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/s5is-101b-1.6.1-6355-full.zip",
+          "filename": "s5is-101b-1.6.1-6355-full.zip",
+          "size_kb": 813
+        }
+      }
+    },
+    "s80": {
+      "platform": "s80",
+      "display_name": "PowerShot S80",
+      "aliases": [
+        "PowerShot S80"
+      ],
+      "builds": {
+        "100g": {
+          "fw_short": "100g",
+          "fw_display": "1.00G",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/s80-100g-1.6.1-6355-full.zip",
+          "filename": "s80-100g-1.6.1-6355-full.zip",
+          "size_kb": 861
+        },
+        "101b": {
+          "fw_short": "101b",
+          "fw_display": "1.01B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/s80-101b-1.6.1-6355-full.zip",
+          "filename": "s80-101b-1.6.1-6355-full.zip",
+          "size_kb": 861
+        },
+        "100h": {
+          "fw_short": "100h",
+          "fw_display": "1.00H",
+          "chdk_ver": "1.7.0",
+          "rev": "6358",
+          "stability": "TRUNK",
+          "base_url": "https://mighty-hoernsche.de/trunk/",
+          "rel_url": "bins/s80-100h-1.7.0-6358-full.zip",
+          "filename": "s80-100h-1.7.0-6358-full.zip",
+          "size_kb": 867
+        }
+      }
+    },
+    "s90": {
+      "platform": "s90",
+      "display_name": "PowerShot S90",
+      "aliases": [
+        "PowerShot S90"
+      ],
+      "builds": {
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/s90-100c-1.6.1-6355-full.zip",
+          "filename": "s90-100c-1.6.1-6355-full.zip",
+          "size_kb": 839
+        },
+        "101a": {
+          "fw_short": "101a",
+          "fw_display": "1.01A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/s90-101a-1.6.1-6355-full.zip",
+          "filename": "s90-101a-1.6.1-6355-full.zip",
+          "size_kb": 839
+        },
+        "101b": {
+          "fw_short": "101b",
+          "fw_display": "1.01B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/s90-101b-1.6.1-6355-full.zip",
+          "filename": "s90-101b-1.6.1-6355-full.zip",
+          "size_kb": 839
+        },
+        "101c": {
+          "fw_short": "101c",
+          "fw_display": "1.01C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/s90-101c-1.6.1-6355-full.zip",
+          "filename": "s90-101c-1.6.1-6355-full.zip",
+          "size_kb": 839
+        }
+      }
+    },
+    "s95": {
+      "platform": "s95",
+      "display_name": "PowerShot S95",
+      "aliases": [
+        "PowerShot S95"
+      ],
+      "builds": {
+        "100e": {
+          "fw_short": "100e",
+          "fw_display": "1.00E",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/s95-100e-1.6.1-6355-full.zip",
+          "filename": "s95-100e-1.6.1-6355-full.zip",
+          "size_kb": 837
+        },
+        "100h": {
+          "fw_short": "100h",
+          "fw_display": "1.00H",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/s95-100h-1.6.1-6355-full.zip",
+          "filename": "s95-100h-1.6.1-6355-full.zip",
+          "size_kb": 837
+        },
+        "100i": {
+          "fw_short": "100i",
+          "fw_display": "1.00I",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/s95-100i-1.6.1-6355-full.zip",
+          "filename": "s95-100i-1.6.1-6355-full.zip",
+          "size_kb": 837
+        },
+        "100k": {
+          "fw_short": "100k",
+          "fw_display": "1.00K",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/s95-100k-1.6.1-6355-full.zip",
+          "filename": "s95-100k-1.6.1-6355-full.zip",
+          "size_kb": 837
+        }
+      }
+    },
+    "sx1": {
+      "platform": "sx1",
+      "display_name": "PowerShot SX1",
+      "aliases": [
+        "PowerShot SX1"
+      ],
+      "builds": {
+        "200h": {
+          "fw_short": "200h",
+          "fw_display": "2.00H",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx1-200h-1.6.1-6355-full.zip",
+          "filename": "sx1-200h-1.6.1-6355-full.zip",
+          "size_kb": 755
+        },
+        "201a": {
+          "fw_short": "201a",
+          "fw_display": "2.01A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx1-201a-1.6.1-6355-full.zip",
+          "filename": "sx1-201a-1.6.1-6355-full.zip",
+          "size_kb": 755
+        }
+      }
+    },
+    "sx10": {
+      "platform": "sx10",
+      "display_name": "PowerShot SX10",
+      "aliases": [
+        "PowerShot SX10"
+      ],
+      "builds": {
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx10-100c-1.6.1-6355-full.zip",
+          "filename": "sx10-100c-1.6.1-6355-full.zip",
+          "size_kb": 838
+        },
+        "101a": {
+          "fw_short": "101a",
+          "fw_display": "1.01A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx10-101a-1.6.1-6355-full.zip",
+          "filename": "sx10-101a-1.6.1-6355-full.zip",
+          "size_kb": 838
+        },
+        "101b": {
+          "fw_short": "101b",
+          "fw_display": "1.01B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx10-101b-1.6.1-6355-full.zip",
+          "filename": "sx10-101b-1.6.1-6355-full.zip",
+          "size_kb": 838
+        },
+        "102b": {
+          "fw_short": "102b",
+          "fw_display": "1.02B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx10-102b-1.6.1-6355-full.zip",
+          "filename": "sx10-102b-1.6.1-6355-full.zip",
+          "size_kb": 838
+        },
+        "103a": {
+          "fw_short": "103a",
+          "fw_display": "1.03A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx10-103a-1.6.1-6355-full.zip",
+          "filename": "sx10-103a-1.6.1-6355-full.zip",
+          "size_kb": 838
+        }
+      }
+    },
+    "sx100is": {
+      "platform": "sx100is",
+      "display_name": "PowerShot SX100IS",
+      "aliases": [
+        "PowerShot SX100IS"
+      ],
+      "builds": {
+        "100b": {
+          "fw_short": "100b",
+          "fw_display": "1.00B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx100is-100b-1.6.1-6355-full.zip",
+          "filename": "sx100is-100b-1.6.1-6355-full.zip",
+          "size_kb": 813
+        },
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx100is-100c-1.6.1-6355-full.zip",
+          "filename": "sx100is-100c-1.6.1-6355-full.zip",
+          "size_kb": 813
+        }
+      }
+    },
+    "sx110is": {
+      "platform": "sx110is",
+      "display_name": "PowerShot SX110IS",
+      "aliases": [
+        "PowerShot SX110IS"
+      ],
+      "builds": {
+        "100b": {
+          "fw_short": "100b",
+          "fw_display": "1.00B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx110is-100b-1.6.1-6355-full.zip",
+          "filename": "sx110is-100b-1.6.1-6355-full.zip",
+          "size_kb": 837
+        }
+      }
+    },
+    "sx120is": {
+      "platform": "sx120is",
+      "display_name": "PowerShot SX120IS",
+      "aliases": [
+        "PowerShot SX120IS"
+      ],
+      "builds": {
+        "100b": {
+          "fw_short": "100b",
+          "fw_display": "1.00B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx120is-100b-1.6.1-6355-full.zip",
+          "filename": "sx120is-100b-1.6.1-6355-full.zip",
+          "size_kb": 838
+        }
+      }
+    },
+    "sx130is": {
+      "platform": "sx130is",
+      "display_name": "PowerShot SX130IS",
+      "aliases": [
+        "PowerShot SX130IS"
+      ],
+      "builds": {
+        "101c": {
+          "fw_short": "101c",
+          "fw_display": "1.01C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx130is-101c-1.6.1-6355-full.zip",
+          "filename": "sx130is-101c-1.6.1-6355-full.zip",
+          "size_kb": 834
+        },
+        "101d": {
+          "fw_short": "101d",
+          "fw_display": "1.01D",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx130is-101d-1.6.1-6355-full.zip",
+          "filename": "sx130is-101d-1.6.1-6355-full.zip",
+          "size_kb": 834
+        },
+        "101f": {
+          "fw_short": "101f",
+          "fw_display": "1.01F",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx130is-101f-1.6.1-6355-full.zip",
+          "filename": "sx130is-101f-1.6.1-6355-full.zip",
+          "size_kb": 834
+        }
+      }
+    },
+    "sx150is": {
+      "platform": "sx150is",
+      "display_name": "PowerShot SX150IS",
+      "aliases": [
+        "PowerShot SX150IS"
+      ],
+      "builds": {
+        "100a": {
+          "fw_short": "100a",
+          "fw_display": "1.00A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx150is-100a-1.6.1-6355-full.zip",
+          "filename": "sx150is-100a-1.6.1-6355-full.zip",
+          "size_kb": 831
+        }
+      }
+    },
+    "sx160is": {
+      "platform": "sx160is",
+      "display_name": "PowerShot SX160IS",
+      "aliases": [
+        "PowerShot SX160IS"
+      ],
+      "builds": {
+        "100a": {
+          "fw_short": "100a",
+          "fw_display": "1.00A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx160is-100a-1.6.1-6355-full.zip",
+          "filename": "sx160is-100a-1.6.1-6355-full.zip",
+          "size_kb": 834
+        }
+      }
+    },
+    "sx170is": {
+      "platform": "sx170is",
+      "display_name": "PowerShot SX170IS",
+      "aliases": [
+        "PowerShot SX170IS"
+      ],
+      "builds": {
+        "100a": {
+          "fw_short": "100a",
+          "fw_display": "1.00A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx170is-100a-1.6.1-6355-full.zip",
+          "filename": "sx170is-100a-1.6.1-6355-full.zip",
+          "size_kb": 833
+        },
+        "101a": {
+          "fw_short": "101a",
+          "fw_display": "1.01A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx170is-101a-1.6.1-6355-full.zip",
+          "filename": "sx170is-101a-1.6.1-6355-full.zip",
+          "size_kb": 833
+        }
+      }
+    },
+    "sx20": {
+      "platform": "sx20",
+      "display_name": "PowerShot SX20",
+      "aliases": [
+        "PowerShot SX20"
+      ],
+      "builds": {
+        "100f": {
+          "fw_short": "100f",
+          "fw_display": "1.00F",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx20-100f-1.6.1-6355-full.zip",
+          "filename": "sx20-100f-1.6.1-6355-full.zip",
+          "size_kb": 757
+        },
+        "102b": {
+          "fw_short": "102b",
+          "fw_display": "1.02B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx20-102b-1.6.1-6355-full.zip",
+          "filename": "sx20-102b-1.6.1-6355-full.zip",
+          "size_kb": 757
+        },
+        "102c": {
+          "fw_short": "102c",
+          "fw_display": "1.02C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx20-102c-1.6.1-6355-full.zip",
+          "filename": "sx20-102c-1.6.1-6355-full.zip",
+          "size_kb": 757
+        },
+        "102d": {
+          "fw_short": "102d",
+          "fw_display": "1.02D",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx20-102d-1.6.1-6355-full.zip",
+          "filename": "sx20-102d-1.6.1-6355-full.zip",
+          "size_kb": 757
+        }
+      }
+    },
+    "sx200is": {
+      "platform": "sx200is",
+      "display_name": "PowerShot SX200IS",
+      "aliases": [
+        "PowerShot SX200IS"
+      ],
+      "builds": {
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx200is-100c-1.6.1-6355-full.zip",
+          "filename": "sx200is-100c-1.6.1-6355-full.zip",
+          "size_kb": 839
+        },
+        "100d": {
+          "fw_short": "100d",
+          "fw_display": "1.00D",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx200is-100d-1.6.1-6355-full.zip",
+          "filename": "sx200is-100d-1.6.1-6355-full.zip",
+          "size_kb": 839
+        }
+      }
+    },
+    "sx210is": {
+      "platform": "sx210is",
+      "display_name": "PowerShot SX210IS",
+      "aliases": [
+        "PowerShot SX210IS"
+      ],
+      "builds": {
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx210is-100c-1.6.1-6355-full.zip",
+          "filename": "sx210is-100c-1.6.1-6355-full.zip",
+          "size_kb": 835
+        }
+      }
+    },
+    "sx220hs": {
+      "platform": "sx220hs",
+      "display_name": "PowerShot SX220HS",
+      "aliases": [
+        "PowerShot SX220HS"
+      ],
+      "builds": {
+        "100a": {
+          "fw_short": "100a",
+          "fw_display": "1.00A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx220hs-100a-1.6.1-6355-full.zip",
+          "filename": "sx220hs-100a-1.6.1-6355-full.zip",
+          "size_kb": 838
+        },
+        "101a": {
+          "fw_short": "101a",
+          "fw_display": "1.01A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx220hs-101a-1.6.1-6355-full.zip",
+          "filename": "sx220hs-101a-1.6.1-6355-full.zip",
+          "size_kb": 838
+        },
+        "101b": {
+          "fw_short": "101b",
+          "fw_display": "1.01B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx220hs-101b-1.6.1-6355-full.zip",
+          "filename": "sx220hs-101b-1.6.1-6355-full.zip",
+          "size_kb": 838
+        },
+        "101c": {
+          "fw_short": "101c",
+          "fw_display": "1.01C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx220hs-101c-1.6.1-6355-full.zip",
+          "filename": "sx220hs-101c-1.6.1-6355-full.zip",
+          "size_kb": 838
+        },
+        "101e": {
+          "fw_short": "101e",
+          "fw_display": "1.01E",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx220hs-101e-1.6.1-6355-full.zip",
+          "filename": "sx220hs-101e-1.6.1-6355-full.zip",
+          "size_kb": 838
+        }
+      }
+    },
+    "sx230hs": {
+      "platform": "sx230hs",
+      "display_name": "PowerShot SX230HS",
+      "aliases": [
+        "PowerShot SX230HS"
+      ],
+      "builds": {
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx230hs-100c-1.6.1-6355-full.zip",
+          "filename": "sx230hs-100c-1.6.1-6355-full.zip",
+          "size_kb": 863
+        },
+        "101a": {
+          "fw_short": "101a",
+          "fw_display": "1.01A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx230hs-101a-1.6.1-6355-full.zip",
+          "filename": "sx230hs-101a-1.6.1-6355-full.zip",
+          "size_kb": 863
+        },
+        "101b": {
+          "fw_short": "101b",
+          "fw_display": "1.01B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx230hs-101b-1.6.1-6355-full.zip",
+          "filename": "sx230hs-101b-1.6.1-6355-full.zip",
+          "size_kb": 864
+        },
+        "101c": {
+          "fw_short": "101c",
+          "fw_display": "1.01C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx230hs-101c-1.6.1-6355-full.zip",
+          "filename": "sx230hs-101c-1.6.1-6355-full.zip",
+          "size_kb": 864
+        },
+        "101e": {
+          "fw_short": "101e",
+          "fw_display": "1.01E",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx230hs-101e-1.6.1-6355-full.zip",
+          "filename": "sx230hs-101e-1.6.1-6355-full.zip",
+          "size_kb": 864
+        }
+      }
+    },
+    "sx240hs": {
+      "platform": "sx240hs",
+      "display_name": "PowerShot SX240HS",
+      "aliases": [
+        "PowerShot SX240HS"
+      ],
+      "builds": {
+        "100a": {
+          "fw_short": "100a",
+          "fw_display": "1.00A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx240hs-100a-1.6.1-6355-full.zip",
+          "filename": "sx240hs-100a-1.6.1-6355-full.zip",
+          "size_kb": 840
+        },
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx240hs-100c-1.6.1-6355-full.zip",
+          "filename": "sx240hs-100c-1.6.1-6355-full.zip",
+          "size_kb": 840
+        },
+        "101a": {
+          "fw_short": "101a",
+          "fw_display": "1.01A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx240hs-101a-1.6.1-6355-full.zip",
+          "filename": "sx240hs-101a-1.6.1-6355-full.zip",
+          "size_kb": 840
+        }
+      }
+    },
+    "sx260hs": {
+      "platform": "sx260hs",
+      "display_name": "PowerShot SX260HS",
+      "aliases": [
+        "PowerShot SX260HS"
+      ],
+      "builds": {
+        "100b": {
+          "fw_short": "100b",
+          "fw_display": "1.00B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx260hs-100b-1.6.1-6355-full.zip",
+          "filename": "sx260hs-100b-1.6.1-6355-full.zip",
+          "size_kb": 866
+        },
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx260hs-100c-1.6.1-6355-full.zip",
+          "filename": "sx260hs-100c-1.6.1-6355-full.zip",
+          "size_kb": 866
+        },
+        "101a": {
+          "fw_short": "101a",
+          "fw_display": "1.01A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx260hs-101a-1.6.1-6355-full.zip",
+          "filename": "sx260hs-101a-1.6.1-6355-full.zip",
+          "size_kb": 866
+        }
+      }
+    },
+    "sx270hs": {
+      "platform": "sx270hs",
+      "display_name": "PowerShot SX270HS",
+      "aliases": [
+        "PowerShot SX270HS"
+      ],
+      "builds": {
+        "102b": {
+          "fw_short": "102b",
+          "fw_display": "1.02B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx270hs-102b-1.6.1-6355-full.zip",
+          "filename": "sx270hs-102b-1.6.1-6355-full.zip",
+          "size_kb": 837
+        },
+        "102c": {
+          "fw_short": "102c",
+          "fw_display": "1.02C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx270hs-102c-1.6.1-6355-full.zip",
+          "filename": "sx270hs-102c-1.6.1-6355-full.zip",
+          "size_kb": 837
+        }
+      }
+    },
+    "sx275hs": {
+      "platform": "sx275hs",
+      "display_name": "PowerShot SX275HS",
+      "aliases": [
+        "PowerShot SX275HS"
+      ],
+      "builds": {
+        "102b": {
+          "fw_short": "102b",
+          "fw_display": "1.02B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx275hs-102b-1.6.1-6355-full.zip",
+          "filename": "sx275hs-102b-1.6.1-6355-full.zip",
+          "size_kb": 837
+        },
+        "102c": {
+          "fw_short": "102c",
+          "fw_display": "1.02C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx275hs-102c-1.6.1-6355-full.zip",
+          "filename": "sx275hs-102c-1.6.1-6355-full.zip",
+          "size_kb": 837
+        }
+      }
+    },
+    "sx280hs": {
+      "platform": "sx280hs",
+      "display_name": "PowerShot SX280HS",
+      "aliases": [
+        "PowerShot SX280HS"
+      ],
+      "builds": {
+        "102b": {
+          "fw_short": "102b",
+          "fw_display": "1.02B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx280hs-102b-1.6.1-6355-full.zip",
+          "filename": "sx280hs-102b-1.6.1-6355-full.zip",
+          "size_kb": 838
+        },
+        "102c": {
+          "fw_short": "102c",
+          "fw_display": "1.02C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx280hs-102c-1.6.1-6355-full.zip",
+          "filename": "sx280hs-102c-1.6.1-6355-full.zip",
+          "size_kb": 838
+        },
+        "102d": {
+          "fw_short": "102d",
+          "fw_display": "1.02D",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx280hs-102d-1.6.1-6355-full.zip",
+          "filename": "sx280hs-102d-1.6.1-6355-full.zip",
+          "size_kb": 838
+        }
+      }
+    },
+    "sx30": {
+      "platform": "sx30",
+      "display_name": "PowerShot SX30",
+      "aliases": [
+        "PowerShot SX30"
+      ],
+      "builds": {
+        "100e": {
+          "fw_short": "100e",
+          "fw_display": "1.00E",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx30-100e-1.6.1-6355-full.zip",
+          "filename": "sx30-100e-1.6.1-6355-full.zip",
+          "size_kb": 836
+        },
+        "100h": {
+          "fw_short": "100h",
+          "fw_display": "1.00H",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx30-100h-1.6.1-6355-full.zip",
+          "filename": "sx30-100h-1.6.1-6355-full.zip",
+          "size_kb": 836
+        },
+        "100l": {
+          "fw_short": "100l",
+          "fw_display": "1.00L",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx30-100l-1.6.1-6355-full.zip",
+          "filename": "sx30-100l-1.6.1-6355-full.zip",
+          "size_kb": 837
+        },
+        "100m": {
+          "fw_short": "100m",
+          "fw_display": "1.00M",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx30-100m-1.6.1-6355-full.zip",
+          "filename": "sx30-100m-1.6.1-6355-full.zip",
+          "size_kb": 837
+        },
+        "100n": {
+          "fw_short": "100n",
+          "fw_display": "1.00N",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx30-100n-1.6.1-6355-full.zip",
+          "filename": "sx30-100n-1.6.1-6355-full.zip",
+          "size_kb": 836
+        },
+        "100p": {
+          "fw_short": "100p",
+          "fw_display": "1.00P",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx30-100p-1.6.1-6355-full.zip",
+          "filename": "sx30-100p-1.6.1-6355-full.zip",
+          "size_kb": 836
+        },
+        "100a": {
+          "fw_short": "100a",
+          "fw_display": "1.00A",
+          "chdk_ver": "1.7.0",
+          "rev": "6358",
+          "stability": "ALPHA",
+          "base_url": "https://mighty-hoernsche.de/trunk/",
+          "rel_url": "bins/sx30-100a-1.7.0-6358-full_ALPHA.zip",
+          "filename": "sx30-100a-1.7.0-6358-full_ALPHA.zip",
+          "size_kb": 842
+        }
+      }
+    },
+    "sx400is": {
+      "platform": "sx400is",
+      "display_name": "PowerShot SX400IS",
+      "aliases": [
+        "PowerShot SX400IS"
+      ],
+      "builds": {
+        "100b": {
+          "fw_short": "100b",
+          "fw_display": "1.00B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx400is-100b-1.6.1-6355-full.zip",
+          "filename": "sx400is-100b-1.6.1-6355-full.zip",
+          "size_kb": 836
+        }
+      }
+    },
+    "sx40hs": {
+      "platform": "sx40hs",
+      "display_name": "PowerShot SX40HS",
+      "aliases": [
+        "PowerShot SX40HS"
+      ],
+      "builds": {
+        "100d": {
+          "fw_short": "100d",
+          "fw_display": "1.00D",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx40hs-100d-1.6.1-6355-full.zip",
+          "filename": "sx40hs-100d-1.6.1-6355-full.zip",
+          "size_kb": 833
+        },
+        "100f": {
+          "fw_short": "100f",
+          "fw_display": "1.00F",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx40hs-100f-1.6.1-6355-full.zip",
+          "filename": "sx40hs-100f-1.6.1-6355-full.zip",
+          "size_kb": 833
+        },
+        "100g": {
+          "fw_short": "100g",
+          "fw_display": "1.00G",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx40hs-100g-1.6.1-6355-full.zip",
+          "filename": "sx40hs-100g-1.6.1-6355-full.zip",
+          "size_kb": 833
+        },
+        "100i": {
+          "fw_short": "100i",
+          "fw_display": "1.00I",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx40hs-100i-1.6.1-6355-full.zip",
+          "filename": "sx40hs-100i-1.6.1-6355-full.zip",
+          "size_kb": 833
+        }
+      }
+    },
+    "sx410is": {
+      "platform": "sx410is",
+      "display_name": "PowerShot SX410IS",
+      "aliases": [
+        "PowerShot SX410IS"
+      ],
+      "builds": {
+        "100b": {
+          "fw_short": "100b",
+          "fw_display": "1.00B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx410is-100b-1.6.1-6355-full.zip",
+          "filename": "sx410is-100b-1.6.1-6355-full.zip",
+          "size_kb": 835
+        },
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx410is-100c-1.6.1-6355-full.zip",
+          "filename": "sx410is-100c-1.6.1-6355-full.zip",
+          "size_kb": 835
+        }
+      }
+    },
+    "sx420is": {
+      "platform": "sx420is",
+      "display_name": "PowerShot SX420IS",
+      "aliases": [
+        "PowerShot SX420IS"
+      ],
+      "builds": {
+        "100a": {
+          "fw_short": "100a",
+          "fw_display": "1.00A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "BETA",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx420is-100a-1.6.1-6355-full_BETA.zip",
+          "filename": "sx420is-100a-1.6.1-6355-full_BETA.zip",
+          "size_kb": 827
+        },
+        "110a": {
+          "fw_short": "110a",
+          "fw_display": "1.10A",
+          "chdk_ver": "1.7.0",
+          "rev": "6358",
+          "stability": "ALPHA",
+          "base_url": "https://mighty-hoernsche.de/trunk/",
+          "rel_url": "bins/sx420is-110a-1.7.0-6358-full_ALPHA.zip",
+          "filename": "sx420is-110a-1.7.0-6358-full_ALPHA.zip",
+          "size_kb": 833
+        }
+      }
+    },
+    "sx500is": {
+      "platform": "sx500is",
+      "display_name": "PowerShot SX500IS",
+      "aliases": [
+        "PowerShot SX500IS"
+      ],
+      "builds": {
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "BETA",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx500is-100c-1.6.1-6355-full_BETA.zip",
+          "filename": "sx500is-100c-1.6.1-6355-full_BETA.zip",
+          "size_kb": 833
+        },
+        "100d": {
+          "fw_short": "100d",
+          "fw_display": "1.00D",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "BETA",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx500is-100d-1.6.1-6355-full_BETA.zip",
+          "filename": "sx500is-100d-1.6.1-6355-full_BETA.zip",
+          "size_kb": 833
+        },
+        "100e": {
+          "fw_short": "100e",
+          "fw_display": "1.00E",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "BETA",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx500is-100e-1.6.1-6355-full_BETA.zip",
+          "filename": "sx500is-100e-1.6.1-6355-full_BETA.zip",
+          "size_kb": 833
+        }
+      }
+    },
+    "sx50hs": {
+      "platform": "sx50hs",
+      "display_name": "PowerShot SX50HS",
+      "aliases": [
+        "PowerShot SX50HS"
+      ],
+      "builds": {
+        "100b": {
+          "fw_short": "100b",
+          "fw_display": "1.00B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx50hs-100b-1.6.1-6355-full.zip",
+          "filename": "sx50hs-100b-1.6.1-6355-full.zip",
+          "size_kb": 838
+        },
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx50hs-100c-1.6.1-6355-full.zip",
+          "filename": "sx50hs-100c-1.6.1-6355-full.zip",
+          "size_kb": 838
+        }
+      }
+    },
+    "sx510hs": {
+      "platform": "sx510hs",
+      "display_name": "PowerShot SX510HS",
+      "aliases": [
+        "PowerShot SX510HS"
+      ],
+      "builds": {
+        "100a": {
+          "fw_short": "100a",
+          "fw_display": "1.00A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "ALPHA",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx510hs-100a-1.6.1-6355-full_ALPHA.zip",
+          "filename": "sx510hs-100a-1.6.1-6355-full_ALPHA.zip",
+          "size_kb": 833
+        },
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "ALPHA",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx510hs-100c-1.6.1-6355-full_ALPHA.zip",
+          "filename": "sx510hs-100c-1.6.1-6355-full_ALPHA.zip",
+          "size_kb": 833
+        },
+        "100d": {
+          "fw_short": "100d",
+          "fw_display": "1.00D",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "ALPHA",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx510hs-100d-1.6.1-6355-full_ALPHA.zip",
+          "filename": "sx510hs-100d-1.6.1-6355-full_ALPHA.zip",
+          "size_kb": 833
+        },
+        "101a": {
+          "fw_short": "101a",
+          "fw_display": "1.01A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "ALPHA",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx510hs-101a-1.6.1-6355-full_ALPHA.zip",
+          "filename": "sx510hs-101a-1.6.1-6355-full_ALPHA.zip",
+          "size_kb": 834
+        }
+      }
+    },
+    "sx520hs": {
+      "platform": "sx520hs",
+      "display_name": "PowerShot SX520HS",
+      "aliases": [
+        "PowerShot SX520HS"
+      ],
+      "builds": {
+        "100b": {
+          "fw_short": "100b",
+          "fw_display": "1.00B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx520hs-100b-1.6.1-6355-full.zip",
+          "filename": "sx520hs-100b-1.6.1-6355-full.zip",
+          "size_kb": 831
+        },
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx520hs-100c-1.6.1-6355-full.zip",
+          "filename": "sx520hs-100c-1.6.1-6355-full.zip",
+          "size_kb": 831
+        }
+      }
+    },
+    "sx530hs": {
+      "platform": "sx530hs",
+      "display_name": "PowerShot SX530HS",
+      "aliases": [
+        "PowerShot SX530HS"
+      ],
+      "builds": {
+        "100a": {
+          "fw_short": "100a",
+          "fw_display": "1.00A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx530hs-100a-1.6.1-6355-full.zip",
+          "filename": "sx530hs-100a-1.6.1-6355-full.zip",
+          "size_kb": 833
+        },
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx530hs-100c-1.6.1-6355-full.zip",
+          "filename": "sx530hs-100c-1.6.1-6355-full.zip",
+          "size_kb": 833
+        },
+        "110a": {
+          "fw_short": "110a",
+          "fw_display": "1.10A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx530hs-110a-1.6.1-6355-full.zip",
+          "filename": "sx530hs-110a-1.6.1-6355-full.zip",
+          "size_kb": 833
+        }
+      }
+    },
+    "sx60hs": {
+      "platform": "sx60hs",
+      "display_name": "PowerShot SX60HS",
+      "aliases": [
+        "PowerShot SX60HS"
+      ],
+      "builds": {
+        "100b": {
+          "fw_short": "100b",
+          "fw_display": "1.00B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx60hs-100b-1.6.1-6355-full.zip",
+          "filename": "sx60hs-100b-1.6.1-6355-full.zip",
+          "size_kb": 758
+        },
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx60hs-100c-1.6.1-6355-full.zip",
+          "filename": "sx60hs-100c-1.6.1-6355-full.zip",
+          "size_kb": 758
+        },
+        "100f": {
+          "fw_short": "100f",
+          "fw_display": "1.00F",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx60hs-100f-1.6.1-6355-full.zip",
+          "filename": "sx60hs-100f-1.6.1-6355-full.zip",
+          "size_kb": 758
+        },
+        "100g": {
+          "fw_short": "100g",
+          "fw_display": "1.00G",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx60hs-100g-1.6.1-6355-full.zip",
+          "filename": "sx60hs-100g-1.6.1-6355-full.zip",
+          "size_kb": 758
+        },
+        "100h": {
+          "fw_short": "100h",
+          "fw_display": "1.00H",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx60hs-100h-1.6.1-6355-full.zip",
+          "filename": "sx60hs-100h-1.6.1-6355-full.zip",
+          "size_kb": 758
+        }
+      }
+    },
+    "sx610hs": {
+      "platform": "sx610hs",
+      "display_name": "PowerShot SX610HS",
+      "aliases": [
+        "PowerShot SX610HS"
+      ],
+      "builds": {
+        "100a": {
+          "fw_short": "100a",
+          "fw_display": "1.00A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx610hs-100a-1.6.1-6355-full.zip",
+          "filename": "sx610hs-100a-1.6.1-6355-full.zip",
+          "size_kb": 829
+        }
+      }
+    },
+    "sx620hs": {
+      "platform": "sx620hs",
+      "display_name": "PowerShot SX620HS",
+      "aliases": [
+        "PowerShot SX620HS"
+      ],
+      "builds": {
+        "100b": {
+          "fw_short": "100b",
+          "fw_display": "1.00B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx620hs-100b-1.6.1-6355-full.zip",
+          "filename": "sx620hs-100b-1.6.1-6355-full.zip",
+          "size_kb": 830
+        },
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "ALPHA",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx620hs-100c-1.6.1-6355-full_ALPHA.zip",
+          "filename": "sx620hs-100c-1.6.1-6355-full_ALPHA.zip",
+          "size_kb": 830
+        },
+        "110a": {
+          "fw_short": "110a",
+          "fw_display": "1.10A",
+          "chdk_ver": "1.7.0",
+          "rev": "6358",
+          "stability": "ALPHA",
+          "base_url": "https://mighty-hoernsche.de/trunk/",
+          "rel_url": "bins/sx620hs-110a-1.7.0-6358-full_ALPHA.zip",
+          "filename": "sx620hs-110a-1.7.0-6358-full_ALPHA.zip",
+          "size_kb": 836
+        }
+      }
+    },
+    "sx700hs": {
+      "platform": "sx700hs",
+      "display_name": "PowerShot SX700HS",
+      "aliases": [
+        "PowerShot SX700HS"
+      ],
+      "builds": {
+        "100d": {
+          "fw_short": "100d",
+          "fw_display": "1.00D",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx700hs-100d-1.6.1-6355-full.zip",
+          "filename": "sx700hs-100d-1.6.1-6355-full.zip",
+          "size_kb": 755
+        },
+        "100e": {
+          "fw_short": "100e",
+          "fw_display": "1.00E",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx700hs-100e-1.6.1-6355-full.zip",
+          "filename": "sx700hs-100e-1.6.1-6355-full.zip",
+          "size_kb": 755
+        }
+      }
+    },
+    "sx710hs": {
+      "platform": "sx710hs",
+      "display_name": "PowerShot SX710HS",
+      "aliases": [
+        "PowerShot SX710HS"
+      ],
+      "builds": {
+        "100a": {
+          "fw_short": "100a",
+          "fw_display": "1.00A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx710hs-100a-1.6.1-6355-full.zip",
+          "filename": "sx710hs-100a-1.6.1-6355-full.zip",
+          "size_kb": 835
+        },
+        "101a": {
+          "fw_short": "101a",
+          "fw_display": "1.01A",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx710hs-101a-1.6.1-6355-full.zip",
+          "filename": "sx710hs-101a-1.6.1-6355-full.zip",
+          "size_kb": 835
+        }
+      }
+    },
+    "sx730hs": {
+      "platform": "sx730hs",
+      "display_name": "PowerShot SX730HS",
+      "aliases": [
+        "PowerShot SX730HS"
+      ],
+      "builds": {
+        "100b": {
+          "fw_short": "100b",
+          "fw_display": "1.00B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx730hs-100b-1.6.1-6355-full.zip",
+          "filename": "sx730hs-100b-1.6.1-6355-full.zip",
+          "size_kb": 835
+        },
+        "100c": {
+          "fw_short": "100c",
+          "fw_display": "1.00C",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx730hs-100c-1.6.1-6355-full.zip",
+          "filename": "sx730hs-100c-1.6.1-6355-full.zip",
+          "size_kb": 835
+        },
+        "100d": {
+          "fw_short": "100d",
+          "fw_display": "1.00D",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx730hs-100d-1.6.1-6355-full.zip",
+          "filename": "sx730hs-100d-1.6.1-6355-full.zip",
+          "size_kb": 835
+        },
+        "100e": {
+          "fw_short": "100e",
+          "fw_display": "1.00E",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/sx730hs-100e-1.6.1-6355-full.zip",
+          "filename": "sx730hs-100e-1.6.1-6355-full.zip",
+          "size_kb": 835
+        }
+      }
+    },
+    "tx1": {
+      "platform": "tx1",
+      "display_name": "PowerShot TX1",
+      "aliases": [
+        "PowerShot TX1"
+      ],
+      "builds": {
+        "100g": {
+          "fw_short": "100g",
+          "fw_display": "1.00G",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/tx1-100g-1.6.1-6355-full.zip",
+          "filename": "tx1-100g-1.6.1-6355-full.zip",
+          "size_kb": 863
+        },
+        "101b": {
+          "fw_short": "101b",
+          "fw_display": "1.01B",
+          "chdk_ver": "1.6.1",
+          "rev": "6355",
+          "stability": "STABLE",
+          "base_url": "https://mighty-hoernsche.de/",
+          "rel_url": "bins/tx1-101b-1.6.1-6355-full.zip",
+          "filename": "tx1-101b-1.6.1-6355-full.zip",
+          "size_kb": 863
+        }
+      }
+    },
+    "ixus180_elph190": {
+      "platform": "ixus180_elph190",
+      "display_name": "PowerShot ELPH190",
+      "aliases": [
+        "PowerShot ELPH190",
+        "Digital IXUS180"
+      ],
+      "builds": {
+        "100a": {
+          "fw_short": "100a",
+          "fw_display": "1.00A",
+          "chdk_ver": "1.7.0",
+          "rev": "6358",
+          "stability": "ALPHA",
+          "base_url": "https://mighty-hoernsche.de/trunk/",
+          "rel_url": "bins/ixus180_elph190-100a-1.7.0-6358-full_ALPHA.zip",
+          "filename": "ixus180_elph190-100a-1.7.0-6358-full_ALPHA.zip",
+          "size_kb": 835
+        }
+      }
+    },
+    "g1x2": {
+      "platform": "g1x2",
+      "display_name": "PowerShot G1X2",
+      "aliases": [
+        "PowerShot G1X2"
+      ],
+      "builds": {
+        "120a": {
+          "fw_short": "120a",
+          "fw_display": "1.20A",
+          "chdk_ver": "1.7.0",
+          "rev": "6358",
+          "stability": "ALPHA",
+          "base_url": "https://mighty-hoernsche.de/trunk/",
+          "rel_url": "bins/g1x2-120a-1.7.0-6358-full_ALPHA.zip",
+          "filename": "g1x2-120a-1.7.0-6358-full_ALPHA.zip",
+          "size_kb": 844
+        }
+      }
+    },
+    "sx430is": {
+      "platform": "sx430is",
+      "display_name": "PowerShot SX430IS",
+      "aliases": [
+        "PowerShot SX430IS"
+      ],
+      "builds": {
+        "100b": {
+          "fw_short": "100b",
+          "fw_display": "1.00B",
+          "chdk_ver": "1.7.0",
+          "rev": "6358",
+          "stability": "ALPHA",
+          "base_url": "https://mighty-hoernsche.de/trunk/",
+          "rel_url": "bins/sx430is-100b-1.7.0-6358-full_ALPHA.zip",
+          "filename": "sx430is-100b-1.7.0-6358-full_ALPHA.zip",
+          "size_kb": 833
+        }
+      }
+    },
+    "sx600hs": {
+      "platform": "sx600hs",
+      "display_name": "PowerShot SX600HS",
+      "aliases": [
+        "PowerShot SX600HS"
+      ],
+      "builds": {
+        "100d": {
+          "fw_short": "100d",
+          "fw_display": "1.00D",
+          "chdk_ver": "1.7.0",
+          "rev": "6358",
+          "stability": "ALPHA",
+          "base_url": "https://mighty-hoernsche.de/trunk/",
+          "rel_url": "bins/sx600hs-100d-1.7.0-6358-full_ALPHA.zip",
+          "filename": "sx600hs-100d-1.7.0-6358-full_ALPHA.zip",
+          "size_kb": 832
+        },
+        "100f": {
+          "fw_short": "100f",
+          "fw_display": "1.00F",
+          "chdk_ver": "1.7.0",
+          "rev": "6358",
+          "stability": "ALPHA",
+          "base_url": "https://mighty-hoernsche.de/trunk/",
+          "rel_url": "bins/sx600hs-100f-1.7.0-6358-full_ALPHA.zip",
+          "filename": "sx600hs-100f-1.7.0-6358-full_ALPHA.zip",
+          "size_kb": 832
+        }
+      }
+    }
+  }
+}

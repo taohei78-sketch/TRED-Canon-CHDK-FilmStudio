@@ -1,0 +1,8 @@
+{
+  "versionName": "3.4.0",
+  "versionCode": 340,
+  "releaseNotes": "1. 三引擎 79 卷物理光谱暗房升级：重写双尺度 Pro-Mist 高光柔光，新增梦幻柔光（Orton）、高光发光与 6 项实时微调；导出保留原图 EXIF、支持自选目录/拖拽导入/星标收藏/预设与快捷键。\n2. 1:1 移植「双图重曝工坊」：5 种线性光学混合模式，直连 79 款胶片与 24 款边框导出。\n3. 新增「CHDK 隐藏功能一键解锁」（12-bit DNG RAW、斑马纹、直方图、峰值对焦、电池百分比、强制内置 ND 镜、1/10000s~64s 快门与延时/HDR/闪电抓拍脚本），全部对照官方 CHDK 1.6 源码校验。\n4. 机型库补全 52 个中版 IXUS / 美版 ELPH·SD / 日版 IXY 三区对照标签与同款说明；全 161 平台 / 399 固件与官方 CHDK 100% 对齐，支持 13 套 Propset。\n5. 全部 26 款纯 Lua 相机小游戏（含 DOOM 3D 与像素水管工）统一多分辨率自适应、OSD 隐藏恢复、暗底防 REC 变黄与右上角低调 @Tred0 水印。\n6. 新增教程诊断中心、检查更新、官方 QQ 交流群、作者赞赏与完整开源致谢页。",
+  "downloadUrl": "https://github.com/taohei78-sketch/TRED-Desktop/releases/latest",
+  "githubReleaseUrl": "https://github.com/taohei78-sketch/TRED-Desktop/releases/tag/v3.4.0",
+  "githubExeUrl": "https://github.com/taohei78-sketch/TRED-Desktop/releases/download/v3.4.0/TRED-Desktop-v3.4.0-win64.exe"
+}

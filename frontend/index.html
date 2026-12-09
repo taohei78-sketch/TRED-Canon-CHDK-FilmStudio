@@ -1,0 +1,1219 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TRED</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-ui-skin="classic">
+  <div class="app-root">
+    <!-- Custom Frameless Titlebar (replaces default Python/Windows chrome) -->
+    <header class="titlebar pywebview-drag-region">
+      <div class="tb-left">
+        <img src="assets/tred_logo.png" alt="TRED" class="tb-logo" id="tredBrandTriggerImg" title="TRED" />
+        <div class="tb-brand" id="tredBrandTrigger" title="TRED">
+          <span class="tb-name">TRED</span>
+          <span class="tb-bars"><i class="bar-r"></i><i class="bar-y"></i></span>
+        </div>
+
+        <nav class="tb-nav" role="tablist">
+          <button class="tb-tab active" id="tabWorkbench" role="tab">工作台</button>
+          <button class="tb-tab" id="tabDarkroom" role="tab">
+            暗房 <span class="tb-count" id="navDarkroomCount">79</span>
+          </button>
+          <button class="tb-tab" id="tabDoubleExp" role="tab">重曝</button>
+          <button class="tb-tab" id="tabChdkPro" role="tab">隐藏解锁</button>
+          <button class="tb-tab" id="tabGames" role="tab">
+            小游戏 <span class="tb-count" id="navGameCount">26</span>
+          </button>
+          <button class="tb-tab" id="tabSounds" role="tab">声音开机</button>
+          <button class="tb-tab" id="tabCatalog" role="tab">
+            机型库 <span class="tb-count" id="navModelCount">213</span>
+          </button>
+          <button class="tb-tab tb-egg-trigger" id="tabEggs" role="tab" title="神秘暗盒 · 点几下试试">
+            <span class="egg-trigger-label" id="tabEggsLabel">◈ ???</span>
+            <span class="egg-pips" id="eggPips"><i id="eggPip1"></i><i id="eggPip2"></i><i id="eggPip3"></i></span>
+            <span class="tb-count hidden" id="navEggCount">10</span>
+          </button>
+        </nav>
+      </div>
+
+      <div class="tb-right">
+        <button class="tb-action-btn tb-donate-btn" id="btnTopDonate" title="如果这个项目帮助到了你，可以请作者 Tred0 喝杯咖啡">赞赏</button>
+        <button class="tb-action-btn" id="tabSupport" title="新手教程 · 自动体检与诊断反馈 · 检查更新 · QQ群 · 开源致谢">教程诊断</button>
+        <select id="uiSkinSelect" class="tb-skin-select" title="切换软件界面配色" aria-label="界面配色">
+          <option value="classic">经典暗房</option>
+          <option value="studio_light">宣纸画室</option>
+        </select>
+        <span class="tb-sd-pill" id="topSdStatus">未插卡</span>
+        <button class="tb-action-btn" id="btnRefreshCatalog" title="同步 CHDK 官方固件列表">同步目录</button>
+        <div class="win-controls">
+          <button class="win-btn" id="btnWinMin" title="最小化" aria-label="最小化">
+            <svg width="11" height="11" viewBox="0 0 12 12"><line x1="2" y1="6" x2="10" y2="6" stroke="currentColor" stroke-width="1.4"/></svg>
+          </button>
+          <button class="win-btn" id="btnWinMax" title="最大化/还原" aria-label="最大化">
+            <svg width="11" height="11" viewBox="0 0 12 12"><rect x="2" y="2" width="8" height="8" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>
+          </button>
+          <button class="win-btn win-close" id="btnWinClose" title="关闭" aria-label="关闭">
+            <svg width="11" height="11" viewBox="0 0 12 12"><line x1="2.5" y1="2.5" x2="9.5" y2="9.5" stroke="currentColor" stroke-width="1.4"/><line x1="9.5" y1="2.5" x2="2.5" y2="9.5" stroke="currentColor" stroke-width="1.4"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- ================================================================ -->
+    <!-- VIEW 1: WORKBENCH (1:1 Exact Camera Screen + Clean Inspector)    -->
+    <!-- ================================================================ -->
+    <main class="view active" id="viewWorkbench">
+      <div class="workbench-split">
+        <!-- LEFT: 1:1 Real Camera Pixel Screen & Physical Controls -->
+        <section class="camera-stage">
+          <div class="stage-bar">
+            <div class="stage-info">
+              <span class="stage-theme-name" id="activeThemeTitle">拍立得白底</span>
+              <span class="stage-sep">/</span>
+              <span class="stage-sub" id="activeThemeDesc">1:1 相机实机像素预览</span>
+            </div>
+            <div class="stage-switches">
+              <div class="seg" id="aspectSeg" title="切换预览屏幕比例（不同佳能机型自动适配）">
+                <button class="seg-opt active" data-wide="1">16:9 (480×240)</button>
+                <button class="seg-opt" data-wide="0">4:3 (360×240)</button>
+              </div>
+              <div class="seg" id="langSeg" title="切换相机屏幕中/英文显示">
+                <button class="seg-opt active" data-lang="zh">中文</button>
+                <button class="seg-opt" data-lang="en">EN</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Realistic Matte Camera Rear Bezel -->
+          <div class="camera-body">
+            <div class="camera-body-top">
+              <span class="body-marking" id="chassisBrand">TRED 35MM</span>
+              <span class="body-res-tag" id="screenResLabel">480 × 240 · CHDK OSD</span>
+            </div>
+
+            <div class="lcd-housing" id="lcdHousing">
+              <img id="realLcdImg" class="real-lcd-img" alt="1:1 相机实机画面" />
+            </div>
+
+            <!-- Physical Camera Controls -->
+            <div class="hardware-keys">
+              <button class="hw-btn" id="btnPrevFilm">◀ 上一卷</button>
+              <button class="hw-btn hw-btn-set" id="btnSimSet">● SET 锁定连拍</button>
+              <button class="hw-btn" id="btnNextFilm">下一卷 ▶</button>
+              <button class="hw-btn" id="btnToggleWb">DISP 色温</button>
+            </div>
+          </div>
+
+          <!-- Active Film Summary Line -->
+          <div class="film-meta-strip">
+            <div class="film-meta-left">
+              <span class="film-code-tag" id="recipeCode">P4</span>
+              <strong id="recipeName">人像负片400</strong>
+              <span class="film-en-name" id="recipeEn">PORTRA 400</span>
+            </div>
+            <div class="film-meta-right">
+              <span id="recipeEngine">偏暖负片 · EV +1/3</span>
+              <span class="film-sep">|</span>
+              <span id="recipeDesc">柔和暖调，肤色自然</span>
+            </div>
+          </div>
+
+          <!-- 12-Roll 35mm Contact Strip -->
+          <div class="contact-strip" id="filmStripPills"></div>
+        </section>
+
+        <!-- RIGHT: Detailed Hardware & Theme Inspector Panel -->
+        <aside class="inspector">
+          <div class="insp-scroll">
+            <!-- 1. SD Card & Camera Model -->
+            <div class="insp-card">
+              <div class="insp-head">
+                <span class="insp-title-wrap">
+                  <span class="insp-status-dot" id="sdStatusDot"></span>
+                  <span>存储卡与机型</span>
+                </span>
+                <span class="insp-status-pill" id="driveStatusTag">未插卡</span>
+              </div>
+              <div class="row-flex">
+                <select id="driveSelect" class="ctrl-select"></select>
+                <button class="ctrl-btn" id="btnScanDrives">刷新</button>
+                <button class="ctrl-btn" id="btnEject" disabled>弹出</button>
+              </div>
+              <div class="sd-danger-banner hidden" id="driveWarnBox"></div>
+              <div class="cam-card mt-8" id="camIdentityBox">
+                <div class="cam-card-top">
+                  <span class="cam-box-name" id="camDisplayName">未选择佳能机型</span>
+                  <span class="cam-box-fw" id="camFwChip">—</span>
+                </div>
+                <div class="cam-card-meta">
+                  <span id="camScreenSpecTag">屏幕：480×240 (16:9)</span>
+                  <span class="cam-meta-sep">·</span>
+                  <span>CHDK SD 卡引导</span>
+                </div>
+              </div>
+              <div class="cam-btn-grid mt-6">
+                <button class="ctrl-btn" id="btnAutoFromCard" disabled title="读取 SD 卡内佳能原图自动识别">卡内识机</button>
+                <button class="ctrl-btn" id="btnPickPhoto" title="从电脑选一张佳能原图 JPG">选原图识别</button>
+                <button class="ctrl-btn" id="btnJumpCatalog">打开机型库</button>
+              </div>
+              <div class="insp-note" id="camStatusHint">支持 161 平台 / 213 款佳能机型，按机型自动匹配 4:3、16:9 或 DIGIC 6 屏幕。</div>
+            </div>
+
+            <!-- 2. Camera UI Themes -->
+            <div class="insp-card">
+              <div class="insp-head">
+                <span>相机界面主题</span>
+                <span class="insp-count-pill" id="inspThemeCountPill">12 款主题</span>
+              </div>
+              <div class="insp-theme-summary" id="inspThemeSummary">
+                <span class="insp-theme-dot" id="inspThemeDot"></span>
+                <div class="insp-theme-summary-text">
+                  <strong id="inspThemeCurName">立体胶卷</strong>
+                  <span id="inspThemeCurDesc">黑底星点 · 丝滑切卷动画</span>
+                </div>
+              </div>
+              <div class="theme-list" id="themeGrid"></div>
+            </div>
+
+            <!-- 3. Write & Shooting Settings -->
+            <div class="insp-card">
+              <div class="insp-head">
+                <span>写入与拍摄设置</span>
+                <span class="insp-hint">换主题不动固件</span>
+              </div>
+              <div class="opt-inline">
+                <label for="brandInput">机身抬头文字</label>
+                <input type="text" id="brandInput" class="ctrl-input" value="TRED" maxlength="16" placeholder="例如 TRED" />
+              </div>
+              <div class="toggle-list">
+                <label class="toggle-row" for="chkChineseUi">
+                  <div class="toggle-copy">
+                    <span class="toggle-title">中文界面</span>
+                    <small>使用 12×12 点阵中文字库</small>
+                  </div>
+                  <span class="toggle-switch">
+                    <input type="checkbox" id="chkChineseUi" checked />
+                    <span class="toggle-track"><i class="toggle-knob"></i></span>
+                  </span>
+                </label>
+                <label class="toggle-row" for="chkAutoDefault">
+                  <div class="toggle-copy">
+                    <span class="toggle-title">按快门直启</span>
+                    <small>进入 &lt;ALT&gt; 后直接运行，免翻菜单</small>
+                  </div>
+                  <span class="toggle-switch">
+                    <input type="checkbox" id="chkAutoDefault" checked />
+                    <span class="toggle-track"><i class="toggle-knob"></i></span>
+                  </span>
+                </label>
+                <label class="toggle-row" for="chkBackupDcim">
+                  <div class="toggle-copy">
+                    <span class="toggle-title">写卡前备份 DCIM</span>
+                    <small>只读备份照片并校验字节数</small>
+                  </div>
+                  <span class="toggle-switch">
+                    <input type="checkbox" id="chkBackupDcim" checked />
+                    <span class="toggle-track"><i class="toggle-knob"></i></span>
+                  </span>
+                </label>
+                <label class="toggle-row" for="chkBootAnim">
+                  <div class="toggle-copy">
+                    <span class="toggle-title">启用开机动画</span>
+                    <small>启动时显示简短过场动画</small>
+                  </div>
+                  <span class="toggle-switch">
+                    <input type="checkbox" id="chkBootAnim" checked />
+                    <span class="toggle-track"><i class="toggle-knob"></i></span>
+                  </span>
+                </label>
+              </div>
+              <div class="opt-inline mt-8">
+                <label for="wbSelect">默认白平衡</label>
+                <select id="wbSelect" class="ctrl-select ctrl-select-sm">
+                  <option value="1" selected>胶片色温（默认）</option>
+                  <option value="0">自动白平衡（闪光灯友好）</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4. Firmware vs Config Separated Action Bar -->
+          <div class="insp-actions">
+            <button class="btn-primary" id="btnPrimaryDeploy" disabled>
+              <span id="btnPrimaryLabel">安装固件与配置</span>
+              <small id="btnPrimarySub">请先插入 SD 卡并选择佳能机型</small>
+            </button>
+
+            <div class="secondary-actions">
+              <button class="btn-ghost" id="btnFullReinstall" disabled title="重新下载并写入官方 CHDK 固件">重装固件</button>
+              <button class="btn-ghost" id="btnClearConfig" disabled title="仅清空胶片界面配置，保留已装固件与游戏">清空配置</button>
+              <button class="btn-ghost btn-danger-text" id="btnUninstall" disabled title="清除整套 CHDK 固件与配置（不碰 DCIM 照片）">卸载全部</button>
+            </div>
+
+            <div class="prog-wrap hidden" id="progressWrap">
+              <div class="prog-track"><div class="prog-bar" id="progressFill"></div></div>
+              <div class="prog-text">
+                <span id="progressMsg">准备中...</span>
+                <span id="progressPct">0%</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <!-- ================================================================ -->
+    <!-- VIEW 2: TRED DARKROOM (3D LUT + Bloom + Vignette + Film Grain)   -->
+    <!-- ================================================================ -->
+    <main class="view" id="viewDarkroom">
+      <div class="darkroom-layout">
+        <!-- LEFT: Photo Strip (SD DCIM + Local Import) -->
+        <aside class="dr-filmstrip">
+          <div class="dr-strip-head">
+            <span>底片选片</span>
+            <span class="mono-num" id="drPhotoCount">0 张</span>
+          </div>
+          <div class="dr-import-btns">
+            <button class="ctrl-btn btn-xs" id="btnDrScanSd" title="只读读取 SD 卡 DCIM 照片并自动匹配相机选卷记录">读 SD 卡</button>
+            <button class="ctrl-btn btn-xs" id="btnDrPickPhotos">选照片</button>
+            <button class="ctrl-btn btn-xs" id="btnDrPickFolder">文件夹</button>
+          </div>
+          <div class="dr-strip-sub" id="drMatchHint">只读原图，绝不修改 DCIM 目录</div>
+          <div class="dr-thumb-list" id="drThumbList">
+            <div class="dr-empty-strip">点击上方按钮导入 SD 卡或电脑照片</div>
+          </div>
+          <div class="dr-strip-foot">
+            <button class="ctrl-btn btn-xs" id="btnDrSelectAll" disabled>全选</button>
+            <button class="ctrl-btn btn-xs" id="btnDrClearList" disabled>清空</button>
+          </div>
+        </aside>
+
+        <!-- CENTER: Real-Time Before/After Split Preview Stage -->
+        <section class="dr-stage">
+          <div class="dr-stage-bar">
+            <div class="dr-stage-info">
+              <strong id="drCurPhotoName">TRED 暗房冲洗</strong>
+              <span class="dr-stage-meta" id="drCurPhotoMeta">SpektraLab 光谱模型 · Spectral LUT · OpenDRT 调色</span>
+            </div>
+            <div class="dr-stage-tools">
+              <button class="ctrl-btn btn-xs" id="btnDrJumpFrame" title="快速展开边框、EXIF 铭牌与日期水印设置">相框 / 铭牌</button>
+              <button class="ctrl-btn btn-xs active" id="btnDrSplitToggle" title="切换左右分屏对比 / 整图预览">分屏对比</button>
+              <button class="ctrl-btn btn-xs" id="btnDrHoldOrig" title="按住查看原图">按住看原图</button>
+            </div>
+          </div>
+
+          <div class="dr-canvas-wrap" id="drCanvasWrap">
+            <div class="dr-drop-overlay hidden" id="drDropOverlay">松开鼠标即可导入照片到 TRED 暗房</div>
+            <div class="dr-empty-stage" id="drEmptyStage">
+              <div class="dr-empty-title">TRED 桌面暗房（79 款胶片 · 9 种相纸 · 24 款边框）</div>
+              <p>内置 SpektraLab 光谱显影、9 种相纸、Spectral LUT 与 OpenDRT 调色；<br />插卡点击左上角「读 SD 卡」可自动对应机内选卷，也可直接拖拽照片到此窗口实时预览。</p>
+              <div class="dr-empty-actions">
+                <button class="btn-primary btn-sm" id="btnDrEmptySd">读取 SD 卡照片</button>
+                <button class="ctrl-btn" id="btnDrEmptyLocal">从电脑选择照片</button>
+              </div>
+              <div class="dr-shortcut-hint">快捷键：← / → 切换照片 · 按住空格查看原图 · Ctrl+S 快速导出当前张</div>
+            </div>
+
+            <div class="dr-compare-box hidden" id="drCompareBox">
+              <img id="drImgGraded" class="dr-preview-img" alt="暗房冲洗效果" draggable="false" />
+              <div class="dr-orig-clip" id="drOrigClip">
+                <img id="drImgOrig" class="dr-preview-img" alt="原始照片" draggable="false" />
+              </div>
+              <div class="dr-split-line" id="drSplitLine">
+                <div class="dr-split-handle">◀ ▶</div>
+              </div>
+              <span class="dr-corner-tag dr-tag-l" id="drTagLeft">原图</span>
+              <span class="dr-corner-tag dr-tag-r" id="drTagRight">TRED 冲洗</span>
+            </div>
+          </div>
+
+          <div class="dr-look-banner" id="drLookBanner">
+            <span class="dr-look-pill" id="drActiveLookTag">P400</span>
+            <strong id="drActiveLookName">柯达 Portra 400</strong>
+            <span class="dr-look-sub" id="drActiveLookSub">经典中速彩色负片，柔和肤色与宽容高光</span>
+          </div>
+        </section>
+
+        <!-- RIGHT: 79 Physical Film Stocks + Real Darkroom Paper/Enlarger + Full Float Controls -->
+        <aside class="dr-inspector">
+          <div class="dr-insp-scroll">
+            <div class="dr-block">
+              <div class="dr-block-head">
+                <span id="drCatalogTitle">胶卷库（79 卷）</span>
+                <div class="seg seg-xs" id="drLookGroupSeg">
+                  <button class="seg-opt active" data-grp="all">全部</button>
+                  <button class="seg-opt" data-grp="fav" title="只看星标收藏">★</button>
+                  <button class="seg-opt" data-grp="spektralab">81波长</button>
+                  <button class="seg-opt" data-grp="lut">LUT</button>
+                  <button class="seg-opt" data-grp="opendrt">DRT</button>
+                </div>
+              </div>
+              <input type="text" id="drLookSearch" class="ctrl-input dr-search-input" placeholder="搜索胶卷（Portra / 2383 / 800T / 富士 / 理光 / 徕卡 / 黑白）..." />
+              <div class="dr-look-grid" id="drLookGrid"></div>
+            </div>
+
+            <!-- User Custom Presets (Saved Locally) -->
+            <div class="dr-block dr-subpanel" id="drPresetsPanel">
+              <div class="dr-block-head">
+                <span>我的自定义预设</span>
+                <button class="ctrl-btn btn-xs" id="btnDrToggleSavePreset">+ 保存当前配方</button>
+              </div>
+              <div class="dr-preset-save-row hidden" id="drPresetSaveRow">
+                <input type="text" id="inpDrPresetName" class="ctrl-input dr-search-input" maxlength="20" placeholder="输入预设名称（如：晴天梦幻人像）" />
+                <button class="ctrl-btn btn-xs" id="btnDrConfirmSavePreset">保存</button>
+              </div>
+              <div class="dr-preset-list" id="drPresetList">
+                <span class="dr-preset-empty">暂无保存的预设，调好胶卷与柔光参数后可一键保存</span>
+              </div>
+            </div>
+
+            <!-- Dynamic Darkroom Paper / Enlarger / Finish Panel -->
+            <div class="dr-block dr-subpanel" id="drPaperPanel">
+              <div class="dr-block-head">
+                <span id="drPaperPanelTitle">相纸与放大机滤色</span>
+                <span class="dr-engine-pill" id="drEngineBadge">光谱显影</span>
+              </div>
+
+              <div id="drColorPaperBox">
+                <select id="selDrPaper" class="ctrl-select ctrl-select-sm"></select>
+                <div class="dr-enlarger-grid mt-6">
+                  <div class="dr-slider-row">
+                    <div class="dr-slider-lbl"><span>放大机品红 M</span><b id="valDrEnlM">0 CC</b></div>
+                    <input type="range" id="rngDrEnlM" min="-25" max="25" step="1" value="0" />
+                  </div>
+                  <div class="dr-slider-row">
+                    <div class="dr-slider-lbl"><span>放大机黄色 Y</span><b id="valDrEnlY">0 CC</b></div>
+                    <input type="range" id="rngDrEnlY" min="-25" max="25" step="1" value="0" />
+                  </div>
+                </div>
+              </div>
+
+              <div id="drBwGradeBox" class="hidden">
+                <div class="dr-slider-lbl"><span>Ilford Multigrade IV RC 可变反差号数</span><b id="valDrBwGrade">2 号标准</b></div>
+                <div class="seg seg-xs dr-grade-seg" id="drBwGradeSeg">
+                  <button class="seg-opt" data-grade="00">00</button>
+                  <button class="seg-opt" data-grade="0">0</button>
+                  <button class="seg-opt" data-grade="1">1</button>
+                  <button class="seg-opt active" data-grade="2">2</button>
+                  <button class="seg-opt" data-grade="3">3</button>
+                  <button class="seg-opt" data-grade="4">4</button>
+                  <button class="seg-opt" data-grade="5">5</button>
+                </div>
+              </div>
+
+              <div id="drFinishBox" class="hidden">
+                <select id="selDrFinish" class="ctrl-select ctrl-select-sm"></select>
+              </div>
+            </div>
+
+            <div class="dr-block">
+              <div class="dr-block-head">
+                <span>光学与显影微调</span>
+                <button class="ctrl-btn btn-xs" id="btnDrResetOptics">重置</button>
+              </div>
+
+              <div class="dr-fmt-row">
+                <span>物理片幅（颗粒尺度）</span>
+                <div class="seg seg-xs" id="drFormatSeg">
+                  <button class="seg-opt active" data-fmt="35mm">35mm</button>
+                  <button class="seg-opt" data-fmt="120">120 中画幅</button>
+                  <button class="seg-opt" data-fmt="4x5">4×5</button>
+                </div>
+              </div>
+
+              <div class="dr-slider-row">
+                <div class="dr-slider-lbl"><span>色温 Kelvin</span><b id="valDrKelvin">5500K</b></div>
+                <input type="range" id="rngDrKelvin" min="2500" max="8500" step="50" value="5500" />
+              </div>
+              <div class="dr-slider-row">
+                <div class="dr-slider-lbl"><span>绿 / 品红色调 Tint</span><b id="valDrTint">0</b></div>
+                <input type="range" id="rngDrTint" min="-100" max="100" step="2" value="0" />
+              </div>
+              <div class="dr-slider-row">
+                <div class="dr-slider-lbl"><span>曝光补偿</span><b id="valDrEv">0.00 EV</b></div>
+                <input type="range" id="rngDrEv" min="-1.5" max="1.5" step="0.05" value="0" />
+              </div>
+              <div class="dr-slider-row">
+                <div class="dr-slider-lbl"><span>滤镜混合强度</span><b id="valDrStrength">100%</b></div>
+                <input type="range" id="rngDrStrength" min="0" max="100" step="2" value="100" />
+              </div>
+              <div class="dr-slider-row">
+                <div class="dr-slider-lbl"><span>梦幻柔光 Dream Glow</span><b id="valDrDreamGlow">0%</b></div>
+                <input type="range" id="rngDrDreamGlow" min="0" max="200" step="5" value="0" />
+              </div>
+              <div class="dr-slider-row">
+                <div class="dr-slider-lbl"><span>高光发光 Luminous Glow</span><b id="valDrGlow">0%</b></div>
+                <input type="range" id="rngDrGlow" min="0" max="200" step="5" value="0" />
+              </div>
+              <div class="dr-slider-row">
+                <div class="dr-slider-lbl"><span>高光柔光 Pro-Mist</span><b id="valDrBloom">60%</b></div>
+                <input type="range" id="rngDrBloom" min="0" max="200" step="5" value="60" />
+              </div>
+              <div class="dr-slider-row">
+                <div class="dr-slider-lbl"><span>片基红橙光晕 Halation</span><b id="valDrHalation">100%</b></div>
+                <input type="range" id="rngDrHalation" min="0" max="200" step="5" value="100" />
+              </div>
+              <div class="dr-slider-row">
+                <div class="dr-slider-lbl"><span>显影扩散对比</span><b id="valDrDiffusion">30%</b></div>
+                <input type="range" id="rngDrDiffusion" min="0" max="120" step="5" value="30" />
+              </div>
+              <div class="dr-slider-row">
+                <div class="dr-slider-lbl"><span>胶片颗粒</span><b id="valDrGrain">100%</b></div>
+                <input type="range" id="rngDrGrain" min="0" max="200" step="5" value="100" />
+              </div>
+              <div class="dr-slider-row">
+                <div class="dr-slider-lbl"><span>镜头暗角</span><b id="valDrVignette">100%</b></div>
+                <input type="range" id="rngDrVignette" min="0" max="200" step="5" value="100" />
+              </div>
+            </div>
+
+            <!-- Fine Tone & Micro-Tuning Controls -->
+            <div class="dr-block dr-subpanel" id="drFineTunePanel">
+              <div class="dr-block-head">
+                <span>影调与氛围微调</span>
+                <span class="dr-engine-pill">全引擎实时</span>
+              </div>
+              <div class="dr-slider-row">
+                <div class="dr-slider-lbl"><span>对比度 Contrast</span><b id="valDrContrast">0</b></div>
+                <input type="range" id="rngDrContrast" min="-100" max="100" step="2" value="0" />
+              </div>
+              <div class="dr-slider-row">
+                <div class="dr-slider-lbl"><span>高光抑制 / 提亮</span><b id="valDrHighlights">0</b></div>
+                <input type="range" id="rngDrHighlights" min="-100" max="100" step="2" value="0" />
+              </div>
+              <div class="dr-slider-row">
+                <div class="dr-slider-lbl"><span>阴影提亮 / 压暗</span><b id="valDrShadows">0</b></div>
+                <input type="range" id="rngDrShadows" min="-100" max="100" step="2" value="0" />
+              </div>
+              <div class="dr-slider-row">
+                <div class="dr-slider-lbl"><span>饱和度微调</span><b id="valDrSaturation">0</b></div>
+                <input type="range" id="rngDrSaturation" min="-100" max="100" step="2" value="0" />
+              </div>
+              <div class="dr-slider-row">
+                <div class="dr-slider-lbl"><span>清晰度 / 局部柔焦</span><b id="valDrClarity">0</b></div>
+                <input type="range" id="rngDrClarity" min="-100" max="100" step="2" value="0" />
+              </div>
+              <div class="dr-slider-row">
+                <div class="dr-slider-lbl"><span>复古暗部褪色 Fade</span><b id="valDrFade">0%</b></div>
+                <input type="range" id="rngDrFade" min="0" max="100" step="2" value="0" />
+              </div>
+            </div>
+
+            <!-- 24 Authentic Borders, TRED App 1:1 EXIF Nameplate & 6 Date Stamp Styles -->
+            <div class="dr-block dr-subpanel" id="drFramePanel">
+              <div class="dr-block-head">
+                <span>相框、胶片黑边与 EXIF 铭牌</span>
+                <span class="dr-engine-pill" id="drFrameCountPill">24 款相框</span>
+              </div>
+
+              <div class="dr-field-group">
+                <label class="dr-field-lbl" for="selDrFrameStyle">边框与胶片片边</label>
+                <select id="selDrFrameStyle" class="ctrl-select dr-full-select"></select>
+              </div>
+
+              <div class="dr-exif-box hidden" id="drExifPlateBox">
+                <label class="chk-item">
+                  <input type="checkbox" id="chkDrPlateEnabled" checked />
+                  <span>底部机身字体 EXIF 胶片铭牌</span>
+                </label>
+                <div id="drExifPlateFields" class="dr-exif-fields">
+                  <div class="dr-sig-row">
+                    <label for="inpDrSignature">摄影师署名</label>
+                    <input type="text" id="inpDrSignature" class="ctrl-input dr-search-input" maxlength="28" placeholder="留空默认 TRED" />
+                  </div>
+                  <div class="dr-exif-grid">
+                    <label class="chk-item chk-compact"><input type="checkbox" id="chkDrShowStock" checked /><span>胶卷名</span></label>
+                    <label class="chk-item chk-compact"><input type="checkbox" id="chkDrShowFocal" checked /><span>焦段</span></label>
+                    <label class="chk-item chk-compact"><input type="checkbox" id="chkDrShowExposure" checked /><span>曝光参数</span></label>
+                    <label class="chk-item chk-compact"><input type="checkbox" id="chkDrShowDate" checked /><span>拍摄日期</span></label>
+                  </div>
+                  <div class="dr-exif-detected" id="drDetectedExifHint">自动读取照片原图 EXIF 参数</div>
+                </div>
+              </div>
+
+              <div class="dr-field-group mt-6">
+                <label class="dr-field-lbl" for="selDrDateStamp">复古日期水印（6 款风格）</label>
+                <select id="selDrDateStamp" class="ctrl-select dr-full-select"></select>
+              </div>
+            </div>
+
+            <!-- Open-Source Color Science Attribution -->
+            <details class="dr-oss-card">
+              <summary class="dr-oss-summary">
+                <span>开源参考项目</span>
+                <span class="dr-oss-tag">GitHub</span>
+              </summary>
+              <div class="dr-oss-body">
+                <div class="dr-oss-item"><strong>SpektraLab / spektrafilm</strong> · <code>JamesQiu2005/SpektraLab</code> · <code>andreavolpato/spektrafilm</code> — 光谱胶片与相纸模型</div>
+                <div class="dr-oss-item"><strong>SpektraLab-Android</strong> · <code>SAINTTaiYi/SpektraLab-Android</code> — 胶片铭牌与齿孔边框参考</div>
+                <div class="dr-oss-item"><strong>Spectral Film LUT</strong> · <code>JanLohse/spectral_film_lut</code> — MIT 33³ 光谱 3D LUT</div>
+                <div class="dr-oss-item"><strong>OpenDRT / AgX</strong> · <code>jedypod/open-display-transform</code> — 高光压缩与色彩映射</div>
+                <div class="dr-oss-item"><strong>darktable · Filmulator · RawTherapee / ART · fotufilm</strong> — 色彩平衡与显影扩散参考</div>
+              </div>
+            </details>
+          </div>
+
+          <div class="dr-export-foot">
+            <div class="dr-outdir-row">
+              <span class="dr-outdir-label" id="drOutDirLabel" title="导出保存目录（自动保留原图 EXIF）">导出目录：默认（图片/TRED_Darkroom）</span>
+              <button class="ctrl-btn btn-xs" id="btnDrPickOutDir">选目录</button>
+              <button class="ctrl-btn btn-xs hidden" id="btnDrResetOutDir" title="恢复默认导出目录">重置</button>
+            </div>
+            <label class="chk-item">
+              <input type="checkbox" id="chkDrAutoRoll" checked />
+              <span>批量冲洗时优先按每张的相机选卷自动匹配</span>
+            </label>
+            <div class="dr-export-btns">
+              <button class="ctrl-btn" id="btnDrExportOne" disabled>导出当前张</button>
+              <button class="btn-primary btn-sm" id="btnDrExportBatch" disabled>批量冲洗导出 (0)</button>
+            </div>
+            <div class="prog-wrap hidden" id="drProgWrap">
+              <div class="prog-track"><div class="prog-bar" id="drProgFill"></div></div>
+              <div class="prog-text">
+                <span id="drProgMsg">准备冲洗...</span>
+                <span id="drProgPct">0%</span>
+              </div>
+            </div>
+            <div class="dr-done-bar hidden" id="drDoneBar">
+              <span id="drDoneText">已导出</span>
+              <button class="ctrl-btn btn-xs" id="btnDrOpenOut">打开成品文件夹</button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <!-- ================================================================ -->
+    <!-- VIEW 2B: DOUBLE EXPOSURE WORKSHOP (1:1 Port of TRED App)         -->
+    <!-- ================================================================ -->
+    <main class="view" id="viewDoubleExp">
+      <div class="dx-layout">
+        <aside class="dx-sidebar">
+          <div class="dx-scroll">
+            <div class="dr-block">
+              <div class="dr-block-head">
+                <span>双底片载入</span>
+                <div class="dx-top-btns">
+                  <button class="ctrl-btn btn-xs" id="btnDxPickTwo">一键选2张</button>
+                  <button class="ctrl-btn btn-xs" id="btnDxSwap" disabled title="互换底片①与底片②顺序">⇄ 互换</button>
+                </div>
+              </div>
+              <div class="dx-slots-grid">
+                <div class="dx-slot-card" id="dxSlotCard1">
+                  <div class="dx-slot-thumb" id="dxThumbBox1">
+                    <img id="dxThumbImg1" class="hidden" alt="底片1" />
+                    <span id="dxThumbEmpty1">点击选底片 ①</span>
+                  </div>
+                  <div class="dx-slot-foot">
+                    <span id="dxSlotName1">底片 ①</span>
+                    <button class="ctrl-btn btn-xs" id="btnDxFlip1" disabled title="水平镜像底片①">镜像</button>
+                  </div>
+                </div>
+                <div class="dx-slot-card" id="dxSlotCard2">
+                  <div class="dx-slot-thumb" id="dxThumbBox2">
+                    <img id="dxThumbImg2" class="hidden" alt="底片2" />
+                    <span id="dxThumbEmpty2">点击选底片 ②</span>
+                  </div>
+                  <div class="dx-slot-foot">
+                    <span id="dxSlotName2">底片 ②</span>
+                    <button class="ctrl-btn btn-xs" id="btnDxFlip2" disabled title="水平镜像底片②">镜像</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="dr-block dr-subpanel">
+              <div class="dr-block-head">
+                <span>线性光学混合模式</span>
+                <span class="dr-engine-pill">TRED App 1:1</span>
+              </div>
+              <div class="dx-mode-grid" id="dxModeGrid"></div>
+              <div class="insp-note mt-6" id="dxModeDesc">经典人像剪影重曝：暗部自动填入第二张画面，同时保留扎实黑位对比。</div>
+
+              <div class="dr-slider-row mt-8">
+                <div class="dr-slider-lbl">
+                  <span>曝光权重平衡（① ↔ ②）</span>
+                  <b id="valDxBalance">50% / 50%</b>
+                </div>
+                <input type="range" id="rngDxBalance" min="15" max="85" step="1" value="50" />
+              </div>
+
+              <div class="dr-field-group mt-6">
+                <label class="dr-field-lbl" for="selDxGate">画幅比例裁切</label>
+                <select id="selDxGate" class="ctrl-select dr-full-select"></select>
+              </div>
+            </div>
+
+            <div class="dr-block dr-subpanel">
+              <div class="dr-block-head">
+                <span>叠后胶片显影与装裱</span>
+                <span class="dr-engine-pill">79 卷胶片</span>
+              </div>
+              <div class="dr-field-group">
+                <label class="dr-field-lbl" for="selDxLook">胶片显影配方</label>
+                <select id="selDxLook" class="ctrl-select dr-full-select"></select>
+              </div>
+              <div class="dr-slider-row mt-6">
+                <div class="dr-slider-lbl"><span>梦幻柔光 Dream Glow</span><b id="valDxDreamGlow">0%</b></div>
+                <input type="range" id="rngDxDreamGlow" min="0" max="200" step="5" value="0" />
+              </div>
+              <div class="dr-field-group mt-6">
+                <label class="dr-field-lbl" for="selDxFrame">相框装裱（24 款）</label>
+                <select id="selDxFrame" class="ctrl-select dr-full-select"></select>
+              </div>
+              <div class="dr-sig-row mt-6">
+                <label for="inpDxSignature">摄影师署名</label>
+                <input type="text" id="inpDxSignature" class="ctrl-input dr-search-input" maxlength="28" placeholder="留空默认 TRED" />
+              </div>
+            </div>
+          </div>
+
+          <div class="dr-export-foot">
+            <button class="btn-primary btn-sm" id="btnDxExport" disabled>导出高清重曝作品</button>
+            <div class="dr-done-bar hidden" id="dxDoneBar">
+              <span id="dxDoneText">已导出重曝作品</span>
+              <button class="ctrl-btn btn-xs" id="btnDxOpenOut">打开成品文件夹</button>
+            </div>
+          </div>
+        </aside>
+
+        <section class="dx-stage">
+          <div class="dr-stage-bar">
+            <div class="dr-stage-info">
+              <strong>双图重曝工坊</strong>
+              <span class="dr-stage-meta" id="dxStageMeta">先在线性光下完成光学重曝，再送入物理胶片乳剂显影</span>
+            </div>
+            <div class="dr-stage-tools">
+              <button class="ctrl-btn btn-xs" id="btnDxClear">清空重选</button>
+            </div>
+          </div>
+          <div class="dr-canvas-wrap dx-canvas-wrap">
+            <div class="dr-empty-stage" id="dxEmptyStage">
+              <div class="dr-empty-title">双图重曝工坊（移植自 TRED App 光学引擎）</div>
+              <p>选择两张照片即可实时预览 5 种物理重曝模式（滤色剪影 / 胶片叠加 / 高光优先 / 暗部刻蚀 / 柔光叠化），<br />支持一键互换、镜像、7 种胶片画幅裁切，以及叠加任意 79 款胶片与相框。</p>
+              <div class="dr-empty-actions">
+                <button class="btn-primary btn-sm" id="btnDxEmptyPick">一键选择 2 张照片</button>
+              </div>
+            </div>
+            <img id="dxPreviewImg" class="dx-preview-img hidden" alt="双图重曝预览" />
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- ================================================================ -->
+    <!-- VIEW 2C: CHDK HIDDEN PRO FEATURES ONE-CLICK UNLOCK               -->
+    <!-- ================================================================ -->
+    <main class="view" id="viewChdkPro">
+      <div class="module-header">
+        <div>
+          <h2>CHDK 隐藏功能一键解锁</h2>
+          <p class="module-sub">全部使用 CHDK 官方配置项，不修改相机机身 ROM；勾选需要解锁的硬件潜能写入 SD 卡后，在相机里运行一次脚本即可生效，随时可一键恢复默认。</p>
+        </div>
+        <div class="module-actions">
+          <span class="games-sd-badge" id="proSdBadge">未检测到 SD 卡</span>
+          <button class="ctrl-btn" id="btnProSelectRec">推荐组合</button>
+          <button class="ctrl-btn" id="btnProToggleAll">全选</button>
+          <button class="btn-primary btn-sm" id="btnProDeploy" disabled>写入解锁脚本到 SD 卡</button>
+        </div>
+      </div>
+
+      <div class="pro-scroll">
+        <div class="games-section-title">
+          <span>可解锁的佳能机身隐藏功能（勾选生成 PRO_UNLOCK.LUA）</span>
+        </div>
+        <div class="pro-grid" id="chdkProFeaturesGrid"></div>
+
+        <div class="games-section-title mt-18">
+          <span>配套专业拍摄脚本（一并写入 CHDK/SCRIPTS/，随时按需调用）</span>
+        </div>
+        <div class="pro-scripts-grid" id="chdkProScriptsGrid"></div>
+
+        <div class="eggs-guide-bar mt-14">
+          <strong>上机开启与还原方法（3 步）：</strong>
+          <span>1. 确保 SD 卡已在工作台安装 CHDK 固件，点右上角「写入解锁脚本到 SD 卡」；</span>
+          <span>2. 相机启动 CHDK 后按 <code>&lt;ALT&gt;</code> → <code>MENU</code> → <code>Script</code> → <code>Load script from file...</code> → 选 <code>PRO_UNLOCK.LUA</code>；</span>
+          <span>3. 退出菜单按一下<strong>快门</strong>立即全部解锁生效！以后想恢复原厂设置，再次运行 <code>PRO_UNLOCK.LUA</code> 按 <code>DISP</code> 键即可一键还原。</span>
+        </div>
+      </div>
+    </main>
+
+    <!-- ================================================================ -->
+    <!-- VIEW 3: STANDALONE MINI-GAMES MODULE                             -->
+    <!-- ================================================================ -->
+    <main class="view" id="viewGames">
+      <div class="module-header">
+        <div>
+          <h2>相机小游戏扩展</h2>
+          <p class="module-sub">独立管理 SD 卡中的小游戏，自由勾选写入或移除，完全不影响已装固件与胶片界面配置。</p>
+        </div>
+        <div class="module-actions">
+          <span class="games-sd-badge" id="gamesSdBadge">未检测到 SD 卡</span>
+          <button class="ctrl-btn" id="btnToggleAllGames">全选</button>
+          <button class="btn-primary btn-sm" id="btnInstallSelectedGames" disabled>写入已选游戏到 SD 卡</button>
+        </div>
+      </div>
+
+      <div class="games-scroll">
+        <div class="games-section-title">
+          <span>可选 Lua 扩展游戏 · 共 26 款（拍照/回放模式均可直接玩，勾选写入 CHDK/SCRIPTS/）</span>
+        </div>
+        <div class="games-grid" id="luaGamesGrid"></div>
+
+        <div class="games-section-title mt-18">
+          <span>CHDK 固件内置原生游戏（在相机内 &lt;ALT&gt; → MENU → Miscellaneous stuff → Games 打开）</span>
+        </div>
+        <div class="builtin-grid" id="builtinGamesGrid"></div>
+      </div>
+    </main>
+
+    <!-- ================================================================ -->
+    <!-- VIEW 3: CANON USB MYCAMERA CUSTOM SOUNDS & STARTUP IMAGE         -->
+    <!-- ================================================================ -->
+    <main class="view" id="viewSounds">
+      <div class="sounds-top">
+        <div class="sounds-conn">
+          <span class="conn-dot" id="mycamConnDot"></span>
+          <div class="sounds-conn-text">
+            <div class="sounds-conn-title">
+              <strong id="mycamConnTitle">未连接佳能相机</strong>
+              <span class="sounds-tag" id="mycamSupportTag">等待扫描</span>
+              <span class="sounds-tag tag-ok hidden" id="mycamBackupBadge">已备份原厂槽位</span>
+            </div>
+            <div class="sounds-conn-sub" id="mycamConnSub">
+              请用 Mini-USB 数据线连接相机并按回放键 [▶] 开机，无需安装任何佳能官方软件或驱动。
+            </div>
+          </div>
+        </div>
+        <div class="sounds-top-actions">
+          <button class="ctrl-btn" id="btnMyCamProbe">扫描 USB 相机</button>
+          <button class="ctrl-btn" id="btnMyCamRestore" disabled title="将自动保存的原厂槽位无损写回相机">还原原厂备份</button>
+        </div>
+      </div>
+
+      <div class="sounds-split">
+        <!-- LEFT: Camera Slot Inspector (Boot Image + 4 Sound Slots) -->
+        <aside class="sounds-slots-pane">
+          <div class="sounds-pane-head">
+            <span id="mycamSlotHeading">机身自定义槽位 · 槽位 2</span>
+            <span class="insp-hint" id="mycamStagedCount">0 项待写入</span>
+          </div>
+
+          <div class="sounds-slot-list">
+            <!-- Startup Image Card (kind=0) -->
+            <div class="boot-slot-card" id="mycamBootCard">
+              <div class="boot-thumb-box" id="mycamBootThumbBox">
+                <img id="mycamBootImg" class="boot-thumb-img hidden" alt="开机画面预览" />
+                <span class="boot-thumb-empty" id="mycamBootEmpty">暂无开机图</span>
+              </div>
+              <div class="boot-slot-info">
+                <div class="slot-row-head">
+                  <strong>开机画面</strong>
+                  <span class="slot-badge" id="mycamBootState">未读取</span>
+                </div>
+                <div class="slot-meta-line" id="mycamBootMeta">上限 20.0 KB · 基准 JPEG</div>
+                <div class="boot-slot-btns">
+                  <button class="ctrl-btn btn-xs" id="btnMyCamPickBoot">选本地图片</button>
+                  <button class="ctrl-btn btn-xs" id="btnMyCamTredBoot">TRED 开屏</button>
+                  <button class="ctrl-btn btn-xs hidden" id="btnMyCamClearBoot">撤销</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- 4 Sound Slot Cards (kind=1..4) -->
+            <div class="sound-slots-stack" id="mycamSoundSlots"></div>
+          </div>
+
+          <div class="sounds-write-foot">
+            <div class="flash-meter">
+              <div class="flash-meter-head">
+                <span>槽位总容量</span>
+                <span class="mono-num" id="mycamTotalMeter">0.0 KB / 64.0 KB</span>
+              </div>
+              <div class="meter-track">
+                <div class="meter-fill" id="mycamTotalFill" style="width: 0%"></div>
+              </div>
+            </div>
+
+            <button class="btn-primary" id="btnMyCamWrite" disabled>
+              <span id="btnMyCamWriteLabel">写入相机自定义槽位</span>
+              <small id="btnMyCamWriteSub">请先连接支持的佳能相机并在右侧选择音效或开屏</small>
+            </button>
+          </div>
+        </aside>
+
+        <!-- RIGHT: Audio/Video Trimmer, Waveform & Preset Workshop -->
+        <section class="sounds-studio-pane">
+          <!-- 1. Source Import & Built-in Presets -->
+          <div class="studio-block">
+            <div class="studio-block-head">
+              <span>音频 / 视频素材</span>
+              <span class="insp-hint" id="mycamFfmpegNote">支持 MP4 / MOV / MP3 / WAV / M4A 自动抽音</span>
+            </div>
+            <div class="source-import-row">
+              <button class="ctrl-btn btn-import-media" id="btnMyCamPickMedia">导入本地视频 / 音频文件...</button>
+              <div class="source-file-pill" id="mycamSourceInfo">未载入素材（可导入文件或点击下方预设）</div>
+            </div>
+
+            <div class="preset-label-row">内置即用音效（点击试听或载入裁切器）</div>
+            <div class="sound-presets-grid" id="mycamPresetsGrid"></div>
+          </div>
+
+          <!-- 2. Visual Waveform & 8-bit Hardware Audition -->
+          <div class="studio-block">
+            <div class="studio-block-head">
+              <span>波形裁切与实机 8-bit 试听</span>
+              <span class="mono-num" id="mycamTrimEstimate">待载入音频</span>
+            </div>
+
+            <div class="wave-wrap">
+              <canvas id="mycamWaveCanvas" width="680" height="118"></canvas>
+              <div class="wave-ruler">
+                <span>0.00s</span>
+                <span id="mycamWaveSelLabel">在波形上点击或拖拽可移动截取区间</span>
+                <span id="mycamWaveTotalLabel">0.00s</span>
+              </div>
+            </div>
+
+            <div class="trim-controls-grid">
+              <div class="trim-ctrl">
+                <div class="trim-ctrl-head">
+                  <label for="mycamStartRange">起始位置</label>
+                  <span class="mono-num" id="mycamStartVal">0.00s</span>
+                </div>
+                <input type="range" id="mycamStartRange" min="0" max="5" step="0.01" value="0" disabled />
+              </div>
+
+              <div class="trim-ctrl">
+                <div class="trim-ctrl-head">
+                  <label for="mycamDurRange">截取时长</label>
+                  <span class="mono-num" id="mycamDurVal">0.70s</span>
+                </div>
+                <input type="range" id="mycamDurRange" min="0.08" max="2.00" step="0.01" value="0.70" disabled />
+              </div>
+
+              <div class="trim-ctrl">
+                <div class="trim-ctrl-head">
+                  <label for="mycamSpeedSelect">播放倍速</label>
+                  <span class="mono-num">语速微调</span>
+                </div>
+                <select id="mycamSpeedSelect" class="ctrl-select ctrl-select-sm" disabled>
+                  <option value="0.8">0.8x（略慢）</option>
+                  <option value="1.0" selected>1.0x（原速）</option>
+                  <option value="1.2">1.2x（微快）</option>
+                  <option value="1.35">1.35x（紧凑）</option>
+                  <option value="1.5">1.5x（轻快）</option>
+                  <option value="1.8">1.8x（极速）</option>
+                  <option value="2.0">2.0x（两倍速）</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="trim-actions-row">
+              <button class="ctrl-btn" id="btnMyCamAutoTrim" disabled>自动去开头静音</button>
+              <button class="ctrl-btn btn-audition" id="btnMyCamPreviewTrim" disabled>▶ 试听 8-bit 实机音质</button>
+            </div>
+          </div>
+
+          <!-- 3. Assign to Camera Slots -->
+          <div class="studio-block">
+            <div class="studio-block-head">
+              <span>分配到左侧槽位</span>
+              <span class="insp-hint">超出单槽时长上限会自动按各槽容量安全截断</span>
+            </div>
+            <div class="assign-grid">
+              <button class="ctrl-btn assign-btn" id="btnStageKind1" data-kind="1" disabled>设为启动音</button>
+              <button class="ctrl-btn assign-btn" id="btnStageKind2" data-kind="2" disabled>设为快门音</button>
+              <button class="ctrl-btn assign-btn" id="btnStageKind3" data-kind="3" disabled>设为操作音</button>
+              <button class="ctrl-btn assign-btn" id="btnStageKind4" data-kind="4" disabled>设为自拍音</button>
+              <button class="ctrl-btn assign-btn assign-btn-all" id="btnStageAllSounds" disabled>一键套用到全部 4 个音效</button>
+            </div>
+          </div>
+
+          <!-- 4. Concise Camera Menu Guide -->
+          <div class="sounds-guide-box">
+            <strong>上机生效步骤：</strong>
+            <span>1. 用 Mini-USB 线连接相机并按回放键 <code>[▶]</code> 开机后点击扫描；</span>
+            <span>2. 点击左侧「写入相机自定义槽位」完成校验后拔掉数据线；</span>
+            <span>3. 相机按 <code>MENU</code> → 扳手设置 → <code>声音选项</code>（与 <code>开机画面</code>）均选 <code>2</code> 即可永久生效。</span>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- ================================================================ -->
+    <!-- VIEW 4: FULL CANON MODEL CATALOG (161 Platforms / 213 Models)    -->
+    <!-- ================================================================ -->
+    <main class="view" id="viewCatalog">
+      <div class="catalog-top">
+        <input type="text" id="catalogSearch" class="ctrl-input search-input" placeholder="搜索佳能机型（支持中版 IXUS / 美版 ELPH·SD / 日版 IXY，如 IXUS 132、ELPH 115、IXY 90F、SX210）..." />
+        <div class="series-bar" id="seriesPills">
+          <button class="series-btn active" data-series="all">全部</button>
+          <button class="series-btn" data-series="sx">SX 系列</button>
+          <button class="series-btn" data-series="gs">G / S 系列</button>
+          <button class="series-btn" data-series="ixus">IXUS / SD / IXY</button>
+          <button class="series-btn" data-series="a">A 系列</button>
+          <button class="series-btn" data-series="m">EOS M</button>
+        </div>
+        <button class="ctrl-btn btn-xs catalog-help-btn" id="btnCatalogAliasHelp" title="查看国行 IXUS / 美版 ELPH·SD / 日版 IXY 命名对照说明">? 型号对照说明</button>
+        <span class="catalog-count" id="catalogStats">161 平台 · 399 固件</span>
+      </div>
+      <div class="catalog-alias-banner hidden" id="catalogAliasBanner">
+        <div class="catalog-alias-head">
+          <strong>为什么一张机型卡片上会有两个型号？（国行 / 美版 / 日版同款对照）</strong>
+          <button class="ctrl-btn btn-xs" id="btnCloseAliasBanner">收起</button>
+        </div>
+        <div class="catalog-alias-body">
+          <div>• 佳能同一台卡片机在不同国家销售时名字不同：<strong>国行/欧版叫 <code>IXUS</code></strong>，<strong>美版叫 <code>PowerShot ELPH / SD</code></strong>，<strong>日版叫 <code>IXY</code></strong>，它们的硬件主板与 CHDK 固件 <strong>100% 完全通用</strong>。</div>
+          <div>• <strong>防看混提醒</strong>：例如 <code>Digital IXUS 132</code> = 美版 <code>PowerShot ELPH 115</code>（同款通用）；而国行 <code>IXUS 115 HS</code> = 美版 <code>ELPH 100 HS</code>（另一台机器，不可混刷）。</div>
+          <div>• 拿不准自己相机对应哪个版本时，强烈建议回「工作台」点击<strong>「选原图识别」</strong>，软件会直接读照片底层硬件 ID 自动精准匹配。</div>
+        </div>
+      </div>
+      <div class="catalog-grid" id="catalogGrid"></div>
+    </main>
+
+    <!-- ================================================================ -->
+    <!-- VIEW 5: SECRET EASTER EGGS VAULT (UNLOCKED BY 3 CLICKS)          -->
+    <!-- ================================================================ -->
+    <main class="view" id="viewEggs">
+      <div class="module-header">
+        <div>
+          <h2>暗盒彩蛋 <span class="egg-vault-badge">SECRET VAULT</span></h2>
+          <p class="module-sub">内容保密，不剧透细节，刷不刷全凭好奇心。独立写入 SD 卡，不影响固件与照片，每枚终幕均带 TRED 专属印记。</p>
+        </div>
+        <div class="module-actions">
+          <span class="games-sd-badge" id="eggsSdBadge">未检测到 SD 卡</span>
+          <button class="ctrl-btn" id="btnToggleAllEggs">全选</button>
+          <button class="btn-primary btn-sm" id="btnInstallSelectedEggs" disabled>写入已选彩蛋到 SD 卡</button>
+        </div>
+      </div>
+
+      <div class="eggs-scroll">
+        <div class="eggs-grid" id="eggsGrid"></div>
+
+        <div class="eggs-guide-bar">
+          <strong>相机揭晓方式：</strong>
+          <span>插卡启动 CHDK 后，进入 <code>&lt;ALT&gt;</code> → <code>MENU</code> → <code>Script</code> → <code>Load script from file...</code> → 选任意 <code>EGG_*.LUA</code> 按快门运行。</span>
+        </div>
+      </div>
+    </main>
+
+    <!-- ================================================================ -->
+    <!-- VIEW 6: BEGINNER GUIDE, DIAGNOSTICS, UPDATER & QQ GROUPS         -->
+    <!-- ================================================================ -->
+    <main class="view" id="viewSupport">
+      <div class="support-top">
+        <div class="support-tabs" id="supportSubTabs">
+          <button class="support-subtab active" data-sub="guide">新手教程</button>
+          <button class="support-subtab" data-sub="diag">体检与诊断</button>
+          <button class="support-subtab" data-sub="update">更新与日志</button>
+          <button class="support-subtab" data-sub="qq">QQ 交流群</button>
+          <button class="support-subtab" data-sub="donate">赞赏支持</button>
+          <button class="support-subtab" data-sub="credits">开源致谢</button>
+        </div>
+        <span class="mono-num" id="supportVerBadge">TRED Desktop v3.4.0 · 作者 Tred0</span>
+      </div>
+
+      <div class="support-body">
+        <!-- SUB 1: Beginner Tutorial -->
+        <section class="support-pane active" id="supPaneGuide">
+          <div class="guide-grid">
+            <div class="guide-card">
+              <div class="guide-step-num">01</div>
+              <h4>准备一张 FAT32 格式 SD 卡</h4>
+              <p>佳能老相机仅识别 <strong>FAT32 / FAT16</strong> 分区（建议 4GB~32GB SDHC 卡）。插卡后如果工作台出现<strong>红色警告</strong>，说明卡是 exFAT 或 NTFS，请先备份照片并在相机菜单内格式化后再写卡。</p>
+            </div>
+            <div class="guide-card">
+              <div class="guide-step-num">02</div>
+              <h4>原图识别机型并一键写卡</h4>
+              <p>用读卡器插入 SD 卡，在工作台点「卡内识机」或「选原图识别」导入任意一张相机直出 JPG，软件会自动读取精准固件版本号；勾选喜欢的主题后点击底部主按钮安全写入（全过程绝不改动 DCIM 照片）。</p>
+            </div>
+            <div class="guide-card">
+              <div class="guide-step-num">03</div>
+              <h4>在相机里启动胶片界面</h4>
+              <p>插卡按<strong>回放键 [▶]</strong> 开机 → <code>MENU</code> → <code>Firm Update...</code> → <code>OK</code>；将模式转盘拨到 <strong>P 档</strong>，按 <code>&lt;ALT&gt;</code> 键（录像键或打印键）后按快门即可进入胶片界面。按 <code>SET</code> 锁定当前胶卷连拍，调闪光灯/微距不会误跳界面。</p>
+            </div>
+            <div class="guide-card">
+              <div class="guide-step-num">04</div>
+              <h4>桌面暗房冲洗与双图重曝</h4>
+              <p>拍完把 SD 卡插回电脑，切到「暗房」点「读 SD 卡」可自动匹配你在相机里选的胶卷，也支持直接把电脑照片拖进窗口。可自由叠加 <strong>79 款胶片、梦幻柔光、高光发光、24 款边框与 EXIF 铭牌</strong>；切到「重曝」还能玩 1:1 移植的 5 模式双图重曝。</p>
+            </div>
+            <div class="guide-card">
+              <div class="guide-step-num">05</div>
+              <h4>一键解锁 CHDK 隐藏功能</h4>
+              <p>切到「隐藏解锁」标签页，勾选 <strong>12-bit DNG RAW、斑马纹、直方图、峰值对焦、电池百分比、强制 ND 镜、64s 长曝</strong> 及延时/HDR/闪电抓拍脚本写入 SD 卡，上机运行 <code>PRO_UNLOCK.LUA</code> 即可立即开启老卡片机的专业潜能。</p>
+            </div>
+            <div class="guide-card">
+              <div class="guide-step-num">06</div>
+              <h4>USB 自定义音效与 33 款小游戏</h4>
+              <p>用 Mini-USB 线连相机按回放键开机，切到「声音开机」可免装佳能官方老软件直写自定义快门音与开机图（自动备份原厂槽位）；切到「小游戏」可自由安装 DOOM 3D、水管工等 26 款 Lua 游戏。</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- SUB 2: Auto Health Check & Diagnostic Feedback Center -->
+        <section class="support-pane" id="supPaneDiag">
+          <div class="diag-head-bar">
+            <div class="diag-stats-row" id="diagHealthRow"></div>
+            <div class="diag-head-btns">
+              <button class="ctrl-btn btn-xs" id="btnDiagRefresh">重新体检</button>
+              <button class="ctrl-btn btn-xs" id="btnDiagClear">清空日志</button>
+            </div>
+          </div>
+
+          <div class="diag-split">
+            <div class="diag-col">
+              <div class="diag-section-title">自动体检与问题定位</div>
+              <div class="diag-findings-list" id="diagFindingsList"></div>
+            </div>
+
+            <div class="diag-col">
+              <div class="diag-section-title">一键打包诊断反馈（绝不包含你的照片）</div>
+              <div class="diag-bundle-card">
+                <div class="diag-tag-row" id="diagIssueTags">
+                  <button class="ctrl-btn btn-xs active" data-tag="写卡与机型识别">写卡与识机</button>
+                  <button class="ctrl-btn btn-xs" data-tag="相机脚本与显示">相机显示/切卷</button>
+                  <button class="ctrl-btn btn-xs" data-tag="暗房调色与导出">暗房/重曝</button>
+                  <button class="ctrl-btn btn-xs" data-tag="USB 音效写入">USB 音效</button>
+                  <button class="ctrl-btn btn-xs" data-tag="功能建议">功能建议</button>
+                </div>
+                <textarea id="inpDiagNote" class="ctrl-input diag-textarea" rows="3" placeholder="简单描述你遇到的情况和相机型号（例如：SX210 IS 插卡提示…），方便群里快速定位"></textarea>
+                <div class="diag-bundle-actions">
+                  <button class="btn-primary btn-sm" id="btnDiagExportZip">一键打包诊断反馈 (ZIP 到桌面)</button>
+                  <button class="ctrl-btn btn-xs hidden" id="btnDiagOpenZipDir">打开桌面文件夹</button>
+                </div>
+                <div class="insp-note" id="diagBundleResult">打包内容仅含软件运行日志、环境体检与你的文字说明，绝对不会读取或打包任何照片。</div>
+              </div>
+
+              <div class="diag-section-title mt-12">
+                <span>实时运行日志</span>
+                <div class="seg seg-xs" id="diagLogFilterSeg">
+                  <button class="seg-opt active" data-lvl="all">全部</button>
+                  <button class="seg-opt" data-lvl="err">仅异常</button>
+                </div>
+              </div>
+              <div class="diag-log-box" id="diagLogList"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SUB 3: Update Checker & Changelog -->
+        <section class="support-pane" id="supPaneUpdate">
+          <div class="update-banner-card">
+            <div class="update-banner-left">
+              <strong id="updTitle">TRED Desktop v3.4.0</strong>
+              <div class="insp-note" id="updStatusText">点击右侧按钮在线检查最新版本，或前往官方 QQ 群获取最新版安装包。</div>
+            </div>
+            <div class="update-banner-actions">
+              <button class="btn-primary btn-sm" id="btnCheckUpdates">立即检查更新</button>
+              <button class="ctrl-btn btn-sm hidden" id="btnOpenUpdateUrl">前往下载</button>
+            </div>
+          </div>
+
+          <div class="diag-section-title mt-14">版本更新日志</div>
+          <div class="changelog-list" id="changelogList"></div>
+        </section>
+
+        <!-- SUB 4: Official QQ Groups -->
+        <section class="support-pane" id="supPaneQq">
+          <div class="qq-intro-box">
+            <strong>TRED 官方 QQ 交流群</strong>
+            <p>欢迎进群交流老佳能机型适配、胶片调色配方、暗房作品分享与问题反馈。点击下方群号卡片即可一键复制群号。</p>
+          </div>
+          <div class="qq-grid" id="qqGroupsGrid"></div>
+        </section>
+
+        <!-- SUB 5: Donation & Author Support -->
+        <section class="support-pane" id="supPaneDonate">
+          <div class="donate-layout">
+            <div class="donate-qr-card">
+              <img src="assets/donate_qr.png" alt="支付宝 / 微信赞赏收款码" class="donate-qr-img" />
+              <div class="donate-qr-caption">支持 支付宝 / 微信支付 扫码赞赏</div>
+            </div>
+            <div class="donate-info-card">
+              <div class="donate-author-pill">作者：<strong>Tred0</strong> · TRED Desktop</div>
+              <h3>如果这个项目帮助到了你，可以请作者喝杯咖啡</h3>
+              <p>TRED 由 <strong>Tred0</strong> 个人开发与持续维护，全程免费、无广告、不改相机机身 ROM、不碰照片目录。</p>
+              <p>如果你手里的佳能老相机因为这套工具重新拍出了喜欢的胶片感照片，或者小游戏与 USB 自定义音效给你带来了乐趣，欢迎扫描左侧二维码随缘赞赏支持——无论金额大小，都是我继续适配新玩法和打磨暗房色彩的最大动力！</p>
+              <div class="donate-note-box">
+                <strong>友情提示：</strong>赞赏完全自愿，不赞赏同样可以使用软件的全部完整功能。遇到任何使用问题，欢迎随时前往官方 QQ 群或诊断中心反馈。
+              </div>
+              <div class="donate-quick-btns">
+                <button class="ctrl-btn btn-xs" id="btnDonateToQq">查看官方 QQ 交流群</button>
+                <button class="ctrl-btn btn-xs" id="btnDonateToCredits">查看开源致谢与许可</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SUB 6: Open-Source Credits & Licenses -->
+        <section class="support-pane" id="supPaneCredits">
+          <div class="qq-intro-box">
+            <strong>开源致谢与版权声明（作者：Tred0）</strong>
+            <p>TRED 站在诸多优秀开源摄影与底层固件项目的肩膀之上，在此向所有原作者与社区贡献者致以诚挚谢意，以下列明本项目所参考或集成的开源项目与组件：</p>
+          </div>
+          <div class="credits-grid">
+            <div class="credit-card">
+              <div class="credit-head"><strong>CHDK (Canon Hack Development Kit)</strong><span class="pro-tag">GPL v2</span></div>
+              <div class="credit-repo"><code>mighty-hoernsche.de</code> · 官方全量 161 平台 / 399 固件</div>
+              <p>佳能老相机 SD 卡无损扩展固件底层核心，本软件的写卡部署、Lua 相机脚本运行环境与隐藏功能配置 ID 均严格基于官方 CHDK 1.6 规范。</p>
+            </div>
+            <div class="credit-card">
+              <div class="credit-head"><strong>SpektraLab &amp; spektrafilm</strong><span class="pro-tag">开源光谱模型</span></div>
+              <div class="credit-repo"><code>JamesQiu2005/SpektraLab</code> · <code>andreavolpato/spektrafilm</code></div>
+              <p>提供 81 波长胶片光谱灵敏度、特性曲线与 9 种暗房相纸数据及物理显影管线参考，用于 TRED 桌面暗房 25 卷物理光谱胶片引擎。</p>
+            </div>
+            <div class="credit-card">
+              <div class="credit-head"><strong>SpektraLab-Android</strong><span class="pro-tag">开源参考</span></div>
+              <div class="credit-repo"><code>SAINTTaiYi/SpektraLab-Android</code></div>
+              <p>参考其暗房调色交互体验、画廊白框底部 EXIF 铭牌排版与多规格胶片齿孔片边设计理念。</p>
+            </div>
+            <div class="credit-card">
+              <div class="credit-head"><strong>Spectral Film LUT</strong><span class="pro-tag">MIT</span></div>
+              <div class="credit-repo"><code>JanLohse/spectral_film_lut</code></div>
+              <p>提供 17 款基于实测光谱数据烘焙的 33³ 高精度 <code>.cube</code> 胶片 3D LUT（覆盖柯达 / 富士 / 爱克发 / 宝丽来等经典胶卷）。</p>
+            </div>
+            <div class="credit-card">
+              <div class="credit-head"><strong>OpenDRT / AgX</strong><span class="pro-tag">MIT</span></div>
+              <div class="credit-repo"><code>jedypod/open-display-transform</code></div>
+              <p>提供高光平滑滚降（Highlight Roll-off）与色相保真显示映射算法参考，防止胶片调色时高光生硬死白或偏色。</p>
+            </div>
+            <div class="credit-card">
+              <div class="credit-head"><strong>Filmulator · darktable · RawTherapee / ART · fotufilm</strong><span class="pro-tag">GPL / 色彩参考</span></div>
+              <div class="credit-repo"><code>Filmulator</code> · <code>darktable-org/darktable</code> · <code>Beep6581/RawTherapee</code></div>
+              <p>参考其显影液局部扩散对比模型、经典色彩平衡与胶片质感调校思路。</p>
+            </div>
+            <div class="credit-card credit-wide">
+              <div class="credit-head"><strong>底层运行框架与工具库</strong><span class="pro-tag">BSD / MIT / LGPL</span></div>
+              <div class="credit-repo"><code>pywebview</code> · <code>Pillow (PIL)</code> · <code>NumPy</code> · <code>OpenCV</code> · <code>PyInstaller</code> · <code>FFmpeg</code></div>
+              <p>驱动桌面无边框窗口、全浮点图像处理、EXIF 读写、音视频抽音转码与单文件打包。</p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <div class="toast hidden" id="toastBox"></div>
+
+  <!-- Result Modal -->
+  <div class="modal-mask hidden" id="successModal">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="modalTitle">写入完成</h3>
+        <button class="win-btn" id="btnCloseModal" aria-label="关闭">×</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+      <div class="modal-foot">
+        <button class="ctrl-btn" id="btnModalClose2">关闭</button>
+        <button class="btn-primary btn-sm" id="btnModalEject">立即安全弹出 SD 卡</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
