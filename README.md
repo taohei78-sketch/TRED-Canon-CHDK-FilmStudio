@@ -45,7 +45,9 @@
 
 > [!TIP]
 > - **GitHub Releases**：前往 [Latest Release](https://github.com/taohei78-sketch/TRED-Canon-CHDK-FilmStudio/releases/latest) 下载 `TRED-Desktop-v3.4.0-win64.exe` 单文件版，双击即用（需要 Windows 10/11 自带 Edge WebView2 运行时）。
+> - **国内网盘**：[夸克网盘](https://pan.quark.cn/s/95febf984ccf) · [百度网盘](https://pan.baidu.com/s/12FsRy8TESDEycLRbnzYEUQ?pwd=TRED)（提取码 `TRED`）· [迅雷云盘](https://pan.xunlei.com/s/VP8QlHbDwGd6min3K51TX8DaA1?pwd=6ei6)（提取码 `6ei6`），适合国内网络直接下载。
 > - **应用内检查更新**：在软件右上角 `教程诊断 → 更新与日志` 点击「立即检查更新」，自动通过国内加速镜像与 GitHub Releases 检查新版本。
+> - **首次运行提示**：个人开源软件未购买商业签名证书，若 Windows 弹出 SmartScreen 蓝框提示「已保护你的电脑」，点击「更多信息 → 仍要运行」即可，全部源码均公开在本仓库。
 > - **从源码运行**：支持 Python 3.12 直接运行或通过 `build.ps1` 自行打包，见下方 [从源码运行与打包](#从源码运行与打包)。
 
 ---
