@@ -6,9 +6,9 @@
 
 **Canon CHDK 35mm Film System Studio & Pro Spectral Darkroom // 佳能老相机胶片系统与桌面物理暗房工作台**
 
-[![GitHub release](https://img.shields.io/github/v/release/taohei78-sketch/TRED-Desktop?style=flat-square&label=release&color=D4A955)](https://github.com/taohei78-sketch/TRED-Desktop/releases)
-[![License](https://img.shields.io/github/license/taohei78-sketch/TRED-Desktop?style=flat-square&color=2563EB)](LICENSE)
-[![GitHub stars](https://img.shields.io/github/stars/taohei78-sketch/TRED-Desktop?style=social)](https://github.com/taohei78-sketch/TRED-Desktop/stargazers)
+[![GitHub release](https://img.shields.io/github/v/release/taohei78-sketch/TRED-Canon-CHDK-FilmStudio?style=flat-square&label=release&color=D4A955)](https://github.com/taohei78-sketch/TRED-Canon-CHDK-FilmStudio/releases)
+[![License](https://img.shields.io/github/license/taohei78-sketch/TRED-Canon-CHDK-FilmStudio?style=flat-square&color=2563EB)](LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/taohei78-sketch/TRED-Canon-CHDK-FilmStudio?style=social)](https://github.com/taohei78-sketch/TRED-Canon-CHDK-FilmStudio/stargazers)
 [![Windows](https://img.shields.io/badge/Windows-10%2F11%20(x64)-18181B?style=flat-square&logo=windows&logoColor=38BDF8)](#快速下载与运行)
 [![Models](https://img.shields.io/badge/Canon%20CHDK-161%20Platforms%20%2F%20213%20Models-27272A?style=flat-square)](#核心功能一览)
 [![Darkroom](https://img.shields.io/badge/Darkroom-79%20Film%20Stocks%20%2B%2024%20Frames-C94A38?style=flat-square)](#三引擎物理光谱暗房架构)
@@ -44,7 +44,7 @@
 ## 快速下载与运行
 
 > [!TIP]
-> - **GitHub Releases**：前往 [Latest Release](https://github.com/taohei78-sketch/TRED-Desktop/releases/latest) 下载 `TRED-Desktop-v3.4.0-win64.exe` 单文件版，双击即用（需要 Windows 10/11 自带 Edge WebView2 运行时）。
+> - **GitHub Releases**：前往 [Latest Release](https://github.com/taohei78-sketch/TRED-Canon-CHDK-FilmStudio/releases/latest) 下载 `TRED-Desktop-v3.4.0-win64.exe` 单文件版，双击即用（需要 Windows 10/11 自带 Edge WebView2 运行时）。
 > - **应用内检查更新**：在软件右上角 `教程诊断 → 更新与日志` 点击「立即检查更新」，自动通过国内加速镜像与 GitHub Releases 检查新版本。
 > - **从源码运行**：支持 Python 3.12 直接运行或通过 `build.ps1` 自行打包，见下方 [从源码运行与打包](#从源码运行与打包)。
 
@@ -141,8 +141,8 @@ flowchart LR
 
 ```powershell
 # 1. 克隆仓库
-git clone https://github.com/taohei78-sketch/TRED-Desktop.git
-cd TRED-Desktop
+git clone https://github.com/taohei78-sketch/TRED-Canon-CHDK-FilmStudio.git
+cd TRED-Canon-CHDK-FilmStudio
 
 # 2. 创建虚拟环境并安装依赖
 python -m venv .venv

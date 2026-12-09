@@ -72,9 +72,9 @@ VERSION_CHANGELOG: List[Dict[str, Any]] = [
 ]
 
 UPDATE_SOURCES = [
-    ("镜像节点", "https://fastly.jsdelivr.net/gh/taohei78-sketch/TRED-Desktop@main/version.json"),
-    ("备用镜像", "https://cdn.jsdelivr.net/gh/taohei78-sketch/TRED-Desktop@main/version.json"),
-    ("GitHub", "https://api.github.com/repos/taohei78-sketch/TRED-Desktop/releases/latest"),
+    ("镜像节点", "https://fastly.jsdelivr.net/gh/taohei78-sketch/TRED-Canon-CHDK-FilmStudio@main/version.json"),
+    ("备用镜像", "https://cdn.jsdelivr.net/gh/taohei78-sketch/TRED-Canon-CHDK-FilmStudio@main/version.json"),
+    ("GitHub", "https://api.github.com/repos/taohei78-sketch/TRED-Canon-CHDK-FilmStudio/releases/latest"),
 ]
 
 
@@ -391,7 +391,7 @@ class DiagnosticsManager:
                     or data.get("githubReleaseUrl")
                     or data.get("githubExeUrl")
                     or data.get("html_url")
-                    or "https://github.com/taohei78-sketch/TRED-Desktop/releases/latest"
+                    or "https://github.com/taohei78-sketch/TRED-Canon-CHDK-FilmStudio/releases/latest"
                 )
                 if not best_ver or _is_newer_version(ver, best_ver):
                     best_ver, best_notes, best_url, best_source = ver, notes, dl_url, label
